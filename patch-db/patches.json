@@ -6476,7 +6476,11 @@
         "subject": "riscv: dts: sophgo: Enable the RTC on SG2042 EVB v2"
     },
     "commit:807b09be9c8f234ce758bcf43101f34e0a036b83": {
-        "subject": "riscv: Fix SR_SUM leakage across context switches"
+        "subject": "riscv: Fix SR_SUM leakage across context switches",
+        "merged": [
+            "v7.3.8",
+            "v6.18.67"
+        ]
     },
     "commit:0dcf21648f258d2be36def2aacc8c7ee5e15e2ee": {
         "subject": "net: spacemit: Fix TX timeout work deadlocking on itself"
@@ -6485,7 +6489,11 @@
         "subject": "net: spacemit: Hold RTNL lock in emac_resume() and emac_suspend()"
     },
     "commit:fc91dacd0c2b4f9ca7e0ce30016f5aee6256cba5": {
-        "subject": "riscv: mm: reserve the DTB before scanning reserved memory"
+        "subject": "riscv: mm: reserve the DTB before scanning reserved memory",
+        "merged": [
+            "v7.3.8",
+            "v6.18.67"
+        ]
     },
     "mail:20261124-write_once-v7-1-4158a930aa80@kernel.org": {
         "subject": "riscv: errata: Add ERRATA WRITE_ONCE fixup"
@@ -6865,10 +6873,18 @@
         "subject": "cache: sifive_ccache: Add StarFive JH7110 SoC support"
     },
     "commit:168cae7e87463c34758db2b51537937a29b753f1": {
-        "subject": "reset: spacemit: Fix the RCPU2 PWM reset registers"
+        "subject": "reset: spacemit: Fix the RCPU2 PWM reset registers",
+        "merged": [
+            "v7.3.8",
+            "v6.18.67"
+        ]
     },
     "commit:7d49d6e0898680925ea410cbb9d1a6a0e6441462": {
-        "subject": "riscv: efi: Map runtime MMIO with device attributes"
+        "subject": "riscv: efi: Map runtime MMIO with device attributes",
+        "merged": [
+            "v7.3.8",
+            "v6.18.67"
+        ]
     },
     "commit:b69bcb13ed7024a84d6cd8ad330f1e32782fcf28": {
         "subject": "riscv: misaligned: Make enabling delegation depend on NONPORTABLE"
