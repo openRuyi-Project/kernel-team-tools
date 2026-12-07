@@ -4807,13 +4807,16 @@
         "replacement": "commit:79e07ac60869cc95895c5f74424fe5cf32c5dac3"
     },
     "mail:20260902-07-k3-sdhci-fix-v1-1-b15c5d0f64fd@kernel.org": {
-        "subject": "mmc: sdhci-of-k1: no pinctrl state switching"
+        "subject": "mmc: sdhci-of-k1: no pinctrl state switching",
+        "replacement": "mail:20261201-07-k3-sdhci-fix-v2-1-6645f4fe6eb1@kernel.org"
     },
     "mail:20260902-07-k3-sdhci-fix-v1-2-b15c5d0f64fd@kernel.org": {
-        "subject": "mmc: sdhci-of-k1: drop duplicated voltage settings"
+        "subject": "mmc: sdhci-of-k1: drop duplicated voltage settings",
+        "replacement": "mail:20261201-07-k3-sdhci-fix-v2-8-539d59063418@kernel.org"
     },
     "mail:20260902-07-k3-sdhci-fix-v1-3-b15c5d0f64fd@kernel.org": {
-        "subject": "mmc: sdhci-of-k1: configure PHY mode"
+        "subject": "mmc: sdhci-of-k1: configure PHY mode",
+        "replacement": "mail:20261201-07-k3-sdhci-fix-v2-5-6645f4fe6eb1@kernel.org"
     },
     "mail:20260902-07-k3-sdhci-fix-v1-4-b15c5d0f64fd@kernel.org": {
         "subject": "mmc: sdhci-of-k1: Improve power control",
@@ -5627,7 +5630,8 @@
         "replacement": "mail:20261112-ultrarisc-dts-v8-7-14fa0834cac4@ultrarisc.com"
     },
     "mail:20261103081444.1983071-2-zhengxingda@iscas.ac.cn": {
-        "subject": "dt-bindings: phy: add binding for T-Head TH1520 USB PHY"
+        "subject": "dt-bindings: phy: add binding for T-Head TH1520 USB PHY",
+        "replacement": "mail:20261203-b4-th1520-usb-phy-v6-1-2f78f81d6d78@iscas.ac.cn"
     },
     "mail:20261103081444.1983071-3-zhengxingda@iscas.ac.cn": {
         "subject": "phy: add a driver for T-Head TH1520 USB PHY",
@@ -6496,16 +6500,20 @@
         ]
     },
     "mail:20261124-write_once-v7-1-4158a930aa80@kernel.org": {
-        "subject": "riscv: errata: Add ERRATA WRITE_ONCE fixup"
+        "subject": "riscv: errata: Add ERRATA WRITE_ONCE fixup",
+        "replacement": "mail:20261130-write_once-v8-1-3e98413e2d4c@kernel.org"
     },
     "mail:20261124-vl817-uneval-prop-v1-1-137c093fb300@iscas.ac.cn": {
-        "subject": "dt-bindings: usb: vialab,vl817: use unevaluatedProperties"
+        "subject": "dt-bindings: usb: vialab,vl817: use unevaluatedProperties",
+        "replacement": "mail:20261126-vl817-uneval-prop-v2-1-9640b58d37db@iscas.ac.cn"
     },
     "mail:20261124-vl817-uneval-prop-v1-2-137c093fb300@iscas.ac.cn": {
-        "subject": "dt-bindings: usb: vialab,vl817: derive from usb-hub.yaml"
+        "subject": "dt-bindings: usb: vialab,vl817: derive from usb-hub.yaml",
+        "replacement": "mail:20261126-vl817-uneval-prop-v2-1-9640b58d37db@iscas.ac.cn"
     },
     "mail:20261124-vl817-uneval-prop-v1-3-137c093fb300@iscas.ac.cn": {
-        "subject": "dt-bindings: usb: vialab,vl817: deduplicate properties in usb-hub.yaml"
+        "subject": "dt-bindings: usb: vialab,vl817: deduplicate properties in usb-hub.yaml",
+        "replacement": "mail:20261126-vl817-uneval-prop-v2-1-9640b58d37db@iscas.ac.cn"
     },
     "mail:20261124-th1520-dw-mipi-dsi-v3-1-ffcf2d87971b@iscas.ac.cn": {
         "subject": "dt-bindings: display: bridge: document TH1520 MIPI DSI controller"
@@ -6514,7 +6522,13 @@
         "subject": "drm/bridge: add TH1520 DesignWare MIPI DSI host controller"
     },
     "mail:20261123-fix-bpf3-eeprom-v1-1-df8cce6ef2b5@gmail.com": {
-        "subject": "riscv: dts: spacemit: k1: fix the EEPROM page size"
+        "subject": "riscv: dts: spacemit: k1: fix the EEPROM page size",
+        "replacement": [
+            "mail:20261203-fix-bpf3-eeprom-v2-1-4e62be7bf32a@gmail.com",
+            "mail:20261203-fix-bpf3-eeprom-v2-2-4e62be7bf32a@gmail.com",
+            "mail:20261203-fix-bpf3-eeprom-v2-3-4e62be7bf32a@gmail.com",
+            "mail:20261203-fix-bpf3-eeprom-v2-4-4e62be7bf32a@gmail.com"
+        ]
     },
     "mail:20261123094843.540808-1-liutong@iscas.ac.cn": {
         "subject": "serial: earlycon: bail out on zero progress in SBI DBCN write"
@@ -6804,7 +6818,8 @@
         "replacement": "mail:20261207055655.3554582-2-youzih27@gmail.com"
     },
     "mail:20261206132617.1644596-1-anup.patel@oss.qualcomm.com": {
-        "subject": "RISC-V: KVM: Flush TLBs before dropping mmu_lock when yielding"
+        "subject": "RISC-V: KVM: Flush TLBs before dropping mmu_lock when yielding",
+        "replacement": "mail:20261207121017.2781650-1-anup.patel@oss.qualcomm.com"
     },
     "mail:20261207-meles-emmc-fix-v1-1-1d532de0fc82@iscas.ac.cn": {
         "subject": "riscv: dts: thead: meles: run the eMMC at HS400"
@@ -6888,5 +6903,14 @@
     },
     "commit:b69bcb13ed7024a84d6cd8ad330f1e32782fcf28": {
         "subject": "riscv: misaligned: Make enabling delegation depend on NONPORTABLE"
+    },
+    "mail:20261207121017.2781650-1-anup.patel@oss.qualcomm.com": {
+        "subject": "RISC-V: KVM: Flush TLBs before dropping mmu_lock when yielding"
+    },
+    "mail:20261201-07-k3-sdhci-fix-v2-1-6645f4fe6eb1@kernel.org": {
+        "subject": "mmc: sdhci-of-k1: No pinctrl state switching"
+    },
+    "mail:20261201-07-k3-sdhci-fix-v2-5-6645f4fe6eb1@kernel.org": {
+        "subject": "mmc: sdhci-of-k1: Configure PHY mode"
     }
 }
