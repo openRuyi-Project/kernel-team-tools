@@ -4736,7 +4736,8 @@
         "replacement": "mail:20261002-08-k3-ufs-support-v7-2-bb39007ff9ae@kernel.org"
     },
     "mail:20260916-08-k3-ufs-support-v5-3-1f5d71f1027d@kernel.org": {
-        "subject": "riscv: dts: spacemit: k3: Add UFS support"
+        "subject": "riscv: dts: spacemit: k3: Add UFS support",
+        "replacement": "mail:20261203-08-k3-ufs-add-dts-v6-1-8e0fe7290c6c@kernel.org"
     },
     "mail:20260831044540.3304350-2-aurelien@aurel32.net": {
         "subject": "riscv: dts: spacemit: k3: move USB3 phy to board level",
@@ -4815,16 +4816,20 @@
         "subject": "mmc: sdhci-of-k1: configure PHY mode"
     },
     "mail:20260902-07-k3-sdhci-fix-v1-4-b15c5d0f64fd@kernel.org": {
-        "subject": "mmc: sdhci-of-k1: Improve power control"
+        "subject": "mmc: sdhci-of-k1: Improve power control",
+        "replacement": "mail:20261201-07-k3-sdhci-fix-v2-4-539d59063418@kernel.org"
     },
     "mail:20260902-07-k3-sdhci-fix-v1-5-b15c5d0f64fd@kernel.org": {
-        "subject": "mmc: sdhci-of-k1: Use finest delay granularity for RX tuning"
+        "subject": "mmc: sdhci-of-k1: Use finest delay granularity for RX tuning",
+        "replacement": "mail:20261201-07-k3-sdhci-fix-v2-6-539d59063418@kernel.org"
     },
     "mail:20260902-07-k3-sdhci-fix-v1-6-b15c5d0f64fd@kernel.org": {
-        "subject": "mmc: sdhci-of-k1: Improve RX tuning window"
+        "subject": "mmc: sdhci-of-k1: Improve RX tuning window",
+        "replacement": "mail:20261201-07-k3-sdhci-fix-v2-7-539d59063418@kernel.org"
     },
     "mail:20260902-07-k3-sdhci-fix-v1-7-b15c5d0f64fd@kernel.org": {
-        "subject": "mmc: sdhci-of-k1: Implement SD clock gating for voltage switch"
+        "subject": "mmc: sdhci-of-k1: Implement SD clock gating for voltage switch",
+        "replacement": "mail:20261201-07-k3-sdhci-fix-v2-8-539d59063418@kernel.org"
     },
     "mail:20260915-kx-i2s-dts-v3-1-cf0b90882a97@linux.spacemit.com": {
         "subject": "riscv: dts: spacemit: k3: add i2s0-i2s5 nodes",
@@ -5027,22 +5032,28 @@
         "replacement": "mail:20261103081444.1983071-3-zhengxingda@iscas.ac.cn"
     },
     "mail:20260929083755.458238-2-inochiama@gmail.com": {
-        "subject": "PCI: spacemit-k1: Add device data support"
+        "subject": "PCI: spacemit-k1: Add device data support",
+        "replacement": "mail:20261125041523.242588-2-inochiama@gmail.com"
     },
     "mail:20260929083755.458238-3-inochiama@gmail.com": {
-        "subject": "PCI: spacemit-k1: Add multiple PHY handles support"
+        "subject": "PCI: spacemit-k1: Add multiple PHY handles support",
+        "replacement": "mail:20261125041523.242588-3-inochiama@gmail.com"
     },
     "mail:20260929083755.458238-4-inochiama@gmail.com": {
-        "subject": "PCI: spacemit-k1: Add device id update helper"
+        "subject": "PCI: spacemit-k1: Add device id update helper",
+        "replacement": "mail:20261125041523.242588-4-inochiama@gmail.com"
     },
     "mail:20260929083755.458238-5-inochiama@gmail.com": {
-        "subject": "dt-bindings: PCI: snps,dw-pcie: Add msi-parent for MSI handle check"
+        "subject": "dt-bindings: PCI: snps,dw-pcie: Add msi-parent for MSI handle check",
+        "replacement": "mail:20261125041523.242588-5-inochiama@gmail.com"
     },
     "mail:20260929083755.458238-6-inochiama@gmail.com": {
-        "subject": "dt-bindings: PCI: spacemit: Introduce Spacemit K3 PCIe host controller"
+        "subject": "dt-bindings: PCI: spacemit: Introduce Spacemit K3 PCIe host controller",
+        "replacement": "mail:20261125041523.242588-6-inochiama@gmail.com"
     },
     "mail:20260929083755.458238-7-inochiama@gmail.com": {
-        "subject": "PCI: spacemit-k1: Add Spacemit K3 PCIe host controller support"
+        "subject": "PCI: spacemit-k1: Add Spacemit K3 PCIe host controller support",
+        "replacement": "mail:20261125041523.242588-7-inochiama@gmail.com"
     },
     "mail:20261009-b4-spacemit-k1-usb2-v4-1-2d98e5324d9a@linux.spacemit.com": {
         "subject": "dt-bindings: usb: ci-hdrc-usb2: add spacemit,k1-usb2 compatible",
@@ -5069,16 +5080,20 @@
         "replacement": "mail:20261117-b4-spacemit-k1-usb2-v5-9-52c3829cca69@linux.spacemit.com"
     },
     "mail:20260929085235.469515-2-inochiama@gmail.com": {
-        "subject": "phy: core: Add common helper to add phy phandle device link"
+        "subject": "phy: core: Add common helper to add phy phandle device link",
+        "replacement": "mail:20261125043639.249525-2-inochiama@gmail.com"
     },
     "mail:20260929085235.469515-3-inochiama@gmail.com": {
-        "subject": "phy: core: Add common helper for get phy phandle by index"
+        "subject": "phy: core: Add common helper for get phy phandle by index",
+        "replacement": "mail:20261125043639.249525-3-inochiama@gmail.com"
     },
     "mail:20260929085235.469515-4-inochiama@gmail.com": {
-        "subject": "phy: core: Add phy bulk data helper functions"
+        "subject": "phy: core: Add phy bulk data helper functions",
+        "replacement": "mail:20261125043639.249525-5-inochiama@gmail.com"
     },
     "mail:20260929085235.469515-5-inochiama@gmail.com": {
-        "subject": "phy: core: Add managed phy bulk data helper functions"
+        "subject": "phy: core: Add managed phy bulk data helper functions",
+        "replacement": "mail:20261125043639.249525-6-inochiama@gmail.com"
     },
     "mail:20261002-08-k3-ufs-support-v7-1-bb39007ff9ae@kernel.org": {
         "subject": "scsi: ufs: spacemit: dt-bindings: Add UFS controller for K3 SoC",
@@ -5470,7 +5485,8 @@
         "subject": "riscv: Populate boot CPU topology on UP kernels"
     },
     "mail:tencent_C8B170AF63DC42F81A47F9EA044BB4B11C09@qq.com": {
-        "subject": "RISC-V: KVM: Fix G-stage page table memory leak on VM destroy"
+        "subject": "RISC-V: KVM: Fix G-stage page table memory leak on VM destroy",
+        "replacement": "commit:e9bf49bbc4227048685c78f97e1446845760df4f"
     },
     "mail:20261103-imsic-remote-sync-irqwork-v1-1-8b5c951fc62a@linux.dev": {
         "subject": "irqchip/riscv-imsic: Synchronize remote state with IRQ work",
@@ -5614,10 +5630,12 @@
         "subject": "dt-bindings: phy: add binding for T-Head TH1520 USB PHY"
     },
     "mail:20261103081444.1983071-3-zhengxingda@iscas.ac.cn": {
-        "subject": "phy: add a driver for T-Head TH1520 USB PHY"
+        "subject": "phy: add a driver for T-Head TH1520 USB PHY",
+        "replacement": "mail:20261203-b4-th1520-usb-phy-v6-2-2f78f81d6d78@iscas.ac.cn"
     },
     "mail:20261021132130.3026998-1-alan.tseng.cs@gmail.com": {
-        "subject": "reset: spacemit: Fix the RCPU2 PWM reset registers"
+        "subject": "reset: spacemit: Fix the RCPU2 PWM reset registers",
+        "replacement": "commit:168cae7e87463c34758db2b51537937a29b753f1"
     },
     "commit:a6b889f58add38f72fbaec36e5d7ba91535d964a": {
         "subject": "phy: core: Define TBT phy_mode"
@@ -5828,19 +5846,24 @@
         "replacement": "commit:807b09be9c8f234ce758bcf43101f34e0a036b83"
     },
     "mail:20261104075706.73657-2-yang.yicong@picoheart.com": {
-        "subject": "riscv: Make get_insn public for instruction fault handling"
+        "subject": "riscv: Make get_insn public for instruction fault handling",
+        "replacement": "mail:20261202141826.45757-2-yang.yicong@picoheart.com"
     },
     "mail:20261104075706.73657-3-yang.yicong@picoheart.com": {
-        "subject": "riscv: insn: Support decoding of CBO instructions"
+        "subject": "riscv: insn: Support decoding of CBO instructions",
+        "replacement": "mail:20261202141826.45757-3-yang.yicong@picoheart.com"
     },
     "mail:20261104075706.73657-4-yang.yicong@picoheart.com": {
-        "subject": "riscv: errata: Add init framework for picoheart errata"
+        "subject": "riscv: errata: Add init framework for picoheart errata",
+        "replacement": "mail:20261202141826.45757-4-yang.yicong@picoheart.com"
     },
     "mail:20261104075706.73657-5-yang.yicong@picoheart.com": {
-        "subject": "riscv: errata: picoheart: Add workaround for cbo.clean errata"
+        "subject": "riscv: errata: picoheart: Add workaround for cbo.clean errata",
+        "replacement": "mail:20261202141826.45757-5-yang.yicong@picoheart.com"
     },
     "mail:20261104075706.73657-6-yang.yicong@picoheart.com": {
-        "subject": "riscv: errata: picoheart: Add workaround for AMOCASQ errata"
+        "subject": "riscv: errata: picoheart: Add workaround for AMOCASQ errata",
+        "replacement": "mail:20261202141826.45757-6-yang.yicong@picoheart.com"
     },
     "mail:20261108-04-k3-pm-support-v3-1-b9dc0857039b@kernel.org": {
         "subject": "dt-bindings: power: spacemit: Add power domain controller IDs",
@@ -5907,25 +5930,32 @@
         "subject": "cache: sifive_ccache: Enable all ways on EIC7700"
     },
     "mail:20261015125454.1381941-2-pinkesh.vaghela@einfochips.com": {
-        "subject": "riscv: dts: eswin: add reset generator for EIC7700 SoC"
+        "subject": "riscv: dts: eswin: add reset generator for EIC7700 SoC",
+        "replacement": "mail:20261201112641.493136-2-pinkesh.vaghela@einfochips.com"
     },
     "mail:20261015125454.1381941-3-pinkesh.vaghela@einfochips.com": {
-        "subject": "riscv: dts: eswin: add clock generator for EIC7700 SoC"
+        "subject": "riscv: dts: eswin: add clock generator for EIC7700 SoC",
+        "replacement": "mail:20261201112641.493136-3-pinkesh.vaghela@einfochips.com"
     },
     "mail:20261015125454.1381941-4-pinkesh.vaghela@einfochips.com": {
-        "subject": "riscv: dts: eswin: eic7700: add pinctrl support"
+        "subject": "riscv: dts: eswin: eic7700: add pinctrl support",
+        "replacement": "mail:20261201112641.493136-4-pinkesh.vaghela@einfochips.com"
     },
     "mail:20261015125454.1381941-5-pinkesh.vaghela@einfochips.com": {
-        "subject": "riscv: dts: eswin: add hsp bus node"
+        "subject": "riscv: dts: eswin: add hsp bus node",
+        "replacement": "mail:20261201112641.493136-5-pinkesh.vaghela@einfochips.com"
     },
     "mail:20261015125454.1381941-6-pinkesh.vaghela@einfochips.com": {
-        "subject": "dt-bindings: i2c: dw: add ESWIN EIC7700 SoC I2C controller"
+        "subject": "dt-bindings: i2c: dw: add ESWIN EIC7700 SoC I2C controller",
+        "replacement": "mail:20261201112641.493136-6-pinkesh.vaghela@einfochips.com"
     },
     "mail:20261015125454.1381941-7-pinkesh.vaghela@einfochips.com": {
-        "subject": "riscv: dts: eswin: add I2C controller support"
+        "subject": "riscv: dts: eswin: add I2C controller support",
+        "replacement": "mail:20261201112641.493136-7-pinkesh.vaghela@einfochips.com"
     },
     "mail:20261015125454.1381941-8-pinkesh.vaghela@einfochips.com": {
-        "subject": "riscv: dts: eswin: add watchdog support"
+        "subject": "riscv: dts: eswin: add watchdog support",
+        "replacement": "mail:20261201112641.493136-8-pinkesh.vaghela@einfochips.com"
     },
     "mail:20260630063445.1226-1-lizhi2@eswincomputing.com": {
         "subject": "riscv: dts: eswin: eic7700-hifive-premier-p550: enable Ethernet controller"
@@ -6125,7 +6155,8 @@
         "subject": "net: macb: limit jumbo frames to the RX buffer size"
     },
     "mail:20261023173731.3559650-1-dave@stgolabs.net": {
-        "subject": "RISC-V: KVM: Do not touch the envcfg CSRs on the SiFive P550"
+        "subject": "RISC-V: KVM: Do not touch the envcfg CSRs on the SiFive P550",
+        "replacement": "commit:403daa3414a6ad1378082f97b3a8bec08a50c641"
     },
     "mail:20261113132435.434615-2-alitariq45892@gmail.com": {
         "subject": "net: spacemit: Fix TX timeout work deadlocking on itself",
@@ -6145,10 +6176,12 @@
         "subject": "RISC-V: KVM: Convert IMSIC vsfile_lock to a raw spinlock"
     },
     "mail:20261116-08-k3-ufs-support-v8-1-e3b256972dd4@kernel.org": {
-        "subject": "scsi: ufs: spacemit: dt-bindings: Add UFS controller for K3 SoC"
+        "subject": "scsi: ufs: spacemit: dt-bindings: Add UFS controller for K3 SoC",
+        "replacement": "mail:20261203-08-k3-ufs-support-v10-1-d7120b1be330@kernel.org"
     },
     "mail:20261116-08-k3-ufs-support-v8-2-e3b256972dd4@kernel.org": {
-        "subject": "scsi: ufs: spacemit: k3: Add UFS Host Controller driver"
+        "subject": "scsi: ufs: spacemit: k3: Add UFS Host Controller driver",
+        "replacement": "mail:20261203-08-k3-ufs-support-v10-2-d7120b1be330@kernel.org"
     },
     "mail:20261117-b4-spacemit-k1-usb2-v5-1-52c3829cca69@linux.spacemit.com": {
         "subject": "dt-bindings: usb: ci-hdrc-usb2: add spacemit,k1-usb2 compatible",
@@ -6192,7 +6225,8 @@
         "subject": "dt-bindings: mfd: syscon: add T-Head TH1520 compatibles"
     },
     "mail:20261118104935.1716-1-linux.amoon@gmail.com": {
-        "subject": "i2c: spacemit: Avoid sleeping during bus reset in atomic context"
+        "subject": "i2c: spacemit: Avoid sleeping during bus reset in atomic context",
+        "replacement": "commit:e774ecc89d78033aec4934d8fc2c059155e78958"
     },
     "mail:20261118104935.1716-2-linux.amoon@gmail.com": {
         "subject": "riscv: sbi: Register SRST handlers with firmware priority"
@@ -6204,19 +6238,24 @@
         "subject": "riscv: mm: Skip the icache flush for special PTEs"
     },
     "mail:20261117-spacemit-soc-timer-v2-1-9264d0ea7755@linux.spacemit.com": {
-        "subject": "dt-bindings: timer: Add SpacemiT K1 timer"
+        "subject": "dt-bindings: timer: Add SpacemiT K1 timer",
+        "replacement": "mail:20261204-spacemit-soc-timer-v5-1-c863b6ffc645@linux.spacemit.com"
     },
     "mail:20261117-spacemit-soc-timer-v2-2-9264d0ea7755@linux.spacemit.com": {
-        "subject": "clocksource/drivers/spacemit: Add K1 timer support"
+        "subject": "clocksource/drivers/spacemit: Add K1 timer support",
+        "replacement": "mail:20261204-spacemit-soc-timer-v5-2-c863b6ffc645@linux.spacemit.com"
     },
     "mail:20261117-spacemit-soc-timer-v2-3-9264d0ea7755@linux.spacemit.com": {
-        "subject": "riscv: dts: spacemit: Add the K1 APB timer"
+        "subject": "riscv: dts: spacemit: Add the K1 APB timer",
+        "replacement": "mail:20261204-spacemit-soc-timer-v5-3-c863b6ffc645@linux.spacemit.com"
     },
     "mail:20261117-spacemit-soc-timer-v2-4-9264d0ea7755@linux.spacemit.com": {
-        "subject": "riscv: dts: spacemit: Add the K3 APB timer"
+        "subject": "riscv: dts: spacemit: Add the K3 APB timer",
+        "replacement": "mail:20261204-spacemit-soc-timer-v5-4-c863b6ffc645@linux.spacemit.com"
     },
     "mail:20261117-spacemit-soc-timer-v2-5-9264d0ea7755@linux.spacemit.com": {
-        "subject": "MAINTAINERS: Add entry for SpacemiT timer"
+        "subject": "MAINTAINERS: Add entry for SpacemiT timer",
+        "replacement": "mail:20261204-spacemit-soc-timer-v5-5-c863b6ffc645@linux.spacemit.com"
     },
     "mail:20261118-eic7700-megrez-v2-1-0113ebc5b670@iscas.ac.cn": {
         "subject": "dt-bindings: riscv: eswin: Add Milk-V Megrez"
@@ -6225,7 +6264,8 @@
         "subject": "riscv: dts: eswin: Add Milk-V Megrez board"
     },
     "mail:20261118-riscv-marchid-fix-v1-1-6d677fcd5461@linux.spacemit.com": {
-        "subject": "riscv: cpu: Fix incorrect cached machine IDs on secondary harts"
+        "subject": "riscv: cpu: Fix incorrect cached machine IDs on secondary harts",
+        "replacement": "mail:20261202-riscv-marchid-fix-v2-1-df424036f330@linux.spacemit.com"
     },
     "mail:20261118-04-k3-pm-support-v5-1-42394acdf3e3@kernel.org": {
         "subject": "dt-bindings: power: spacemit: Add power domain controller IDs"
@@ -6249,7 +6289,8 @@
         "subject": "drm/verisilicon: nuke planes' atomic_disable hooks"
     },
     "mail:20261119050049.174124-1-evers_chen@163.com": {
-        "subject": "riscv: mm: Disable GCOV instrumentation in set_satp_mode()"
+        "subject": "riscv: mm: Disable GCOV instrumentation in set_satp_mode()",
+        "replacement": "mail:20261204033718.5858-1-evers_chen@163.com"
     },
     "mail:20260305-k1-ethernet-more-fixes-v2-1-e4e434d65055@iscas.ac.cn": {
         "subject": "net: spacemit: Fix error handling in emac_alloc_rx_desc_buffers()"
@@ -6277,55 +6318,71 @@
         "replacement": "mail:20261124-write_once-v7-1-4158a930aa80@kernel.org"
     },
     "mail:20261121-k3-display-v3-1-ec419e8e96b8@gmail.com": {
-        "subject": "dt-bindings: display: spacemit: add K3 Saturn DPU controller"
+        "subject": "dt-bindings: display: spacemit: add K3 Saturn DPU controller",
+        "replacement": "mail:20261129-k3-display-v4-1-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-2-ec419e8e96b8@gmail.com": {
-        "subject": "dt-bindings: phy: add SpacemiT K3 Innosilicon DP PHY"
+        "subject": "dt-bindings: phy: add SpacemiT K3 Innosilicon DP PHY",
+        "replacement": "mail:20261129-k3-display-v4-2-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-3-ec419e8e96b8@gmail.com": {
-        "subject": "dt-bindings: display: spacemit: add K3 Innosilicon DP/eDP controller"
+        "subject": "dt-bindings: display: spacemit: add K3 Innosilicon DP/eDP controller",
+        "replacement": "mail:20261129-k3-display-v4-3-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-4-ec419e8e96b8@gmail.com": {
-        "subject": "dt-bindings: soc: spacemit: allow eDP/DP PHY PLL pixel clocks on K3 APMU"
+        "subject": "dt-bindings: soc: spacemit: allow eDP/DP PHY PLL pixel clocks on K3 APMU",
+        "replacement": "mail:20261129-k3-display-v4-4-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-5-ec419e8e96b8@gmail.com": {
-        "subject": "phy: spacemit: add Innosilicon DP TX PHY driver"
+        "subject": "phy: spacemit: add Innosilicon DP TX PHY driver",
+        "replacement": "mail:20261129-k3-display-v4-5-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-6-ec419e8e96b8@gmail.com": {
         "subject": "clk: spacemit: k3: parent eDP/DP pixel clock to the PHY PLL"
     },
     "mail:20261121-k3-display-v3-7-ec419e8e96b8@gmail.com": {
-        "subject": "drm/spacemit: add Saturn DPU register model"
+        "subject": "drm/spacemit: add Saturn DPU register model",
+        "replacement": "mail:20261129-k3-display-v4-6-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-8-ec419e8e96b8@gmail.com": {
-        "subject": "drm/spacemit: add Saturn DPU core types, cmdlist and display MMU"
+        "subject": "drm/spacemit: add Saturn DPU core types, cmdlist and display MMU",
+        "replacement": "mail:20261129-k3-display-v4-7-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-9-ec419e8e96b8@gmail.com": {
-        "subject": "drm/spacemit: add Saturn DPU hardware backend"
+        "subject": "drm/spacemit: add Saturn DPU hardware backend",
+        "replacement": "mail:20261129-k3-display-v4-8-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-10-ec419e8e96b8@gmail.com": {
-        "subject": "drm/spacemit: add Saturn DPU KMS pipeline"
+        "subject": "drm/spacemit: add Saturn DPU KMS pipeline",
+        "replacement": "mail:20261129-k3-display-v4-9-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-11-ec419e8e96b8@gmail.com": {
-        "subject": "drm/spacemit: add Saturn DPU DRM device driver"
+        "subject": "drm/spacemit: add Saturn DPU DRM device driver",
+        "replacement": "mail:20261129-k3-display-v4-10-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-12-ec419e8e96b8@gmail.com": {
-        "subject": "drm/spacemit: add Innosilicon DP/eDP controller bridge driver"
+        "subject": "drm/spacemit: add Innosilicon DP/eDP controller bridge driver",
+        "replacement": "mail:20261129-k3-display-v4-11-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-13-ec419e8e96b8@gmail.com": {
-        "subject": "MAINTAINERS: add SpacemiT K3 display driver entry"
+        "subject": "MAINTAINERS: add SpacemiT K3 display driver entry",
+        "replacement": "mail:20261129-k3-display-v4-12-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-14-ec419e8e96b8@gmail.com": {
-        "subject": "riscv: dts: spacemit: k3: add display nodes"
+        "subject": "riscv: dts: spacemit: k3: add display nodes",
+        "replacement": "mail:20261129-k3-display-v4-13-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-15-ec419e8e96b8@gmail.com": {
-        "subject": "riscv: dts: spacemit: k3-pico-itx: enable the DisplayPort output"
+        "subject": "riscv: dts: spacemit: k3-pico-itx: enable the DisplayPort output",
+        "replacement": "mail:20261129-k3-display-v4-14-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-16-ec419e8e96b8@gmail.com": {
-        "subject": "riscv: dts: spacemit: k3-com260-ifx: enable the DisplayPort output"
+        "subject": "riscv: dts: spacemit: k3-com260-ifx: enable the DisplayPort output",
+        "replacement": "mail:20261129-k3-display-v4-15-ce6cf7988202@gmail.com"
     },
     "mail:20261121-k3-display-v3-17-ec419e8e96b8@gmail.com": {
-        "subject": "riscv: defconfig: spacemit: k3: enable display driver"
+        "subject": "riscv: defconfig: spacemit: k3: enable display driver",
+        "replacement": "mail:20261129-k3-display-v4-16-ce6cf7988202@gmail.com"
     },
     "mail:20261119-th1520-dw-mipi-dsi-v2-1-9ab5f9808f87@iscas.ac.cn": {
         "subject": "dt-bindings: display: bridge: document TH1520 MIPI DSI controller",
@@ -6378,7 +6435,8 @@
         "subject": "MAINTAINERS: add Zhihe A210"
     },
     "mail:20261121-b4-sg2042-efi-rtc-v1-1-19898b8ad497@iscas.ac.cn": {
-        "subject": "riscv: efi: Map runtime MMIO with device attributes"
+        "subject": "riscv: efi: Map runtime MMIO with device attributes",
+        "replacement": "commit:7d49d6e0898680925ea410cbb9d1a6a0e6441462"
     },
     "mail:20261121-b4-sg2042-efi-rtc-v1-2-19898b8ad497@iscas.ac.cn": {
         "subject": "clk: sophgo: sg2042-clkgen: Keep gates of reserved devices enabled",
@@ -6470,5 +6528,349 @@
     },
     "mail:20261125-eic7700-cpu-pll-postdiv-v1-2-b1ccd6339a20@iscas.ac.cn": {
         "subject": "clk: eswin: Use REFDIV and the post-dividers in the EIC7700 PLL rate"
+    },
+    "commit:e9bf49bbc4227048685c78f97e1446845760df4f": {
+        "subject": "RISC-V: KVM: Fix G-stage page table memory leak on VM destroy"
+    },
+    "commit:403daa3414a6ad1378082f97b3a8bec08a50c641": {
+        "subject": "RISC-V: KVM: Do not touch the envcfg CSRs on the SiFive P550"
+    },
+    "commit:7e3c6322940e13f6630d7cfdc5834f4e69cff4f7": {
+        "subject": "drm/amd/display: Add RGBA8888 surface pixel format support"
+    },
+    "commit:3024a6cb596a5ee5303d8516af8a13260b4a412a": {
+        "subject": "drm/amd/display: Fix DCE crossbar for RGBA8888 surface format"
+    },
+    "commit:20bca73f7af4c9eae0e3a0c52a45549c9c910523": {
+        "subject": "RISC-V: KVM: Flush TLBs *before* dropping mmu_lock, e.g. when yielding"
+    },
+    "commit:e774ecc89d78033aec4934d8fc2c059155e78958": {
+        "subject": "i2c: spacemit: Avoid sleeping during bus reset in atomic context"
+    },
+    "mail:20261125043639.249525-2-inochiama@gmail.com": {
+        "subject": "phy: core: Add common helper to add phy phandle device link",
+        "replacement": "mail:20261130063607.294823-2-inochiama@gmail.com"
+    },
+    "mail:20261125043639.249525-3-inochiama@gmail.com": {
+        "subject": "phy: core: Add common helper for get phy phandle by index",
+        "replacement": "mail:20261130063607.294823-3-inochiama@gmail.com"
+    },
+    "mail:20261125043639.249525-4-inochiama@gmail.com": {
+        "subject": "phy: core: Make phy_put() ignore NULL and error pointers",
+        "replacement": "mail:20261130063607.294823-4-inochiama@gmail.com"
+    },
+    "mail:20261125043639.249525-5-inochiama@gmail.com": {
+        "subject": "phy: core: Add phy bulk data helper functions",
+        "replacement": "mail:20261130063607.294823-5-inochiama@gmail.com"
+    },
+    "mail:20261125043639.249525-6-inochiama@gmail.com": {
+        "subject": "phy: core: Add managed phy bulk data helper functions",
+        "replacement": "mail:20261130063607.294823-6-inochiama@gmail.com"
+    },
+    "mail:20261125043639.249525-7-inochiama@gmail.com": {
+        "subject": "doc: phy: Document some bulk helper functions",
+        "replacement": "mail:20261130063607.294823-7-inochiama@gmail.com"
+    },
+    "mail:20261130-write_once-v8-1-3e98413e2d4c@kernel.org": {
+        "subject": "riscv: errata: Add C-SKY ERRATA WRITE_ONCE fixup"
+    },
+    "mail:20261202100001.1278152-1-amadeus@jmu.edu.cn": {
+        "subject": "riscv: dts: spacemit: correct regulator for BPI-F3"
+    },
+    "mail:20261202100001.1278152-2-amadeus@jmu.edu.cn": {
+        "subject": "riscv: dts: spacemit: sort nodes on BPI-F3"
+    },
+    "mail:20261203-b4-th1520-usb-phy-v6-1-2f78f81d6d78@iscas.ac.cn": {
+        "subject": "dt-bindings: phy: add T-Head TH1520 USB PHY"
+    },
+    "mail:20261203-b4-th1520-usb-phy-v6-2-2f78f81d6d78@iscas.ac.cn": {
+        "subject": "phy: add a driver for T-Head TH1520 USB PHY"
+    },
+    "mail:20261126-vl817-uneval-prop-v2-1-9640b58d37db@iscas.ac.cn": {
+        "subject": "dt-bindings: usb: vialab,vl817: derive subnodes from usb-hub.yaml"
+    },
+    "mail:20261125041523.242588-2-inochiama@gmail.com": {
+        "subject": "PCI: spacemit-k1: Add device data support"
+    },
+    "mail:20261125041523.242588-3-inochiama@gmail.com": {
+        "subject": "PCI: spacemit-k1: Add multiple PHY handles support"
+    },
+    "mail:20261125041523.242588-4-inochiama@gmail.com": {
+        "subject": "PCI: spacemit-k1: Add device id update helper"
+    },
+    "mail:20261125041523.242588-5-inochiama@gmail.com": {
+        "subject": "dt-bindings: PCI: snps,dw-pcie: Add msi-parent for MSI handle check"
+    },
+    "mail:20261125041523.242588-6-inochiama@gmail.com": {
+        "subject": "dt-bindings: PCI: spacemit: Introduce Spacemit K3 PCIe host controller"
+    },
+    "mail:20261125041523.242588-7-inochiama@gmail.com": {
+        "subject": "PCI: spacemit-k1: Add Spacemit K3 PCIe host controller support"
+    },
+    "mail:20261203-08-k3-ufs-support-v10-1-d7120b1be330@kernel.org": {
+        "subject": "scsi: ufs: spacemit: dt-bindings: Add UFS controller for K3 SoC"
+    },
+    "mail:20261203-08-k3-ufs-support-v10-2-d7120b1be330@kernel.org": {
+        "subject": "scsi: ufs: spacemit: k3: Add UFS Host Controller driver"
+    },
+    "mail:20261203-08-k3-ufs-add-dts-v6-1-8e0fe7290c6c@kernel.org": {
+        "subject": "riscv: dts: spacemit: k3: Add UFS support"
+    },
+    "mail:20261129-k3-display-v4-1-ce6cf7988202@gmail.com": {
+        "subject": "dt-bindings: display: spacemit: add K3 Saturn DPU controller"
+    },
+    "mail:20261129-k3-display-v4-2-ce6cf7988202@gmail.com": {
+        "subject": "dt-bindings: phy: add SpacemiT K3 Innosilicon DP PHY"
+    },
+    "mail:20261129-k3-display-v4-3-ce6cf7988202@gmail.com": {
+        "subject": "dt-bindings: display: spacemit: add K3 Innosilicon DP/eDP controller"
+    },
+    "mail:20261129-k3-display-v4-4-ce6cf7988202@gmail.com": {
+        "subject": "dt-bindings: soc: spacemit: allow eDP/DP PHY PLL pixel clocks on K3 APMU"
+    },
+    "mail:20261129-k3-display-v4-5-ce6cf7988202@gmail.com": {
+        "subject": "phy: spacemit: add Innosilicon DP TX PHY driver"
+    },
+    "mail:20261129-k3-display-v4-6-ce6cf7988202@gmail.com": {
+        "subject": "drm/spacemit: add Saturn DPU register model"
+    },
+    "mail:20261129-k3-display-v4-7-ce6cf7988202@gmail.com": {
+        "subject": "drm/spacemit: add Saturn DPU core types, cmdlist and display MMU"
+    },
+    "mail:20261129-k3-display-v4-8-ce6cf7988202@gmail.com": {
+        "subject": "drm/spacemit: add Saturn DPU hardware backend"
+    },
+    "mail:20261129-k3-display-v4-9-ce6cf7988202@gmail.com": {
+        "subject": "drm/spacemit: add Saturn DPU KMS pipeline"
+    },
+    "mail:20261129-k3-display-v4-10-ce6cf7988202@gmail.com": {
+        "subject": "drm/spacemit: add Saturn DPU DRM device driver"
+    },
+    "mail:20261129-k3-display-v4-11-ce6cf7988202@gmail.com": {
+        "subject": "drm/spacemit: add Innosilicon DP/eDP controller bridge driver"
+    },
+    "mail:20261129-k3-display-v4-12-ce6cf7988202@gmail.com": {
+        "subject": "MAINTAINERS: add SpacemiT K3 display driver entry"
+    },
+    "mail:20261129-k3-display-v4-13-ce6cf7988202@gmail.com": {
+        "subject": "riscv: dts: spacemit: k3: add display nodes"
+    },
+    "mail:20261129-k3-display-v4-14-ce6cf7988202@gmail.com": {
+        "subject": "riscv: dts: spacemit: k3-pico-itx: enable the DisplayPort output"
+    },
+    "mail:20261129-k3-display-v4-15-ce6cf7988202@gmail.com": {
+        "subject": "riscv: dts: spacemit: k3-com260-ifx: enable the DisplayPort output"
+    },
+    "mail:20261129-k3-display-v4-16-ce6cf7988202@gmail.com": {
+        "subject": "riscv: defconfig: spacemit: k3: enable display driver"
+    },
+    "mail:20261202141826.45757-2-yang.yicong@picoheart.com": {
+        "subject": "riscv: Make get_insn public for instruction fault handling",
+        "replacement": "mail:20261207150604.44872-2-yang.yicong@picoheart.com"
+    },
+    "mail:20261202141826.45757-3-yang.yicong@picoheart.com": {
+        "subject": "riscv: insn: Support decoding of CBO instructions",
+        "replacement": "mail:20261207150604.44872-3-yang.yicong@picoheart.com"
+    },
+    "mail:20261202141826.45757-4-yang.yicong@picoheart.com": {
+        "subject": "riscv: errata: Add init framework for picoheart errata",
+        "replacement": "mail:20261207150604.44872-4-yang.yicong@picoheart.com"
+    },
+    "mail:20261202141826.45757-5-yang.yicong@picoheart.com": {
+        "subject": "riscv: errata: picoheart: Add workaround for cbo.clean errata",
+        "replacement": "mail:20261207150604.44872-5-yang.yicong@picoheart.com"
+    },
+    "mail:20261202141826.45757-6-yang.yicong@picoheart.com": {
+        "subject": "riscv: errata: picoheart: Add workaround for AMOCASQ errata"
+    },
+    "mail:20261202-riscv-linearmapping-fix-v1-1-630be6b70a46@linux.spacemit.com": {
+        "subject": "riscv: prevent overflow in is_linear_mapping when CONFIG_MMU is not enabled"
+    },
+    "mail:20261202-riscv-linearmapping-fix-v1-2-630be6b70a46@linux.spacemit.com": {
+        "subject": "riscv: fix virt_addr_valid's linear mapping check"
+    },
+    "mail:20261201112641.493136-2-pinkesh.vaghela@einfochips.com": {
+        "subject": "riscv: dts: eswin: add reset generator for EIC7700 SoC"
+    },
+    "mail:20261201112641.493136-3-pinkesh.vaghela@einfochips.com": {
+        "subject": "riscv: dts: eswin: add clock generator for EIC7700 SoC"
+    },
+    "mail:20261201112641.493136-4-pinkesh.vaghela@einfochips.com": {
+        "subject": "riscv: dts: eswin: eic7700: add pinctrl support"
+    },
+    "mail:20261201112641.493136-5-pinkesh.vaghela@einfochips.com": {
+        "subject": "riscv: dts: eswin: add hsp bus node"
+    },
+    "mail:20261201112641.493136-6-pinkesh.vaghela@einfochips.com": {
+        "subject": "dt-bindings: i2c: dw: add ESWIN EIC7700 SoC I2C controller"
+    },
+    "mail:20261201112641.493136-7-pinkesh.vaghela@einfochips.com": {
+        "subject": "riscv: dts: eswin: add I2C controller support"
+    },
+    "mail:20261201112641.493136-8-pinkesh.vaghela@einfochips.com": {
+        "subject": "riscv: dts: eswin: add watchdog support"
+    },
+    "mail:20261204-spacemit-soc-timer-v5-1-c863b6ffc645@linux.spacemit.com": {
+        "subject": "dt-bindings: timer: Add SpacemiT K1 timer"
+    },
+    "mail:20261204-spacemit-soc-timer-v5-2-c863b6ffc645@linux.spacemit.com": {
+        "subject": "clocksource/drivers/spacemit: Add K1 timer support"
+    },
+    "mail:20261204-spacemit-soc-timer-v5-3-c863b6ffc645@linux.spacemit.com": {
+        "subject": "riscv: dts: spacemit: Add the K1 APB timer"
+    },
+    "mail:20261204-spacemit-soc-timer-v5-4-c863b6ffc645@linux.spacemit.com": {
+        "subject": "riscv: dts: spacemit: Add the K3 APB timer"
+    },
+    "mail:20261204-spacemit-soc-timer-v5-5-c863b6ffc645@linux.spacemit.com": {
+        "subject": "MAINTAINERS: Add entry for SpacemiT timer"
+    },
+    "mail:20261203-fix-bpf3-eeprom-v2-1-4e62be7bf32a@gmail.com": {
+        "subject": "riscv: dts: spacemit: k1-bananapi-f3: fix EEPROM page size"
+    },
+    "mail:20261203-fix-bpf3-eeprom-v2-2-4e62be7bf32a@gmail.com": {
+        "subject": "riscv: dts: spacemit: k1-bananapi-cm6: fix core board EEPROM page size"
+    },
+    "mail:20261203-fix-bpf3-eeprom-v2-3-4e62be7bf32a@gmail.com": {
+        "subject": "riscv: dts: spacemit: k1-orangepi-r2s: fix EEPROM page size"
+    },
+    "mail:20261203-fix-bpf3-eeprom-v2-4-4e62be7bf32a@gmail.com": {
+        "subject": "riscv: dts: spacemit: k1-orangepi-rv2: fix EEPROM page size"
+    },
+    "mail:20261125-09-k3-dt-minor-misc-v1-1-dd887a8eb326@kernel.org": {
+        "subject": "riscv: dts: spacemit: k3: Rename PMIC node"
+    },
+    "mail:20261125-09-k3-dt-minor-misc-v1-2-dd887a8eb326@kernel.org": {
+        "subject": "riscv: dts: spacemit: k3: Use Pin Macro"
+    },
+    "mail:20261125-09-k3-dt-minor-misc-v1-3-dd887a8eb326@kernel.org": {
+        "subject": "riscv: dts: spacemit: k3: Add alias for MicroSD Card"
+    },
+    "mail:20261125-09-k3-dt-minor-misc-v1-4-dd887a8eb326@kernel.org": {
+        "subject": "riscv: dts: spacemit: k3: Set CD pin bias"
+    },
+    "mail:20261125-07-k3-sdhci-dts-v2-1-a069659ba025@kernel.org": {
+        "subject": "dt-bindings: mmc: spacemit,sdhci: Add tx delay property"
+    },
+    "mail:20261125-07-k3-sdhci-dts-v2-2-a069659ba025@kernel.org": {
+        "subject": "mmc: sdhci-of-k1: Add TX tuning parameter"
+    },
+    "mail:20261201-07-k3-sdhci-fix-v2-1-539d59063418@kernel.org": {
+        "subject": "mmc: sdhci-of-k1: No pinctrl state switching"
+    },
+    "mail:20261201-07-k3-sdhci-fix-v2-2-539d59063418@kernel.org": {
+        "subject": "mmc: sdhci-of-k1: Handle clock probe deferral"
+    },
+    "mail:20261201-07-k3-sdhci-fix-v2-3-539d59063418@kernel.org": {
+        "subject": "mmc: sdhci-of-k1: Drop duplicated voltage settings"
+    },
+    "mail:20261201-07-k3-sdhci-fix-v2-4-539d59063418@kernel.org": {
+        "subject": "mmc: sdhci-of-k1: Improve power control"
+    },
+    "mail:20261201-07-k3-sdhci-fix-v2-5-539d59063418@kernel.org": {
+        "subject": "mmc: sdhci-of-k1: Configure PHY mode"
+    },
+    "mail:20261201-07-k3-sdhci-fix-v2-6-539d59063418@kernel.org": {
+        "subject": "mmc: sdhci-of-k1: Use finest delay granularity for RX tuning"
+    },
+    "mail:20261201-07-k3-sdhci-fix-v2-7-539d59063418@kernel.org": {
+        "subject": "mmc: sdhci-of-k1: Improve RX tuning window"
+    },
+    "mail:20261201-07-k3-sdhci-fix-v2-8-539d59063418@kernel.org": {
+        "subject": "mmc: sdhci-of-k1: Implement SD clock gating for voltage switch"
+    },
+    "mail:20261129-sswi-v1-1-003d9b8b9588@kernel.org": {
+        "subject": "irqchip/aclint-sswi: Use generic probe for the XuanTie C9XX variant"
+    },
+    "mail:20261110-riscv-pci-mmap-wc-v1-1-1d16fb8c74b4@kernel.org": {
+        "subject": "riscv: pci: allow write-combining mmap of PCI BARs"
+    },
+    "mail:20261130082259.2524917-1-anup.patel@oss.qualcomm.com": {
+        "subject": "RISC-V: KVM: Sanitize TLB on both previous and next host CPU"
+    },
+    "mail:20261201-srd3-10-phy-reset-v1-1-8ed7d97ee80c@iscas.ac.cn": {
+        "subject": "riscv: dts: sophgo: sophgo-srd3-10: Increase PHY reset deassert delay"
+    },
+    "mail:20261203053317.24927-1-youzih27@gmail.com": {
+        "subject": "riscv: misaligned: Do not decode cm.push as c.fsdsp without Zcd",
+        "replacement": "mail:20261207055655.3554582-2-youzih27@gmail.com"
+    },
+    "mail:20261206132617.1644596-1-anup.patel@oss.qualcomm.com": {
+        "subject": "RISC-V: KVM: Flush TLBs before dropping mmu_lock when yielding"
+    },
+    "mail:20261207-meles-emmc-fix-v1-1-1d532de0fc82@iscas.ac.cn": {
+        "subject": "riscv: dts: thead: meles: run the eMMC at HS400"
+    },
+    "mail:20261207-th1520-aclint-v1-1-44c738580a61@iscas.ac.cn": {
+        "subject": "dt-bindings: interrupt-controller: thead,c900-aclint-mswi: Add T-HEAD TH1520"
+    },
+    "mail:20261207-th1520-aclint-v1-2-44c738580a61@iscas.ac.cn": {
+        "subject": "dt-bindings: interrupt-controller: thead,c900-aclint-sswi: Add T-HEAD TH1520"
+    },
+    "mail:20261207-th1520-aclint-v1-3-44c738580a61@iscas.ac.cn": {
+        "subject": "dt-bindings: timer: thead,c900-aclint-mtimer: Add T-HEAD TH1520"
+    },
+    "mail:20261207-th1520-aclint-v1-4-44c738580a61@iscas.ac.cn": {
+        "subject": "riscv: dts: thead: th1520: describe the CLINT as ACLINT devices"
+    },
+    "mail:20261130063607.294823-2-inochiama@gmail.com": {
+        "subject": "phy: core: Add common helper to add phy phandle device link"
+    },
+    "mail:20261130063607.294823-3-inochiama@gmail.com": {
+        "subject": "phy: core: Add common helper for get phy phandle by index"
+    },
+    "mail:20261130063607.294823-4-inochiama@gmail.com": {
+        "subject": "phy: core: Make phy_put() ignore NULL and error pointers"
+    },
+    "mail:20261130063607.294823-5-inochiama@gmail.com": {
+        "subject": "phy: core: Add phy bulk data helper functions"
+    },
+    "mail:20261130063607.294823-6-inochiama@gmail.com": {
+        "subject": "phy: core: Add managed phy bulk data helper functions"
+    },
+    "mail:20261130063607.294823-7-inochiama@gmail.com": {
+        "subject": "doc: phy: Document some bulk helper functions"
+    },
+    "mail:20261207150604.44872-2-yang.yicong@picoheart.com": {
+        "subject": "riscv: Make get_insn public for instruction fault handling"
+    },
+    "mail:20261207150604.44872-3-yang.yicong@picoheart.com": {
+        "subject": "riscv: insn: Support decoding of CBO instructions"
+    },
+    "mail:20261207150604.44872-4-yang.yicong@picoheart.com": {
+        "subject": "riscv: errata: Add init framework for picoheart errata"
+    },
+    "mail:20261207150604.44872-5-yang.yicong@picoheart.com": {
+        "subject": "riscv: errata: picoheart: Add workaround for cbo.clean errata"
+    },
+    "mail:20261112-imsic-remote-sync-irqwork-v2-2-680f65b24ff6@linux.dev": {
+        "subject": "irqchip/riscv-imsic: Complete vector moves without a timer"
+    },
+    "mail:20261202-riscv-marchid-fix-v2-1-df424036f330@linux.spacemit.com": {
+        "subject": "riscv: cpu: Fix incorrect cached machine IDs on secondary harts"
+    },
+    "mail:20261204033718.5858-1-evers_chen@163.com": {
+        "subject": "riscv: mm: Disable GCOV instrumentation in set_satp_mode()"
+    },
+    "mail:20261207055655.3554582-2-youzih27@gmail.com": {
+        "subject": "riscv: misaligned: Do not decode cm.push as c.fsdsp without Zcd"
+    },
+    "mail:20261207145224.606771-1-tanchi25@mails.ucas.ac.cn": {
+        "subject": "RISC-V: KVM: Fix CSR restore after vCPU migration"
+    },
+    "commit:d0fc6fab20460add1f27402cd8b945d094a56b21": {
+        "subject": "riscv: hwprobe: initialize pair->value in hwprobe_one_pair()"
+    },
+    "commit:8e2501e1494c8d27f62eb8d36bba5af465f48962": {
+        "subject": "cache: sifive_ccache: Add StarFive JH7110 SoC support"
+    },
+    "commit:168cae7e87463c34758db2b51537937a29b753f1": {
+        "subject": "reset: spacemit: Fix the RCPU2 PWM reset registers"
+    },
+    "commit:7d49d6e0898680925ea410cbb9d1a6a0e6441462": {
+        "subject": "riscv: efi: Map runtime MMIO with device attributes"
+    },
+    "commit:b69bcb13ed7024a84d6cd8ad330f1e32782fcf28": {
+        "subject": "riscv: misaligned: Make enabling delegation depend on NONPORTABLE"
     }
 }
