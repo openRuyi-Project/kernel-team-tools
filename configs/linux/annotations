@@ -9992,7 +9992,7 @@ CONFIG_SOUND_OSS_CORE                           policy<{'x86_64': 'y'}>
 CONFIG_SOUND_OSS_CORE_PRECLAIM                  policy<{'x86_64': 'n'}>
 CONFIG_SP5100_TCO                               policy<{'x86_64': 'm'}>
 CONFIG_SPACEMIT_CCU                             policy<{'riscv64': 'y'}>
-CONFIG_SPACEMIT_INNO_DP                         policy<{'riscv64': 'm'}>
+CONFIG_SPACEMIT_INNO_DP                         policy<{'riscv64': 'y'}>
 CONFIG_SPACEMIT_K1_CCU                          policy<{'riscv64': 'y'}>
 CONFIG_SPACEMIT_K1_EMAC                         policy<{'riscv64': 'm'}>
 CONFIG_SPACEMIT_K1_TSENSOR                      policy<{'riscv64': 'm'}>
