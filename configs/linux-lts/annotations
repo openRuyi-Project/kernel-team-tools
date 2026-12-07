@@ -626,12 +626,12 @@ CONFIG_ARM_AMBA                                 policy<{'riscv64': 'y'}>
 CONFIG_ARM_HISI_UNCORE_DEVFREQ                  policy<{'riscv64': 'n'}>
 CONFIG_ARM_MHU                                  policy<{'riscv64': 'n'}>
 CONFIG_ARM_MHU_V2                               policy<{'riscv64': 'n'}>
-CONFIG_ARM_SCMI_CPUFREQ                         policy<{'riscv64': 'n'}>
+CONFIG_ARM_SCMI_CPUFREQ                         policy<{'riscv64': 'm'}>
 CONFIG_ARM_SCMI_DEBUG_COUNTERS                  policy<{'riscv64': 'n'}>
 CONFIG_ARM_SCMI_HAVE_SHMEM                      policy<{'riscv64': 'y'}>
 CONFIG_ARM_SCMI_HAVE_TRANSPORT                  policy<{'riscv64': 'y'}>
 CONFIG_ARM_SCMI_PERF_DOMAIN                     policy<{'riscv64': 'y'}>
-CONFIG_ARM_SCMI_POWER_CONTROL                   policy<{'riscv64': 'n'}>
+CONFIG_ARM_SCMI_POWER_CONTROL                   policy<{'riscv64': 'm'}>
 CONFIG_ARM_SCMI_POWER_DOMAIN                    policy<{'riscv64': 'y'}>
 CONFIG_ARM_SCMI_PROTOCOL                        policy<{'riscv64': 'y', 'x86_64': 'n'}>
 CONFIG_ARM_SCMI_QUIRKS                          policy<{'riscv64': 'y'}>
@@ -7297,7 +7297,7 @@ CONFIG_PINCTRL_METEORPOINT                      policy<{'x86_64': 'm'}>
 CONFIG_PINCTRL_MICROCHIP_SGPIO                  policy<{'riscv64': 'n'}>
 CONFIG_PINCTRL_OCELOT                           policy<{'riscv64': 'n'}>
 CONFIG_PINCTRL_RENESAS                          policy<{'riscv64': 'y'}>
-CONFIG_PINCTRL_SCMI                             policy<{'riscv64': 'n'}>
+CONFIG_PINCTRL_SCMI                             policy<{'riscv64': 'm'}>
 CONFIG_PINCTRL_SINGLE                           policy<{'riscv64': 'n'}>
 CONFIG_PINCTRL_SOPHGO_COMMON                    policy<{'riscv64': 'y'}>
 CONFIG_PINCTRL_SOPHGO_CV1800B                   policy<{'riscv64': 'n'}>
@@ -7727,7 +7727,7 @@ CONFIG_REGULATOR_AD5398                         policy<{'riscv64': 'n', 'x86_64'
 CONFIG_REGULATOR_ADP5055                        policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_REGULATOR_ARIZONA_LDO1                   policy<{'x86_64': 'm'}>
 CONFIG_REGULATOR_ARIZONA_MICSUPP                policy<{'x86_64': 'm'}>
-CONFIG_REGULATOR_ARM_SCMI                       policy<{'riscv64': 'n'}>
+CONFIG_REGULATOR_ARM_SCMI                       policy<{'riscv64': 'm'}>
 CONFIG_REGULATOR_AS3711                         policy<{'x86_64': 'm'}>
 CONFIG_REGULATOR_ATC260X                        policy<{'x86_64': 'm'}>
 CONFIG_REGULATOR_AW37503                        policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -8577,7 +8577,7 @@ CONFIG_SENSORS_AMC6821                          policy<{'riscv64': 'm', 'x86_64'
 CONFIG_SENSORS_APDS990X                         policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_SENSORS_APPLESMC                         policy<{'x86_64': 'm'}>
 CONFIG_SENSORS_AQUACOMPUTER_D5NEXT              policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_SENSORS_ARM_SCMI                         policy<{'riscv64': 'n'}>
+CONFIG_SENSORS_ARM_SCMI                         policy<{'riscv64': 'm'}>
 CONFIG_SENSORS_AS370                            policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_SENSORS_ASB100                           policy<{'x86_64': 'm'}>
 CONFIG_SENSORS_ASC7621                          policy<{'riscv64': 'm', 'x86_64': 'm'}>
