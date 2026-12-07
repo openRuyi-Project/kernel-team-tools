@@ -11245,6 +11245,7 @@ CONFIG_VDPA_SIM                                 policy<{'x86_64': 'n'}>
 CONFIG_VDPA_USER                                policy<{'x86_64': 'm'}>
 CONFIG_VDSO_DATASTORE                           policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_VDSO_GETRANDOM                           policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_VDSO_UNALIGNED_PACKED                    policy<{'riscv64': 'y'}>
 CONFIG_VEML3235                                 policy<{'x86_64': 'm'}>
 CONFIG_VEML3328                                 policy<{'x86_64': 'n'}>
 CONFIG_VEML6030                                 policy<{'x86_64': 'm'}>
