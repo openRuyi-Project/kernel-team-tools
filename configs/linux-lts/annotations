@@ -7203,6 +7203,7 @@ CONFIG_PERF_EVENTS_AMD_UNCORE                   policy<{'x86_64': 'm'}>
 CONFIG_PERF_EVENTS_INTEL_CSTATE                 policy<{'x86_64': 'y'}>
 CONFIG_PERF_EVENTS_INTEL_RAPL                   policy<{'x86_64': 'y'}>
 CONFIG_PERF_EVENTS_INTEL_UNCORE                 policy<{'x86_64': 'y'}>
+CONFIG_PERF_GUEST_MEDIATED_PMU                  policy<{'x86_64': 'y'}>
 CONFIG_PERSISTENT_HUGE_ZERO_FOLIO               policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_PERSISTENT_KEYRINGS                      policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_PER_VMA_LOCK                             policy<{'riscv64': 'y', 'x86_64': 'y'}>
