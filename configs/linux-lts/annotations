@@ -10230,6 +10230,7 @@ CONFIG_TEXTSEARCH_FSM                           policy<{'riscv64': 'm', 'x86_64'
 CONFIG_TEXTSEARCH_KMP                           policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_TH1520_AON_PROTOCOL                      policy<{'riscv64': 'y'}>
 CONFIG_TH1520_PM_DOMAINS                        policy<{'riscv64': 'm'}>
+CONFIG_THEAD_C900_ACLINT_STIMER                 policy<{'riscv64': 'y'}>
 CONFIG_THEAD_TH1520_MBOX                        policy<{'riscv64': 'y'}>
 CONFIG_THERMAL                                  policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_THERMAL_CORE_TESTING                     policy<{'riscv64': 'n', 'x86_64': 'n'}>
@@ -11806,7 +11807,6 @@ CONFIG_ZD1211RW                                 policy<{'x86_64': 'm'}>
 CONFIG_ZD1211RW_DEBUG                           policy<{'x86_64': 'n'}>
 CONFIG_ZEROPLUS_FF                              policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_ZERO_CALL_USED_REGS                      policy<{'riscv64': 'n', 'x86_64': 'y'}>
-CONFIG_ZHIHE_A210_MBOX                          policy<{'riscv64': 'y'}>
 CONFIG_ZIIRAVE_WATCHDOG                         policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_ZISOFS                                   policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_ZL3073X                                  policy<{'x86_64': 'm'}>
