@@ -4353,7 +4353,7 @@ CONFIG_INPUT_ATI_REMOTE2                        policy<{'riscv64': 'n', 'x86_64'
 CONFIG_INPUT_ATLAS_BTNS                         policy<{'x86_64': 'm'}>
 CONFIG_INPUT_ATMEL_CAPTOUCH                     policy<{'riscv64': 'n'}>
 CONFIG_INPUT_AW86927                            policy<{'riscv64': 'n', 'x86_64': 'n'}>
-CONFIG_INPUT_AXP20X_PEK                         policy<{'x86_64': 'm'}>
+CONFIG_INPUT_AXP20X_PEK                         policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_INPUT_BMA150                             policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_INPUT_CM109                              policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_INPUT_CMA3000                            policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -5541,8 +5541,8 @@ CONFIG_MFD_ATC260X                              policy<{'x86_64': 'm'}>
 CONFIG_MFD_ATC260X_I2C                          policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_MFD_ATMEL_FLEXCOM                        policy<{'riscv64': 'n'}>
 CONFIG_MFD_ATMEL_HLCDC                          policy<{'riscv64': 'n'}>
-CONFIG_MFD_AXP20X                               policy<{'x86_64': 'm'}>
-CONFIG_MFD_AXP20X_I2C                           policy<{'riscv64': 'n', 'x86_64': 'm'}>
+CONFIG_MFD_AXP20X                               policy<{'riscv64': 'y', 'x86_64': 'm'}>
+CONFIG_MFD_AXP20X_I2C                           policy<{'riscv64': 'y', 'x86_64': 'm'}>
 CONFIG_MFD_BCM590XX                             policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_MFD_BD9571MWV                            policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_MFD_BQ257XX                              policy<{'riscv64': 'n', 'x86_64': 'n'}>
@@ -7269,6 +7269,7 @@ CONFIG_PINCTRL_ALDERLAKE                        policy<{'x86_64': 'm'}>
 CONFIG_PINCTRL_AMD                              policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_PINCTRL_AMDISP                           policy<{'x86_64': 'm'}>
 CONFIG_PINCTRL_AW9523                           policy<{'riscv64': 'n'}>
+CONFIG_PINCTRL_AXP209                           policy<{'riscv64': 'n'}>
 CONFIG_PINCTRL_BAYTRAIL                         policy<{'x86_64': 'y'}>
 CONFIG_PINCTRL_BROXTON                          policy<{'x86_64': 'm'}>
 CONFIG_PINCTRL_CANNONLAKE                       policy<{'x86_64': 'm'}>
@@ -7734,7 +7735,7 @@ CONFIG_REGULATOR_ARM_SCMI                       policy<{'riscv64': 'm'}>
 CONFIG_REGULATOR_AS3711                         policy<{'x86_64': 'm'}>
 CONFIG_REGULATOR_ATC260X                        policy<{'x86_64': 'm'}>
 CONFIG_REGULATOR_AW37503                        policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_REGULATOR_AXP20X                         policy<{'x86_64': 'm'}>
+CONFIG_REGULATOR_AXP20X                         policy<{'riscv64': 'y', 'x86_64': 'm'}>
 CONFIG_REGULATOR_BCM590XX                       policy<{'x86_64': 'm'}>
 CONFIG_REGULATOR_BD9571MWV                      policy<{'x86_64': 'm'}>
 CONFIG_REGULATOR_DA903X                         policy<{'x86_64': 'm'}>
@@ -7749,7 +7750,7 @@ CONFIG_REGULATOR_DEBUG                          policy<{'riscv64': 'n', 'x86_64'
 CONFIG_REGULATOR_FAN53555                       policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_REGULATOR_FAN53880                       policy<{'riscv64': 'n'}>
 CONFIG_REGULATOR_FIXED_VOLTAGE                  policy<{'riscv64': 'y', 'x86_64': 'm'}>
-CONFIG_REGULATOR_GPIO                           policy<{'riscv64': 'n', 'x86_64': 'm'}>
+CONFIG_REGULATOR_GPIO                           policy<{'riscv64': 'y', 'x86_64': 'm'}>
 CONFIG_REGULATOR_ISL6271A                       policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_REGULATOR_ISL9305                        policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_REGULATOR_LM363X                         policy<{'x86_64': 'm'}>
