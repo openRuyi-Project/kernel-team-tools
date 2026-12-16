@@ -10037,7 +10037,7 @@ CONFIG_SPI_AXI_SPI_ENGINE                       policy<{'riscv64': 'n', 'x86_64'
 CONFIG_SPI_BITBANG                              policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_SPI_BUTTERFLY                            policy<{'x86_64': 'm'}>
 CONFIG_SPI_CADENCE                              policy<{'riscv64': 'm', 'x86_64': 'm'}>
-CONFIG_SPI_CADENCE_QUADSPI                      policy<{'riscv64': 'n'}>
+CONFIG_SPI_CADENCE_QUADSPI                      policy<{'riscv64': 'm'}>
 CONFIG_SPI_CADENCE_XSPI                         policy<{'riscv64': 'n'}>
 CONFIG_SPI_CH341                                policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_SPI_DEBUG                                policy<{'riscv64': 'n', 'x86_64': 'n'}>
