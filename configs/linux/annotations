@@ -7294,7 +7294,6 @@ CONFIG_PHY_CAN_TRANSCEIVER                      policy<{'riscv64': 'n', 'x86_64'
 CONFIG_PHY_COMMON_PROPS                         policy<{'x86_64': 'y'}>
 CONFIG_PHY_CPCAP_USB                            policy<{'x86_64': 'm'}>
 CONFIG_PHY_EIC7700_SATA                         policy<{'riscv64': 'm'}>
-CONFIG_PHY_GOOGLE_USB                           policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_PHY_INTEL_LGM_EMMC                       policy<{'x86_64': 'm'}>
 CONFIG_PHY_MAPPHONE_MDM6600                     policy<{'riscv64': 'n'}>
 CONFIG_PHY_NXP_PTN3222                          policy<{'riscv64': 'n'}>
