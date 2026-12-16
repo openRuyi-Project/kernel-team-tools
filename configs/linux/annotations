@@ -2859,6 +2859,7 @@ CONFIG_DWMAC_SUN8I                              policy<{'riscv64': 'm'}>
 CONFIG_DWMAC_SUNXI                              policy<{'riscv64': 'm'}>
 CONFIG_DWMAC_THEAD                              policy<{'riscv64': 'm'}>
 CONFIG_DWMAC_ULTRARISC                          policy<{'riscv64': 'm'}>
+CONFIG_DW_APB_TIMER                             policy<{'riscv64': 'y'}>
 CONFIG_DW_AXI_DMAC                              policy<{'riscv64': 'n'}>
 CONFIG_DW_DMAC                                  policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_DW_DMAC_CORE                             policy<{'riscv64': 'm', 'x86_64': 'm'}>
@@ -2998,6 +2999,8 @@ CONFIG_ERRATA_SIFIVE_MAL_9092                   policy<{'riscv64': 'y'}>
 CONFIG_ERRATA_SPACEMIT                          policy<{'riscv64': 'y'}>
 CONFIG_ERRATA_SPACEMIT_WRS_NTO                  policy<{'riscv64': 'y'}>
 CONFIG_ERRATA_THEAD                             policy<{'riscv64': 'y'}>
+CONFIG_ERRATA_THEAD_LRSC_BACKOFF                policy<{'riscv64': 'n', 'riscv64-rva20': 'y'}>
+CONFIG_ERRATA_THEAD_SG2042_CMO_CLEAN            policy<{'riscv64-rva20': 'y'}>
 CONFIG_ET131X                                   policy<{'x86_64': 'm'}>
 CONFIG_ETHERNET                                 policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_ETHOC                                    policy<{'riscv64': 'm', 'x86_64': 'm'}>
@@ -9077,6 +9080,7 @@ CONFIG_SFC_SIENA_SRIOV                          policy<{'x86_64': 'y'}>
 CONFIG_SFC_SRIOV                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SFP                                      policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_SF_PDMA                                  policy<{'riscv64': 'n', 'x86_64': 'm'}>
+CONFIG_SG2042_TIMER                             policy<{'riscv64': 'y'}>
 CONFIG_SGETMASK_SYSCALL                         policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_SGI_PARTITION                            policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_SGL_ALLOC                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
