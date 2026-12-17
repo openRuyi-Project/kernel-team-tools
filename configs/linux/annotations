@@ -45,6 +45,9 @@ CONFIG_RISCV_ISA_XLINUXMEMALIAS                 note<'Physical memory aliases fo
 CONFIG_RISCV_ISA_XTHEADVECTOR                   policy<{'riscv64': 'n', 'riscv64-rva20': 'y'}>
 CONFIG_RISCV_ISA_XTHEADVECTOR                   note<'T-Head vector 0.7.1 - non-RVA23'>
 
+CONFIG_SG2042_TIMER                             policy<{'riscv64': 'y'}>
+CONFIG_SG2042_TIMER                             note<'Pisces (dual-socket SG2042) needs this timer'>
+
 CONFIG_THEAD_TH1520_MBOX                        policy<{'riscv64': 'y'}>
 CONFIG_THEAD_TH1520_MBOX                        note<'A210 SCMI needs this mailbox early - keep built in'>
 
@@ -9077,7 +9080,6 @@ CONFIG_SFC_SIENA_SRIOV                          policy<{'x86_64': 'y'}>
 CONFIG_SFC_SRIOV                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SFP                                      policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_SF_PDMA                                  policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_SG2042_TIMER                             policy<{'riscv64': 'y'}>
 CONFIG_SGETMASK_SYSCALL                         policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_SGI_PARTITION                            policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_SGL_ALLOC                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
