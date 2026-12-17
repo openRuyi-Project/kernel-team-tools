@@ -2618,7 +2618,8 @@
     "commit:d3eba21c71708746672587f1de2cc33e6a10d61a": {
         "subject": "scsi: ufs: core: Introduce a new ufshcd vops negotiate_pwr_mode()",
         "merged": [
-            "v7.1-rc1"
+            "v7.1-rc1",
+            "v6.18.68"
         ]
     },
     "commit:c91c83671642d6140b703e999e2aff2d7ad57c74": {
@@ -6582,7 +6583,10 @@
         "subject": "drm/amd/display: Fix DCE crossbar for RGBA8888 surface format"
     },
     "commit:20bca73f7af4c9eae0e3a0c52a45549c9c910523": {
-        "subject": "RISC-V: KVM: Flush TLBs *before* dropping mmu_lock, e.g. when yielding"
+        "subject": "RISC-V: KVM: Flush TLBs *before* dropping mmu_lock, e.g. when yielding",
+        "merged": [
+            "v7.3.9"
+        ]
     },
     "commit:e774ecc89d78033aec4934d8fc2c059155e78958": {
         "subject": "i2c: spacemit: Avoid sleeping during bus reset in atomic context"
