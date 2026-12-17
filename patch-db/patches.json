@@ -5461,10 +5461,12 @@
         "subject": "riscv: dts: spacemit: k3-com260-ifx: Add PCIe nodes"
     },
     "mail:20261023-riscv-kexec-cma-fixes-v1-1-825b90ea23c4@iscas.ac.cn": {
-        "subject": "riscv: kexec: Disable the MMU before walking the entry list"
+        "subject": "riscv: kexec: Disable the MMU before walking the entry list",
+        "replacement": "mail:20261211-riscv-kexec-cma-fixes-v2-1-839d5393018f@iscas.ac.cn"
     },
     "mail:20261023-riscv-kexec-cma-fixes-v1-2-825b90ea23c4@iscas.ac.cn": {
-        "subject": "riscv: kexec_file: Pair PC-relative low parts with their high parts"
+        "subject": "riscv: kexec_file: Pair PC-relative low parts with their high parts",
+        "replacement": "mail:20261211-riscv-kexec-cma-fixes-v2-2-839d5393018f@iscas.ac.cn"
     },
     "mail:20261023-riscv-kexec-cma-fixes-v1-3-825b90ea23c4@iscas.ac.cn": {
         "subject": "kexec_file: Honor the segment alignment for CMA allocations"
@@ -6278,19 +6280,24 @@
         "subject": "pmdomain: spacemit: Add power domain driver"
     },
     "mail:20261118153448.375639-2-zhengxingda@iscas.ac.cn": {
-        "subject": "drm/verisilicon: disable the output before enabling it"
+        "subject": "drm/verisilicon: disable the output before enabling it",
+        "replacement": "commit:c0fb88e2e8ad086cffb4d1f85a8d31cb77ad66a3"
     },
     "mail:20261118153448.375639-3-zhengxingda@iscas.ac.cn": {
-        "subject": "drm/verisilicon: fix DC8200 primary plane disable clearing FB_EN"
+        "subject": "drm/verisilicon: fix DC8200 primary plane disable clearing FB_EN",
+        "replacement": "commit:ffcdbd36612d090ac1f1cddd971129c85f81538f"
     },
     "mail:20261118153448.375639-4-zhengxingda@iscas.ac.cn": {
-        "subject": "drm/verisilicon: nuke planes' atomic_enable hooks"
+        "subject": "drm/verisilicon: nuke planes' atomic_enable hooks",
+        "replacement": "commit:a32ae042830e7922ec77d0cbc7b8098eab5d58b4"
     },
     "mail:20261118153448.375639-5-zhengxingda@iscas.ac.cn": {
-        "subject": "drm/verisilicon: check old state CRTC in plane atomic_disable"
+        "subject": "drm/verisilicon: check old state CRTC in plane atomic_disable",
+        "replacement": "commit:e75c12ea2f5cdcd079aaedf800a419105aaf8cd3"
     },
     "mail:20261118153448.375639-6-zhengxingda@iscas.ac.cn": {
-        "subject": "drm/verisilicon: nuke planes' atomic_disable hooks"
+        "subject": "drm/verisilicon: nuke planes' atomic_disable hooks",
+        "replacement": "commit:7f0cea520a82d1dcf2a16e6ae09c16a1d37cbdf2"
     },
     "mail:20261119050049.174124-1-evers_chen@163.com": {
         "subject": "riscv: mm: Disable GCOV instrumentation in set_satp_mode()",
@@ -6400,7 +6407,8 @@
         "subject": "firmware: arm: scmi: Drop the ARM architecture dependency"
     },
     "mail:20261121-a210-scmi-v4-1-4a795a0a9fc9@iscas.ac.cn": {
-        "subject": "riscv: add Zhihe A210 support"
+        "subject": "riscv: add Zhihe A210 support",
+        "replacement": "mail:20261214-a210-scmi-v5-1-11697f355c38@iscas.ac.cn"
     },
     "mail:20261121-a210-scmi-v4-2-4a795a0a9fc9@iscas.ac.cn": {
         "subject": "dt-bindings: mailbox: add Zhihe A210 AP to E902 mailbox"
@@ -6409,34 +6417,44 @@
         "subject": "mailbox: add Zhihe A210 AP to E902 mailbox driver"
     },
     "mail:20261121-a210-scmi-v4-4-4a795a0a9fc9@iscas.ac.cn": {
-        "subject": "dt-bindings: interrupt-controller: add Zhihe A210 PLIC"
+        "subject": "dt-bindings: interrupt-controller: add Zhihe A210 PLIC",
+        "replacement": "mail:20261214-a210-scmi-v5-3-11697f355c38@iscas.ac.cn"
     },
     "mail:20261121-a210-scmi-v4-5-4a795a0a9fc9@iscas.ac.cn": {
-        "subject": "dt-bindings: riscv: add Melon Pi V1 and V2"
+        "subject": "dt-bindings: riscv: add Melon Pi V1 and V2",
+        "replacement": "mail:20261214-a210-scmi-v5-4-11697f355c38@iscas.ac.cn"
     },
     "mail:20261121-a210-scmi-v4-6-4a795a0a9fc9@iscas.ac.cn": {
-        "subject": "dt-bindings: timer: add Zhihe A210 CLINT"
+        "subject": "dt-bindings: timer: add Zhihe A210 CLINT",
+        "replacement": "mail:20261214-a210-scmi-v5-5-11697f355c38@iscas.ac.cn"
     },
     "mail:20261121-a210-scmi-v4-7-4a795a0a9fc9@iscas.ac.cn": {
-        "subject": "dt-bindings: serial: snps-dw-apb-uart: add Zhihe A210 UART"
+        "subject": "dt-bindings: serial: snps-dw-apb-uart: add Zhihe A210 UART",
+        "replacement": "mail:20261214-a210-scmi-v5-6-11697f355c38@iscas.ac.cn"
     },
     "mail:20261121-a210-scmi-v4-8-4a795a0a9fc9@iscas.ac.cn": {
-        "subject": "riscv: dts: zhihe: add A210 core support"
+        "subject": "riscv: dts: zhihe: add A210 core support",
+        "replacement": "mail:20261214-a210-scmi-v5-7-11697f355c38@iscas.ac.cn"
     },
     "mail:20261121-a210-scmi-v4-9-4a795a0a9fc9@iscas.ac.cn": {
-        "subject": "riscv: dts: zhihe: add A210 UARTs"
+        "subject": "riscv: dts: zhihe: add A210 UARTs",
+        "replacement": "mail:20261214-a210-scmi-v5-8-11697f355c38@iscas.ac.cn"
     },
     "mail:20261121-a210-scmi-v4-10-4a795a0a9fc9@iscas.ac.cn": {
-        "subject": "riscv: dts: zhihe: add A210 module memory"
+        "subject": "riscv: dts: zhihe: add A210 module memory",
+        "replacement": "mail:20261214-a210-scmi-v5-9-11697f355c38@iscas.ac.cn"
     },
     "mail:20261121-a210-scmi-v4-11-4a795a0a9fc9@iscas.ac.cn": {
-        "subject": "riscv: dts: zhihe: add Melon Pi V1 and V2"
+        "subject": "riscv: dts: zhihe: add Melon Pi V1 and V2",
+        "replacement": "mail:20261214-a210-scmi-v5-10-11697f355c38@iscas.ac.cn"
     },
     "mail:20261121-a210-scmi-v4-12-4a795a0a9fc9@iscas.ac.cn": {
-        "subject": "riscv: defconfig: enable A210 support"
+        "subject": "riscv: defconfig: enable A210 support",
+        "replacement": "mail:20261214-a210-scmi-v5-11-11697f355c38@iscas.ac.cn"
     },
     "mail:20261121-a210-scmi-v4-13-4a795a0a9fc9@iscas.ac.cn": {
-        "subject": "MAINTAINERS: add Zhihe A210"
+        "subject": "MAINTAINERS: add Zhihe A210",
+        "replacement": "mail:20261214-a210-scmi-v5-12-11697f355c38@iscas.ac.cn"
     },
     "mail:20261121-b4-sg2042-efi-rtc-v1-1-19898b8ad497@iscas.ac.cn": {
         "subject": "riscv: efi: Map runtime MMIO with device attributes",
@@ -6630,10 +6648,12 @@
         "subject": "PCI: spacemit-k1: Add Spacemit K3 PCIe host controller support"
     },
     "mail:20261203-08-k3-ufs-support-v10-1-d7120b1be330@kernel.org": {
-        "subject": "scsi: ufs: spacemit: dt-bindings: Add UFS controller for K3 SoC"
+        "subject": "scsi: ufs: spacemit: dt-bindings: Add UFS controller for K3 SoC",
+        "replacement": "mail:20261210-08-k3-ufs-support-v11-1-de2596340591@kernel.org"
     },
     "mail:20261203-08-k3-ufs-support-v10-2-d7120b1be330@kernel.org": {
-        "subject": "scsi: ufs: spacemit: k3: Add UFS Host Controller driver"
+        "subject": "scsi: ufs: spacemit: k3: Add UFS Host Controller driver",
+        "replacement": "mail:20261210-08-k3-ufs-support-v11-2-de2596340591@kernel.org"
     },
     "mail:20261203-08-k3-ufs-add-dts-v6-1-8e0fe7290c6c@kernel.org": {
         "subject": "riscv: dts: spacemit: k3: Add UFS support"
@@ -6733,19 +6753,24 @@
         "subject": "riscv: dts: eswin: add watchdog support"
     },
     "mail:20261204-spacemit-soc-timer-v5-1-c863b6ffc645@linux.spacemit.com": {
-        "subject": "dt-bindings: timer: Add SpacemiT K1 timer"
+        "subject": "dt-bindings: timer: Add SpacemiT K1 timer",
+        "replacement": "mail:20261209-spacemit-soc-timer-v6-1-88c540359468@linux.spacemit.com"
     },
     "mail:20261204-spacemit-soc-timer-v5-2-c863b6ffc645@linux.spacemit.com": {
-        "subject": "clocksource/drivers/spacemit: Add K1 timer support"
+        "subject": "clocksource/drivers/spacemit: Add K1 timer support",
+        "replacement": "mail:20261209-spacemit-soc-timer-v6-2-88c540359468@linux.spacemit.com"
     },
     "mail:20261204-spacemit-soc-timer-v5-3-c863b6ffc645@linux.spacemit.com": {
-        "subject": "riscv: dts: spacemit: Add the K1 APB timer"
+        "subject": "riscv: dts: spacemit: Add the K1 APB timer",
+        "replacement": "mail:20261209-spacemit-soc-timer-v6-3-88c540359468@linux.spacemit.com"
     },
     "mail:20261204-spacemit-soc-timer-v5-4-c863b6ffc645@linux.spacemit.com": {
-        "subject": "riscv: dts: spacemit: Add the K3 APB timer"
+        "subject": "riscv: dts: spacemit: Add the K3 APB timer",
+        "replacement": "mail:20261209-spacemit-soc-timer-v6-4-88c540359468@linux.spacemit.com"
     },
     "mail:20261204-spacemit-soc-timer-v5-5-c863b6ffc645@linux.spacemit.com": {
-        "subject": "MAINTAINERS: Add entry for SpacemiT timer"
+        "subject": "MAINTAINERS: Add entry for SpacemiT timer",
+        "replacement": "mail:20261209-spacemit-soc-timer-v6-5-88c540359468@linux.spacemit.com"
     },
     "mail:20261203-fix-bpf3-eeprom-v2-1-4e62be7bf32a@gmail.com": {
         "subject": "riscv: dts: spacemit: k1-bananapi-f3: fix EEPROM page size"
@@ -6879,7 +6904,8 @@
         "subject": "riscv: misaligned: Do not decode cm.push as c.fsdsp without Zcd"
     },
     "mail:20261207145224.606771-1-tanchi25@mails.ucas.ac.cn": {
-        "subject": "RISC-V: KVM: Fix CSR restore after vCPU migration"
+        "subject": "RISC-V: KVM: Fix CSR restore after vCPU migration",
+        "replacement": "mail:20261208052752.615644-1-tanchi25@mails.ucas.ac.cn"
     },
     "commit:d0fc6fab20460add1f27402cd8b945d094a56b21": {
         "subject": "riscv: hwprobe: initialize pair->value in hwprobe_one_pair()"
@@ -6908,9 +6934,224 @@
         "subject": "RISC-V: KVM: Flush TLBs before dropping mmu_lock when yielding"
     },
     "mail:20261201-07-k3-sdhci-fix-v2-1-6645f4fe6eb1@kernel.org": {
-        "subject": "mmc: sdhci-of-k1: No pinctrl state switching"
+        "subject": "mmc: sdhci-of-k1: No pinctrl state switching",
+        "replacement": "mail:20261201-07-k3-sdhci-fix-v2-1-539d59063418@kernel.org"
     },
     "mail:20261201-07-k3-sdhci-fix-v2-5-6645f4fe6eb1@kernel.org": {
-        "subject": "mmc: sdhci-of-k1: Configure PHY mode"
+        "subject": "mmc: sdhci-of-k1: Configure PHY mode",
+        "replacement": "mail:20261201-07-k3-sdhci-fix-v2-5-539d59063418@kernel.org"
+    },
+    "mail:20261208052752.615644-1-tanchi25@mails.ucas.ac.cn": {
+        "subject": "RISC-V: KVM: Fix CSR restore after vCPU migration"
+    },
+    "commit:c0fb88e2e8ad086cffb4d1f85a8d31cb77ad66a3": {
+        "subject": "drm/verisilicon: disable the output before enabling it"
+    },
+    "commit:ffcdbd36612d090ac1f1cddd971129c85f81538f": {
+        "subject": "drm/verisilicon: fix DC8200 primary plane disable clearing FB_EN"
+    },
+    "commit:a32ae042830e7922ec77d0cbc7b8098eab5d58b4": {
+        "subject": "drm/verisilicon: nuke planes' atomic_enable hooks"
+    },
+    "commit:e75c12ea2f5cdcd079aaedf800a419105aaf8cd3": {
+        "subject": "drm/verisilicon: check old state CRTC in plane atomic_disable"
+    },
+    "commit:7f0cea520a82d1dcf2a16e6ae09c16a1d37cbdf2": {
+        "subject": "drm/verisilicon: nuke planes' atomic_disable hooks"
+    },
+    "mail:20261212-b4-sg2042-port-services-v2-1-1743d0a56c9a@iscas.ac.cn": {
+        "subject": "PCI/portdrv: Add per-device flag to disable native PCIe port services"
+    },
+    "mail:20261212-b4-sg2042-port-services-v2-2-1743d0a56c9a@iscas.ac.cn": {
+        "subject": "PCI: Disable native PCIe port services on and below Sophgo SG2042 root ports"
+    },
+    "mail:20261210-08-k3-ufs-support-v11-1-de2596340591@kernel.org": {
+        "subject": "scsi: ufs: spacemit: dt-bindings: Add UFS controller for K3 SoC"
+    },
+    "mail:20261210-08-k3-ufs-support-v11-2-de2596340591@kernel.org": {
+        "subject": "scsi: ufs: spacemit: k3: Add UFS Host Controller driver"
+    },
+    "mail:20261209192408.2214327-2-jberring@redhat.com": {
+        "subject": "riscv: dts: spacemit: k3-com260-ifx: Enable PCIe"
+    },
+    "mail:20261211-riscv-kexec-cma-fixes-v2-1-839d5393018f@iscas.ac.cn": {
+        "subject": "riscv: kexec: Disable the MMU before walking the entry list"
+    },
+    "mail:20261211-riscv-kexec-cma-fixes-v2-2-839d5393018f@iscas.ac.cn": {
+        "subject": "riscv: kexec_file: Pair PC-relative low parts with their high parts"
+    },
+    "mail:20261209192408.2214327-3-jberring@redhat.com": {
+        "subject": "riscv: dts: spacemit: k3-com260-tq: Enable PCIe"
+    },
+    "mail:20261209-spacemit-soc-timer-v6-1-88c540359468@linux.spacemit.com": {
+        "subject": "dt-bindings: timer: Add SpacemiT K1 timer"
+    },
+    "mail:20261209-spacemit-soc-timer-v6-2-88c540359468@linux.spacemit.com": {
+        "subject": "clocksource/drivers/spacemit: Add K1 timer support"
+    },
+    "mail:20261209-spacemit-soc-timer-v6-3-88c540359468@linux.spacemit.com": {
+        "subject": "riscv: dts: spacemit: Add the K1 APB timer"
+    },
+    "mail:20261209-spacemit-soc-timer-v6-4-88c540359468@linux.spacemit.com": {
+        "subject": "riscv: dts: spacemit: Add the K3 APB timer"
+    },
+    "mail:20261209-spacemit-soc-timer-v6-5-88c540359468@linux.spacemit.com": {
+        "subject": "MAINTAINERS: Add entry for SpacemiT timer"
+    },
+    "mail:20261214-mailbox-th1520-add-a210-v1-1-248d1d2eb083@iscas.ac.cn": {
+        "subject": "dt-bindings: mailbox: th1520: add compatibles for other mboxes"
+    },
+    "mail:20261214-mailbox-th1520-add-a210-v1-2-248d1d2eb083@iscas.ac.cn": {
+        "subject": "dt-bindings: mailbox: th1520: add a cell for channel flags"
+    },
+    "mail:20261214-mailbox-th1520-add-a210-v1-3-248d1d2eb083@iscas.ac.cn": {
+        "subject": "dt-bindings: mailbox: th1520: add definitions for channel ACK poll flags"
+    },
+    "mail:20261214-mailbox-th1520-add-a210-v1-4-248d1d2eb083@iscas.ac.cn": {
+        "subject": "dt-bindings: mailbox: th1520: add compatibles for Zhihe A210 mailboxes"
+    },
+    "mail:20261214-mailbox-th1520-add-a210-v1-5-248d1d2eb083@iscas.ac.cn": {
+        "subject": "mailbox: th1520: remove the hardcoded 0x4000 offset"
+    },
+    "mail:20261214-mailbox-th1520-add-a210-v1-6-248d1d2eb083@iscas.ac.cn": {
+        "subject": "mailbox: th1520: de-hardcode the current mailbox ID"
+    },
+    "mail:20261214-mailbox-th1520-add-a210-v1-7-248d1d2eb083@iscas.ac.cn": {
+        "subject": "mailbox: th1520: acquiring remote ACK polling info from flags"
+    },
+    "mail:20261214-mailbox-th1520-add-a210-v1-8-248d1d2eb083@iscas.ac.cn": {
+        "subject": "mailbox: th1520: add support for client-side ACK"
+    },
+    "mail:20261214-mailbox-th1520-add-a210-v1-9-248d1d2eb083@iscas.ac.cn": {
+        "subject": "mailbox: th1520: properly handle sending NULL message"
+    },
+    "mail:20261214-mailbox-th1520-add-a210-v1-10-248d1d2eb083@iscas.ac.cn": {
+        "subject": "mailbox: th1520: drop th1520_mbox_icu_cpu_id enum"
+    },
+    "mail:20261214-mailbox-th1520-add-a210-v1-11-248d1d2eb083@iscas.ac.cn": {
+        "subject": "mailbox: th1520: add support for Zhihe A210 AP mailbox"
+    },
+    "mail:20261214-mailbox-th1520-add-a210-v1-12-248d1d2eb083@iscas.ac.cn": {
+        "subject": "riscv: dts: thead: th1520: adapt new mailbox binding"
+    },
+    "mail:20261214-a210-scmi-v5-1-11697f355c38@iscas.ac.cn": {
+        "subject": "riscv: add Zhihe A210 support"
+    },
+    "mail:20261214-a210-scmi-v5-2-11697f355c38@iscas.ac.cn": {
+        "subject": "mailbox: th1520: allow building on Zhihe A210"
+    },
+    "mail:20261214-a210-scmi-v5-3-11697f355c38@iscas.ac.cn": {
+        "subject": "dt-bindings: interrupt-controller: add Zhihe A210 PLIC"
+    },
+    "mail:20261214-a210-scmi-v5-4-11697f355c38@iscas.ac.cn": {
+        "subject": "dt-bindings: riscv: add Melon Pi V1 and V2"
+    },
+    "mail:20261214-a210-scmi-v5-5-11697f355c38@iscas.ac.cn": {
+        "subject": "dt-bindings: timer: add Zhihe A210 CLINT"
+    },
+    "mail:20261214-a210-scmi-v5-6-11697f355c38@iscas.ac.cn": {
+        "subject": "dt-bindings: serial: snps-dw-apb-uart: add Zhihe A210 UART"
+    },
+    "mail:20261214-a210-scmi-v5-7-11697f355c38@iscas.ac.cn": {
+        "subject": "riscv: dts: zhihe: add A210 core support"
+    },
+    "mail:20261214-a210-scmi-v5-8-11697f355c38@iscas.ac.cn": {
+        "subject": "riscv: dts: zhihe: add A210 UARTs"
+    },
+    "mail:20261214-a210-scmi-v5-9-11697f355c38@iscas.ac.cn": {
+        "subject": "riscv: dts: zhihe: add A210 module memory"
+    },
+    "mail:20261214-a210-scmi-v5-10-11697f355c38@iscas.ac.cn": {
+        "subject": "riscv: dts: zhihe: add Melon Pi V1 and V2"
+    },
+    "mail:20261214-a210-scmi-v5-11-11697f355c38@iscas.ac.cn": {
+        "subject": "riscv: defconfig: enable A210 support"
+    },
+    "mail:20261214-a210-scmi-v5-12-11697f355c38@iscas.ac.cn": {
+        "subject": "MAINTAINERS: add Zhihe A210"
+    },
+    "mail:7hh5gkn74l.fsf@baylibre.com": {
+        "subject": "riscv/purgatory: move the stack to .bss to keep it aligned"
+    },
+    "mail:20261012204211.3351-1-kmehltretter@gmail.com": {
+        "subject": "riscv: Always inline on_thread_stack()"
+    },
+    "mail:20261214-b4-sg2042-pcie-cto-v1-1-2135fb251015@iscas.ac.cn": {
+        "subject": "PCI: cadence: Add flag to disable the Completion Timeout on Root Ports"
+    },
+    "mail:20261214-b4-sg2042-pcie-cto-v1-2-2135fb251015@iscas.ac.cn": {
+        "subject": "PCI: sg2042: Disable the Completion Timeout on Sophgo SG2042 Root Ports"
+    },
+    "mail:20261125-pvr-gem-drop-zeroing-v2-1-8453a6e01e81@baylibre.com": {
+        "subject": "drm/imagination: drop redundant zeroing of new GEM objects"
+    },
+    "mail:20261214-b4-sg2042-stimer-v1-1-1b6fd4be939c@iscas.ac.cn": {
+        "subject": "riscv: dts: sophgo: sg2042: Fix the size of the ACLINT MTIMER registers"
+    },
+    "mail:20261214-b4-sg2042-stimer-v1-2-1b6fd4be939c@iscas.ac.cn": {
+        "subject": "dt-bindings: timer: Add T-HEAD C900 ACLINT supervisor timer compare registers"
+    },
+    "mail:20261214-b4-sg2042-stimer-v1-3-1b6fd4be939c@iscas.ac.cn": {
+        "subject": "clocksource/drivers/timer-riscv: Mark the clock event device as per-CPU"
+    },
+    "mail:20261214-b4-sg2042-stimer-v1-4-1b6fd4be939c@iscas.ac.cn": {
+        "subject": "clocksource/drivers/timer-riscv: Let another driver handle the timer interrupt"
+    },
+    "mail:20261214-b4-sg2042-stimer-v1-5-1b6fd4be939c@iscas.ac.cn": {
+        "subject": "clocksource/drivers/thead-c900-stimer: Add the supervisor timer compare driver"
+    },
+    "mail:20261214-b4-sg2042-stimer-v1-6-1b6fd4be939c@iscas.ac.cn": {
+        "subject": "riscv: dts: sophgo: sg2042: Add ACLINT supervisor timer compare registers"
+    },
+    "mail:20261216-sg2042-sf-gate-v1-1-da9acd6ad1ad@iscas.ac.cn": {
+        "subject": "clk: sophgo: sg2042-clkgen: Keep the SPI flash AHB gate enabled"
+    },
+    "mail:20261216-sg2042-sf-gate-v1-2-da9acd6ad1ad@iscas.ac.cn": {
+        "subject": "clk: sophgo: sg2044: Keep the SPI flash AHB gate enabled"
+    },
+    "mail:20261216-sg2042-pisces-v1-1-f0466c2bda53@iscas.ac.cn": {
+        "subject": "dt-bindings: soc: sophgo: Add the dual-socket SG2042 and the Pisces board"
+    },
+    "mail:20261216-sg2042-pisces-v1-2-f0466c2bda53@iscas.ac.cn": {
+        "subject": "dt-bindings: timer: snps,dw-apb-timer: Add the Sophgo SG2042 timer"
+    },
+    "mail:20261216-sg2042-pisces-v1-3-f0466c2bda53@iscas.ac.cn": {
+        "subject": "clocksource/drivers/sg2042: Add the SG2042 shared timer driver"
+    },
+    "mail:20261216-sg2042-pisces-v1-4-f0466c2bda53@iscas.ac.cn": {
+        "subject": "clk: sophgo: sg2042: Watch the input divider for rate changes"
+    },
+    "mail:20261216-sg2042-pisces-v1-5-f0466c2bda53@iscas.ac.cn": {
+        "subject": "clk: sophgo: sg2042: Keep registered clocks local to each controller"
+    },
+    "mail:20261216-sg2042-pisces-v1-6-f0466c2bda53@iscas.ac.cn": {
+        "subject": "clk: sophgo: sg2042: Use a register lock for each controller"
+    },
+    "mail:20261216-sg2042-pisces-v1-7-f0466c2bda53@iscas.ac.cn": {
+        "subject": "clk: sophgo: sg2042: Prefix the clock names of the second socket"
+    },
+    "mail:20261216-sg2042-pisces-v1-8-f0466c2bda53@iscas.ac.cn": {
+        "subject": "clk: sophgo: sg2042: Keep the APB timer clocks enabled"
+    },
+    "mail:20261216-sg2042-pisces-v1-9-f0466c2bda53@iscas.ac.cn": {
+        "subject": "dt-bindings: PCI: sophgo,sg2042: Allow numa-node-id"
+    },
+    "mail:20261216-sg2042-pisces-v1-10-f0466c2bda53@iscas.ac.cn": {
+        "subject": "riscv: dts: sophgo: Add the dual-socket SG2042"
+    },
+    "mail:20261216-sg2042-pisces-v1-11-f0466c2bda53@iscas.ac.cn": {
+        "subject": "riscv: dts: sophgo: Add the Sophgo SG2042 Pisces board"
+    },
+    "mail:20261216-sg2042-pisces-v1-12-f0466c2bda53@iscas.ac.cn": {
+        "subject": "MAINTAINERS: Add the SG2042 shared timer to the Sophgo entry"
+    },
+    "mail:20261217-b4-ixgbe-fwsm-v1-1-b73c4a5096c9@iscas.ac.cn": {
+        "subject": "ixgbe: don't check FWSM.FW_VAL on X520-T2"
+    },
+    "commit:89e5d7d616009e5fada5da081b1d79cdd59150ab": {
+        "subject": "mailbox: remove superfluous internal header"
+    },
+    "commit:0bd75b7abafb3ed199df830c539c57ef9b62c2a2": {
+        "subject": "mailbox: prefix new constants with MBOX_"
     }
 }
