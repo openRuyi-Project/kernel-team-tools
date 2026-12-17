@@ -2116,11 +2116,9 @@ CONFIG_DEFAULT_MMAP_MIN_ADDR                    policy<{'riscv64': '4096', 'x86_
 CONFIG_DEFAULT_NET_SCH                          policy<{'riscv64': '"fq_codel"'}>
 CONFIG_DEFAULT_PFIFO_FAST                       policy<{'riscv64': 'n'}>
 CONFIG_DEFAULT_RENO                             policy<{'riscv64': 'n', 'x86_64': 'n'}>
-CONFIG_DEFAULT_SECURITY_APPARMOR                policy<{'riscv64': 'n', 'x86_64': 'y'}>
-CONFIG_DEFAULT_SECURITY_DAC                     policy<{'riscv64': 'y', 'x86_64': 'n'}>
-CONFIG_DEFAULT_SECURITY_SELINUX                 policy<{'riscv64': 'n', 'x86_64': 'n'}>
-CONFIG_DEFAULT_SECURITY_SMACK                   policy<{'x86_64': 'n'}>
-CONFIG_DEFAULT_SECURITY_TOMOYO                  policy<{'x86_64': 'n'}>
+CONFIG_DEFAULT_SECURITY_DAC                     policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_DEFAULT_SECURITY_SELINUX                 policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_DEFAULT_SECURITY_TOMOYO                  policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_DEFAULT_SFQ                              policy<{'riscv64': 'n'}>
 CONFIG_DEFAULT_TCP_CONG                         policy<{'riscv64': '"cubic"', 'x86_64': '"cubic"'}>
 CONFIG_DEFERRED_STRUCT_PAGE_INIT                policy<{'riscv64': 'n', 'x86_64': 'n'}>
@@ -2246,7 +2244,9 @@ CONFIG_DM_UNSTRIPED                             policy<{'riscv64': 'n', 'x86_64'
 CONFIG_DM_VDO                                   policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_DM_VERITY                                policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_DM_VERITY_FEC                            policy<{'riscv64': 'n', 'x86_64': 'n'}>
-CONFIG_DM_VERITY_VERIFY_ROOTHASH_SIG            policy<{'riscv64': 'n', 'x86_64': 'y'}>
+CONFIG_DM_VERITY_VERIFY_ROOTHASH_SIG            policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_DM_VERITY_VERIFY_ROOTHASH_SIG_PLATFORM_KEYRING policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_DM_VERITY_VERIFY_ROOTHASH_SIG_SECONDARY_KEYRING policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_DM_WRITECACHE                            policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_DM_ZERO                                  policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_DM_ZONED                                 policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -2987,9 +2987,7 @@ CONFIG_EVENT_TRACING                            policy<{'riscv64': 'y', 'x86_64'
 CONFIG_EVM                                      policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_EVM_ADD_XATTRS                           policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_EVM_ATTR_FSUUID                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_EVM_EXTRA_SMACK_XATTRS                   policy<{'x86_64': 'y'}>
-CONFIG_EVM_LOAD_X509                            policy<{'riscv64': 'y', 'x86_64': 'n'}>
-CONFIG_EVM_X509_PATH                            policy<{'riscv64': '"/etc/keys/x509_evm.der"'}>
+CONFIG_EVM_LOAD_X509                            policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_EXAR_WDT                                 policy<{'x86_64': 'm'}>
 CONFIG_EXCLUSIVE_SYSTEM_RAM                     policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_EXECMEM                                  policy<{'riscv64': 'y', 'x86_64': 'y'}>
@@ -3276,8 +3274,8 @@ CONFIG_FS_IOMAP                                 policy<{'riscv64': 'y', 'x86_64'
 CONFIG_FS_MBCACHE                               policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_FS_POSIX_ACL                             policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_FS_STACK                                 policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_FS_VERITY                                policy<{'riscv64': 'n', 'x86_64': 'y'}>
-CONFIG_FS_VERITY_BUILTIN_SIGNATURES             policy<{'x86_64': 'n'}>
+CONFIG_FS_VERITY                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_FS_VERITY_BUILTIN_SIGNATURES             policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_FTL                                      policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_FTRACE                                   policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_FTRACE_MCOUNT_USE_CC                     policy<{'x86_64': 'y'}>
@@ -4244,31 +4242,29 @@ CONFIG_IMA                                      policy<{'riscv64': 'y', 'x86_64'
 CONFIG_IMA_APPRAISE                             policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_IMA_APPRAISE_BOOTPARAM                   policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_IMA_APPRAISE_BUILD_POLICY                policy<{'riscv64': 'n', 'x86_64': 'n'}>
-CONFIG_IMA_APPRAISE_MODSIG                      policy<{'riscv64': 'n', 'x86_64': 'n'}>
-CONFIG_IMA_APPRAISE_SIGNED_INIT                 policy<{'riscv64': 'n'}>
-CONFIG_IMA_ARCH_POLICY                          policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_IMA_APPRAISE_MODSIG                      policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_IMA_ARCH_POLICY                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_IMA_BLACKLIST_KEYRING                    policy<{'riscv64': 'n', 'x86_64': 'n'}>
-CONFIG_IMA_DEFAULT_HASH                         policy<{'riscv64': '"sha256"', 'x86_64': '"sha1"'}>
-CONFIG_IMA_DEFAULT_HASH_SHA1                    policy<{'riscv64': 'n', 'x86_64': 'y'}>
-CONFIG_IMA_DEFAULT_HASH_SHA256                  policy<{'riscv64': 'y', 'x86_64': 'n'}>
+CONFIG_IMA_DEFAULT_HASH                         policy<{'riscv64': '"sha256"', 'x86_64': '"sha256"'}>
+CONFIG_IMA_DEFAULT_HASH_SHA1                    policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_IMA_DEFAULT_HASH_SHA256                  policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_IMA_DEFAULT_HASH_SHA512                  policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_IMA_DEFAULT_HASH_SM3                     policy<{'riscv64': 'n'}>
 CONFIG_IMA_DEFAULT_TEMPLATE                     policy<{'riscv64': '"ima-ng"', 'x86_64': '"ima-ng"'}>
-CONFIG_IMA_DISABLE_HTABLE                       policy<{'riscv64': 'n', 'x86_64': 'y'}>
-CONFIG_IMA_KEXEC                                policy<{'riscv64': 'n', 'x86_64': 'y'}>
-CONFIG_IMA_KEXEC_EXTRA_MEMORY_KB                policy<{'x86_64': '0'}>
-CONFIG_IMA_KEYRINGS_PERMIT_SIGNED_BY_BUILTIN_OR_SECONDARY policy<{'riscv64': 'n'}>
-CONFIG_IMA_LOAD_X509                            policy<{'riscv64': 'y', 'x86_64': 'n'}>
+CONFIG_IMA_DISABLE_HTABLE                       policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_IMA_KEXEC                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_IMA_KEXEC_EXTRA_MEMORY_KB                policy<{'riscv64': '0', 'x86_64': '0'}>
+CONFIG_IMA_KEYRINGS_PERMIT_SIGNED_BY_BUILTIN_OR_SECONDARY policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_IMA_LOAD_X509                            policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_IMA_LSM_RULES                            policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_IMA_MEASURE_ASYMMETRIC_KEYS              policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_IMA_MEASURE_PCR_IDX                      policy<{'riscv64': '10', 'x86_64': '10'}>
 CONFIG_IMA_NG_TEMPLATE                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_IMA_QUEUE_EARLY_BOOT_KEYS                policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_IMA_READ_POLICY                          policy<{'riscv64': 'y', 'x86_64': 'n'}>
-CONFIG_IMA_SECURE_AND_OR_TRUSTED_BOOT           policy<{'x86_64': 'n'}>
+CONFIG_IMA_READ_POLICY                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_IMA_SECURE_AND_OR_TRUSTED_BOOT           policy<{'x86_64': 'y'}>
 CONFIG_IMA_SIG_TEMPLATE                         policy<{'riscv64': 'n', 'x86_64': 'n'}>
-CONFIG_IMA_WRITE_POLICY                         policy<{'riscv64': 'n', 'x86_64': 'n'}>
-CONFIG_IMA_X509_PATH                            policy<{'riscv64': '"/etc/keys/x509_ima.der"'}>
+CONFIG_IMA_WRITE_POLICY                         policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_IMG_ASCII_LCD                            policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_IMX_SCMI_BBM_EXT                         policy<{'riscv64': 'n'}>
 CONFIG_INA2XX_ADC                               policy<{'x86_64': 'm'}>
@@ -4432,8 +4428,10 @@ CONFIG_INT340X_THERMAL                          policy<{'x86_64': 'm'}>
 CONFIG_INTEGRITY                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_INTEGRITY_ASYMMETRIC_KEYS                policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_INTEGRITY_AUDIT                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_INTEGRITY_MACHINE_KEYRING                policy<{'riscv64': 'n'}>
-CONFIG_INTEGRITY_PLATFORM_KEYRING               policy<{'riscv64': 'y'}>
+CONFIG_INTEGRITY_CA_MACHINE_KEYRING             policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_INTEGRITY_CA_MACHINE_KEYRING_MAX         policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_INTEGRITY_MACHINE_KEYRING                policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_INTEGRITY_PLATFORM_KEYRING               policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_INTEGRITY_SIGNATURE                      policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_INTEGRITY_TRUSTED_KEYRING                policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_INTEL_ATOMISP                            policy<{'x86_64': 'y'}>
@@ -4611,6 +4609,12 @@ CONFIG_IP6_NF_TARGET_REJECT                     policy<{'riscv64': 'm', 'x86_64'
 CONFIG_IP6_NF_TARGET_SYNPROXY                   policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_IPACK_BUS                                policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_IPC_NS                                   policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_IPE_BOOT_POLICY                          policy<{'riscv64': '""', 'x86_64': '""'}>
+CONFIG_IPE_POLICY_SIG_PLATFORM_KEYRING          policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_IPE_POLICY_SIG_SECONDARY_KEYRING         policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_IPE_PROP_DM_VERITY                       policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_IPE_PROP_DM_VERITY_SIGNATURE             policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_IPE_PROP_FS_VERITY                       policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_IPMB_DEVICE_INTERFACE                    policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_IPMI_DEVICE_INTERFACE                    policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_IPMI_DMI_DECODE                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
@@ -5234,7 +5238,7 @@ CONFIG_LLC2                                     policy<{'riscv64': 'n', 'x86_64'
 CONFIG_LLD_VERSION                              policy<{'riscv64': '0', 'x86_64': '0'}>
 CONFIG_LMK04832                                 policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_LMP91000                                 policy<{'x86_64': 'm'}>
-CONFIG_LOAD_UEFI_KEYS                           policy<{'riscv64': 'y'}>
+CONFIG_LOAD_UEFI_KEYS                           policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_LOCALVERSION                             policy<{'riscv64': '""', 'x86_64': '""'}>
 CONFIG_LOCALVERSION_AUTO                        policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_LOCKD                                    policy<{'riscv64': 'y', 'x86_64': 'm'}>
@@ -5242,9 +5246,9 @@ CONFIG_LOCKDEP_SUPPORT                          policy<{'riscv64': 'y', 'x86_64'
 CONFIG_LOCKD_V4                                 policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_LOCKUP_DETECTOR                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_LOCK_DEBUGGING_SUPPORT                   policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_LOCK_DOWN_KERNEL_FORCE_CONFIDENTIALITY   policy<{'riscv64': 'n'}>
-CONFIG_LOCK_DOWN_KERNEL_FORCE_INTEGRITY         policy<{'riscv64': 'n'}>
-CONFIG_LOCK_DOWN_KERNEL_FORCE_NONE              policy<{'riscv64': 'y'}>
+CONFIG_LOCK_DOWN_KERNEL_FORCE_CONFIDENTIALITY   policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_LOCK_DOWN_KERNEL_FORCE_INTEGRITY         policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_LOCK_DOWN_KERNEL_FORCE_NONE              policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_LOCK_EVENT_COUNTS                        policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_LOCK_MM_AND_FIND_VMA                     policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_LOCK_SPIN_ON_OWNER                       policy<{'riscv64': 'y', 'x86_64': 'y'}>
@@ -5271,8 +5275,8 @@ CONFIG_LRU_GEN_ENABLED                          policy<{'riscv64': 'y', 'x86_64'
 CONFIG_LRU_GEN_STATS                            policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_LRU_GEN_WALKS_MMU                        policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_LSI_ET1011C_PHY                          policy<{'riscv64': 'm', 'x86_64': 'm'}>
-CONFIG_LSM                                      policy<{'riscv64': '"lockdown,yama,loadpin,safesetid,integrity,selinux,smack,tomoyo,apparmor,bpf"', 'x86_64': '"yama,loadpin,safesetid,integrity,apparmor,selinux,smack,tomoyo"'}>
-CONFIG_LSM_MMAP_MIN_ADDR                        policy<{'riscv64': '32768', 'x86_64': '0'}>
+CONFIG_LSM                                      policy<{'riscv64': '"lockdown,yama,integrity,selinux,bpf,landlock,ipe"', 'x86_64': '"lockdown,yama,integrity,selinux,bpf,landlock,ipe"'}>
+CONFIG_LSM_MMAP_MIN_ADDR                        policy<{'riscv64': '65535', 'x86_64': '65535'}>
 CONFIG_LTC1660                                  policy<{'x86_64': 'm'}>
 CONFIG_LTC2309                                  policy<{'x86_64': 'm'}>
 CONFIG_LTC2471                                  policy<{'x86_64': 'm'}>
@@ -5888,20 +5892,20 @@ CONFIG_MODULE_DECOMPRESS                        policy<{'riscv64': 'y', 'x86_64'
 CONFIG_MODULE_FORCE_LOAD                        policy<{'riscv64': 'y', 'x86_64': 'n'}>
 CONFIG_MODULE_FORCE_UNLOAD                      policy<{'riscv64': 'y', 'x86_64': 'n'}>
 CONFIG_MODULE_SECTIONS                          policy<{'riscv64': 'y'}>
-CONFIG_MODULE_SIG                               policy<{'riscv64': 'y', 'x86_64': 'n'}>
-CONFIG_MODULE_SIG_ALL                           policy<{'riscv64': 'y'}>
-CONFIG_MODULE_SIG_FORCE                         policy<{'riscv64': 'n'}>
-CONFIG_MODULE_SIG_FORMAT                        policy<{'riscv64': 'y'}>
-CONFIG_MODULE_SIG_HASH                          policy<{'riscv64': '"sha256"'}>
-CONFIG_MODULE_SIG_KEY                           policy<{'riscv64': '"certs/signing_key.pem"'}>
-CONFIG_MODULE_SIG_KEY_TYPE_RSA                  policy<{'riscv64': 'y'}>
-CONFIG_MODULE_SIG_SHA1                          policy<{'riscv64': 'n'}>
-CONFIG_MODULE_SIG_SHA256                        policy<{'riscv64': 'y'}>
-CONFIG_MODULE_SIG_SHA384                        policy<{'riscv64': 'n'}>
-CONFIG_MODULE_SIG_SHA3_256                      policy<{'riscv64': 'n'}>
-CONFIG_MODULE_SIG_SHA3_384                      policy<{'riscv64': 'n'}>
-CONFIG_MODULE_SIG_SHA3_512                      policy<{'riscv64': 'n'}>
-CONFIG_MODULE_SIG_SHA512                        policy<{'riscv64': 'n'}>
+CONFIG_MODULE_SIG                               policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_MODULE_SIG_ALL                           policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_MODULE_SIG_FORCE                         policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_MODULE_SIG_FORMAT                        policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_MODULE_SIG_HASH                          policy<{'riscv64': '"sha256"', 'x86_64': '"sha256"'}>
+CONFIG_MODULE_SIG_KEY                           policy<{'riscv64': '"certs/signing_key.pem"', 'x86_64': '"certs/signing_key.pem"'}>
+CONFIG_MODULE_SIG_KEY_TYPE_RSA                  policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_MODULE_SIG_SHA1                          policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_MODULE_SIG_SHA256                        policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_MODULE_SIG_SHA384                        policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_MODULE_SIG_SHA3_256                      policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_MODULE_SIG_SHA3_384                      policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_MODULE_SIG_SHA3_512                      policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_MODULE_SIG_SHA512                        policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_MODULE_SRCVERSION_ALL                    policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_MODULE_UNLOAD                            policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_MODULE_UNLOAD_TAINT_TRACKING             policy<{'riscv64': 'n', 'x86_64': 'n'}>
@@ -8501,26 +8505,20 @@ CONFIG_SD_ADC_MODULATOR                         policy<{'x86_64': 'm'}>
 CONFIG_SECCOMP                                  policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SECCOMP_CACHE_DEBUG                      policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_SECCOMP_FILTER                           policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_SECONDARY_TRUSTED_KEYRING                policy<{'riscv64': 'y', 'x86_64': 'n'}>
-CONFIG_SECONDARY_TRUSTED_KEYRING_SIGNED_BY_BUILTIN policy<{'riscv64': 'n'}>
+CONFIG_SECONDARY_TRUSTED_KEYRING                policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_SECONDARY_TRUSTED_KEYRING_SIGNED_BY_BUILTIN policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_SECRETMEM                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SECTION_MISMATCH_WARN_ONLY               policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SECURITY                                 policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SECURITYFS                               policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_SECURITY_APPARMOR                        policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_SECURITY_APPARMOR_DEBUG                  policy<{'riscv64': 'n', 'x86_64': 'n'}>
-CONFIG_SECURITY_APPARMOR_EXPORT_BINARY          policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_SECURITY_APPARMOR_HASH                   policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_SECURITY_APPARMOR_HASH_DEFAULT           policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_SECURITY_APPARMOR_INTROSPECT_POLICY      policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_SECURITY_APPARMOR_PARANOID_LOAD          policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_SECURITY_DMESG_RESTRICT                  policy<{'riscv64': 'n', 'x86_64': 'y'}>
-CONFIG_SECURITY_INFINIBAND                      policy<{'riscv64': 'y', 'x86_64': 'n'}>
-CONFIG_SECURITY_IPE                             policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_SECURITY_APPARMOR                        policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_SECURITY_DMESG_RESTRICT                  policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_SECURITY_INFINIBAND                      policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_SECURITY_IPE                             policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SECURITY_LANDLOCK                        policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SECURITY_LOADPIN                         policy<{'riscv64': 'n', 'x86_64': 'n'}>
-CONFIG_SECURITY_LOCKDOWN_LSM                    policy<{'riscv64': 'y', 'x86_64': 'n'}>
-CONFIG_SECURITY_LOCKDOWN_LSM_EARLY              policy<{'riscv64': 'y'}>
+CONFIG_SECURITY_LOCKDOWN_LSM                    policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_SECURITY_LOCKDOWN_LSM_EARLY              policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SECURITY_NETWORK                         policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SECURITY_NETWORK_XFRM                    policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SECURITY_PATH                            policy<{'riscv64': 'y', 'x86_64': 'y'}>
@@ -8528,21 +8526,18 @@ CONFIG_SECURITY_SAFESETID                       policy<{'riscv64': 'n', 'x86_64'
 CONFIG_SECURITY_SELINUX                         policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SECURITY_SELINUX_AVC_STATS               policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SECURITY_SELINUX_BOOTPARAM               policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_SECURITY_SELINUX_DEBUG                   policy<{'riscv64': 'n', 'x86_64': 'y'}>
+CONFIG_SECURITY_SELINUX_DEBUG                   policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_SECURITY_SELINUX_DEVELOP                 policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SECURITY_SELINUX_SID2STR_CACHE_SIZE      policy<{'riscv64': '256', 'x86_64': '256'}>
 CONFIG_SECURITY_SELINUX_SIDTAB_HASH_BITS        policy<{'riscv64': '9', 'x86_64': '9'}>
-CONFIG_SECURITY_SMACK                           policy<{'riscv64': 'n', 'x86_64': 'y'}>
-CONFIG_SECURITY_SMACK_APPEND_SIGNALS            policy<{'x86_64': 'n'}>
-CONFIG_SECURITY_SMACK_BRINGUP                   policy<{'x86_64': 'n'}>
-CONFIG_SECURITY_SMACK_NETFILTER                 policy<{'x86_64': 'y'}>
-CONFIG_SECURITY_TOMOYO                          policy<{'riscv64': 'n', 'x86_64': 'y'}>
-CONFIG_SECURITY_TOMOYO_ACTIVATION_TRIGGER       policy<{'x86_64': '"/sbin/init"'}>
-CONFIG_SECURITY_TOMOYO_INSECURE_BUILTIN_SETTING policy<{'x86_64': 'n'}>
-CONFIG_SECURITY_TOMOYO_MAX_ACCEPT_ENTRY         policy<{'x86_64': '2048'}>
-CONFIG_SECURITY_TOMOYO_MAX_AUDIT_LOG            policy<{'x86_64': '1024'}>
-CONFIG_SECURITY_TOMOYO_OMIT_USERSPACE_LOADER    policy<{'x86_64': 'n'}>
-CONFIG_SECURITY_TOMOYO_POLICY_LOADER            policy<{'x86_64': '"/sbin/tomoyo-init"'}>
+CONFIG_SECURITY_SMACK                           policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_SECURITY_TOMOYO                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_SECURITY_TOMOYO_ACTIVATION_TRIGGER       policy<{'riscv64': '"/usr/lib/systemd/systemd"', 'x86_64': '"/usr/lib/systemd/systemd"'}>
+CONFIG_SECURITY_TOMOYO_INSECURE_BUILTIN_SETTING policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_SECURITY_TOMOYO_MAX_ACCEPT_ENTRY         policy<{'riscv64': '2048', 'x86_64': '2048'}>
+CONFIG_SECURITY_TOMOYO_MAX_AUDIT_LOG            policy<{'riscv64': '1024', 'x86_64': '1024'}>
+CONFIG_SECURITY_TOMOYO_OMIT_USERSPACE_LOADER    policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_SECURITY_TOMOYO_POLICY_LOADER            policy<{'riscv64': '"/sbin/tomoyo-init"', 'x86_64': '"/sbin/tomoyo-init"'}>
 CONFIG_SECURITY_YAMA                            policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SEG_LED_GPIO                             policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_SEL3350_PLATFORM                         policy<{'x86_64': 'm'}>
@@ -10108,13 +10103,13 @@ CONFIG_SYSFS                                    policy<{'riscv64': 'y', 'x86_64'
 CONFIG_SYSFS_SYSCALL                            policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SYSTEM76_ACPI                            policy<{'x86_64': 'm'}>
 CONFIG_SYSTEMPORT                               policy<{'riscv64': 'n', 'x86_64': 'n'}>
-CONFIG_SYSTEM_BLACKLIST_AUTH_UPDATE             policy<{'riscv64': 'n'}>
-CONFIG_SYSTEM_BLACKLIST_HASH_LIST               policy<{'riscv64': '""'}>
-CONFIG_SYSTEM_BLACKLIST_KEYRING                 policy<{'riscv64': 'y', 'x86_64': 'n'}>
+CONFIG_SYSTEM_BLACKLIST_AUTH_UPDATE             policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_SYSTEM_BLACKLIST_HASH_LIST               policy<{'riscv64': '""', 'x86_64': '""'}>
+CONFIG_SYSTEM_BLACKLIST_KEYRING                 policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SYSTEM_DATA_VERIFICATION                 policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SYSTEM_EXTRA_CERTIFICATE                 policy<{'riscv64': 'n', 'x86_64': 'n'}>
-CONFIG_SYSTEM_REVOCATION_KEYS                   policy<{'riscv64': '""'}>
-CONFIG_SYSTEM_REVOCATION_LIST                   policy<{'riscv64': 'y'}>
+CONFIG_SYSTEM_REVOCATION_KEYS                   policy<{'riscv64': '""', 'x86_64': '""'}>
+CONFIG_SYSTEM_REVOCATION_LIST                   policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SYSTEM_TRUSTED_KEYRING                   policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SYSTEM_TRUSTED_KEYS                      policy<{'riscv64': '""', 'x86_64': '""'}>
 CONFIG_SYSV68_PARTITION                         policy<{'riscv64': 'n', 'x86_64': 'y'}>
