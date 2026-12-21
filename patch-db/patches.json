@@ -2920,7 +2920,8 @@
         "replacement": "mail:20260727083901.1951188-2-anup.patel@oss.qualcomm.com"
     },
     "mail:20260609192856874Y8AaPpKL5TnmbgiWI8DI3@zte.com.cn": {
-        "subject": "ACPI: RISC-V: Fix false warning in cppc_read_ffh() for same-CPU reads"
+        "subject": "ACPI: RISC-V: Fix false warning in cppc_read_ffh() for same-CPU reads",
+        "replacement": "commit:fcd035659daeeaafedb99942d59ba26104448b55"
     },
     "mail:1c378963f27c5960e8a57c50b8b444d30954cb54.1781666867.git.namcao@linutronix.de": {
         "subject": "riscv: unaligned: stop using kthread for check_vector_unaligned_access()",
@@ -3043,7 +3044,8 @@
         "replacement": "commit:e145af8c14474d1390918552e839a12a42229b8b"
     },
     "mail:20260708095046716mVQlEvhyoXko9eueCxict@zte.com.cn": {
-        "subject": "riscv: stacktrace: Fix NULL task pointer in ftrace_graph_ret_addr()"
+        "subject": "riscv: stacktrace: Fix NULL task pointer in ftrace_graph_ret_addr()",
+        "replacement": "commit:f6288ceeb7ead6bd9f528a9e4c7523ece423cd50"
     },
     "mail:20260706123554.455065-1-qirui.001@bytedance.com": {
         "subject": "riscv: ftrace: only use pre-function NOPs with call ops"
@@ -7157,5 +7159,20 @@
     },
     "commit:0bd75b7abafb3ed199df830c539c57ef9b62c2a2": {
         "subject": "mailbox: prefix new constants with MBOX_"
+    },
+    "commit:fcd035659daeeaafedb99942d59ba26104448b55": {
+        "subject": "ACPI: RISC-V: Fix false warning in cppc_read_ffh() for same-CPU reads"
+    },
+    "commit:f6288ceeb7ead6bd9f528a9e4c7523ece423cd50": {
+        "subject": "riscv: stacktrace: Fix NULL task pointer in ftrace_graph_ret_addr()"
+    },
+    "mail:20261219-fix-k1-gpio-reg-9addt5p1-v1-1-26595e1fa49a@gmail.com": {
+        "subject": "riscv: dts: spacemit: k1: fix the GPIO register range"
+    },
+    "mail:20261207121017.2781650-2-anup.patel@oss.qualcomm.com": {
+        "subject": "RISC-V: KVM: Use cond_resched_rwlock_write() in kvm_riscv_gstage_unmap_all()"
+    },
+    "mail:20261123113433.8286-2-blum@kernel.org": {
+        "subject": "riscv: process: Use str_supported_unsupported() in compat_mode_detect()"
     }
 }
