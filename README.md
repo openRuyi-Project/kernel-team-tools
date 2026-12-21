@@ -52,6 +52,7 @@ packages, the release metadata, and helper scripts.
 | `scripts/annotations`, `scripts/kconfig/` | The annotations tool, copied from Ubuntu. Do not change these files. |
 | `scripts/manifest-update` | Adds the next patchset tags to `metadata/manifest` |
 | `scripts/mkrpm` | Builds the linux RPM packages from a kernel tree |
+| `scripts/patch-db-update` | Runs the `patl` walk, record and mail-check/mail-match steps for the latest tags and commits each step |
 | `spec/` | Spec templates for `scripts/mkrpm` |
 | `patch-db/`, `patchoulene/` | Patch database and its tool `patl`. See [patchoulene/README.md](patchoulene/README.md). |
 | `.github/workflows/` | `manifest.yml` creates the patchset tags. `release.yml` publishes the GitHub releases. |
@@ -71,6 +72,10 @@ scripts/config sync -p linux-lts -C ~/code/kernel/linux/linux-6.18
 
 # Show the next patchset tags. Check them before you commit them with -a.
 scripts/manifest-update
+
+# Update the patch database for the latest manifest tags (walk, record, mail-check)
+scripts/patch-db-update --dry-run
+scripts/patch-db-update
 
 # Build an RPM locally
 scripts/mkrpm -p linux-lts ~/code/kernel/linux/linux-6.18

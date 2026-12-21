@@ -1,0 +1,307 @@
+#!/usr/bin/env python3
+"""patch-db-update - Run the patl walk, record and mail-check/mail-match steps
+for the latest patchset tags in one go, and commit each step separately.
+
+The script works the same way as the manual flow in patchoulene/README.md,
+but it does not touch the kernel tree. It runs patl in a temporary
+directory with GIT_DIR set to the kernel tree, starts from
+patch-db/patches.json, and after each step that changes the database it
+copies the result back and commits it:
+
+  walk    "patch-db: Update (walk)"        patl walk <tag> for each tag
+  record  "patch-db: Update (record)"      patl record <from> <to> per series
+  mail    "patch-db: Update (mail-check)"  patl mail-check, then mail-match
+
+Tags (walk): the tags given as arguments, or else the tags added by the
+last commit that changed metadata/manifest, minus the tags that an earlier
+"(walk)" commit already lists.
+
+Versions (record): the base version of each tag (from its Makefile). Each
+series continues from the last version that an earlier "(record)" commit
+lists for it (v7.3.9 -> v7.3.10). A series without a record starts from the
+newest recorded mainline point (v7.3 -> v7.4). A version that is already
+recorded is skipped.
+
+patl asks questions (walk/record replacements, mail-match). Answer them in
+the terminal. mail-match needs a terminal; without one the mail step stops
+after mail-check.
+
+Usage: scripts/patch-db-update [-C KERNEL_DIR] [-s STEPS] [-n] [-y] [-k]
+                               [--dry-run] [tag ...]
+  -C         kernel tree with the tags (default: $KERNEL_DIR or
+             ~/code/kernel/linux/ruyi-linux). The script does not fetch.
+  -s STEPS   comma-separated steps to run (default: walk,record,mail)
+  -n         do not commit; leave patch-db/patches.json modified
+  -y         commit without asking (default: ask in a terminal)
+  -k         keep the temporary directory (patches.json.new, mail-check.json)
+  --dry-run  only show the tags and the record ranges
+
+It never pushes.
+"""
+
+import argparse
+import datetime
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+TOP = Path(__file__).resolve().parent.parent
+DB = TOP / "patch-db" / "patches.json"
+PATL = TOP / "patchoulene" / "patl"
+MANIFEST = "metadata/manifest"
+STEPS = ("walk", "record", "mail")
+
+
+def die(msg):
+    print(f"patch-db-update: {msg}", file=sys.stderr)
+    sys.exit(1)
+
+
+def info(msg=""):
+    print(msg, file=sys.stderr)
+
+
+def git(args, cwd=TOP, **kw):
+    return subprocess.run(
+        ["git", "--no-pager", "-C", str(cwd), *args],
+        check=True, stdout=subprocess.PIPE, encoding="utf-8", **kw
+    ).stdout
+
+
+# --- versions (same rules as patchoulene parse_base) -----------------------
+
+RE_VER = re.compile(r"v(\d+)\.(\d+)(?:\.(\d+))?(?:-rc(\d+))?")
+
+
+def parse(v):
+    m = RE_VER.fullmatch(v)
+    if not m:
+        die(f"weird version {v}")
+    return int(m[1]), int(m[2]), int(m[3] or 0), int(m[4] or 0)
+
+
+def mainline_key(v):
+    """Order of a mainline point: v7.3-rc6 < v7.3 < v7.4-rc1."""
+    w, x, y, z = parse(v)
+    assert y == 0
+    return (w, x, z == 0, z)
+
+
+def mainline_point(v):
+    """Mainline part covered by a recorded version: v7.3.9 -> v7.3."""
+    w, x, y, z = parse(v)
+    return f"v{w}.{x}" if y else v
+
+
+def tag_base(kgit_dir, tag):
+    mk = subprocess.run(
+        ["git", "--git-dir", kgit_dir, "cat-file", "blob", f"refs/tags/{tag}:Makefile"],
+        check=True, stdout=subprocess.PIPE, encoding="utf-8",
+    ).stdout
+    d = dict(re.findall(r"^([A-Z]+) = (\S*)$", mk, re.M))
+    sub = "" if d["SUBLEVEL"] == "0" else f".{d['SUBLEVEL']}"
+    return f"v{d['VERSION']}.{d['PATCHLEVEL']}{sub}{d.get('EXTRAVERSION', '')}"
+
+
+# --- history ----------------------------------------------------------------
+
+def listed_in_commits(kind):
+    """Items ("- x" lines) of all earlier "patch-db: Update (<kind>)" commits."""
+    out = git(["log", "--format=%B%x00", "--fixed-strings",
+               f"--grep=patch-db: Update ({kind})", "--", "patch-db"])
+    return {m for m in re.findall(r"^- (\S+)$", out, re.M)}
+
+
+def last_manifest_tags():
+    out = git(["log", "-1", "-p", "--format=", "--", MANIFEST])
+    return [m for m in re.findall(r"^\+(ruyi/\S+)\t", out, re.M)]
+
+
+def record_ranges(targets, recorded):
+    ranges = []
+    for t in sorted(set(targets), key=parse):
+        w, x, y, z = parse(t)
+        if z and y:
+            info(f"  {t}: stable rc, skipped")
+            continue
+        same = [r for r in recorded
+                if parse(r)[:2] == (w, x) and parse(r)[2] and not parse(r)[3]]
+        if y and same:
+            start = max(same, key=parse)
+            if parse(start) >= parse(t):
+                info(f"  {t}: already recorded")
+                continue
+        else:
+            # New series, or a mainline target: start from the newest
+            # recorded mainline point that is not after the target.
+            points = {mainline_point(r) for r in recorded}
+            tkey = mainline_key(mainline_point(t))
+            points = [p for p in points if mainline_key(p) <= tkey]
+            if not points:
+                info(f"  {t}: no earlier record to start from, skipped")
+                continue
+            start = max(points, key=mainline_key)
+            if start == t or (not y and t in recorded):
+                info(f"  {t}: already recorded")
+                continue
+        ranges.append((start, t))
+    return ranges
+
+
+# --- running patl -----------------------------------------------------------
+
+class Work:
+    def __init__(self, kgit_dir, keep):
+        self.dir = Path(tempfile.mkdtemp(prefix="patch-db-update."))
+        self.keep = keep
+        shutil.copyfile(DB, self.dir / "patches.json")
+        self.env = dict(os.environ, GIT_DIR=kgit_dir)
+        self.env.pop("GIT_WORK_TREE", None)
+
+    def patl(self, *args):
+        info(f"$ patl {' '.join(args)}")
+        r = subprocess.run([sys.executable, str(PATL), *args], cwd=self.dir, env=self.env)
+        if r.returncode:
+            die(f"patl {args[0]} failed (exit {r.returncode}); "
+                f"files kept in {self.dir}")
+
+    def new(self):
+        return self.dir / "patches.json.new"
+
+    def done(self, ok):
+        if self.keep or not ok:
+            info(f"temporary files: {self.dir}")
+        else:
+            shutil.rmtree(self.dir)
+
+
+def commit_step(kind, body, opts):
+    if not git(["status", "--porcelain", "--", str(DB)]).strip():
+        info(f"{kind}: no change in the database")
+        return
+    info(git(["diff", "--stat", "--", str(DB)]).rstrip())
+    if opts.no_commit:
+        info(f"{kind}: not committed (-n)")
+        return
+    if not opts.yes and sys.stdin.isatty():
+        info(f"Commit \"patch-db: Update ({kind})\"? [Y/n] ")
+        if input().strip().lower() not in ("", "y", "yes"):
+            info(f"{kind}: not committed; patch-db/patches.json stays modified")
+            opts.no_commit = True   # later steps must not commit on top
+            return
+    msg = f"patch-db: Update ({kind})\n\n{body}"
+    git(["commit", "-q", "-s", "-F", "-", "--", str(DB)], input=msg)
+    info(git(["log", "-1", "--oneline"]).rstrip())
+
+
+def take_result(work):
+    """Copy patches.json.new over patch-db/patches.json if patl wrote one."""
+    if work.new().exists():
+        shutil.copyfile(work.new(), DB)
+
+
+def main():
+    ap = argparse.ArgumentParser(add_help=False)
+    ap.add_argument("-C", dest="kdir",
+                    default=os.environ.get("KERNEL_DIR",
+                                           str(Path.home() / "code/kernel/linux/ruyi-linux")))
+    ap.add_argument("-s", dest="steps", default=",".join(STEPS))
+    ap.add_argument("-n", dest="no_commit", action="store_true")
+    ap.add_argument("-y", dest="yes", action="store_true")
+    ap.add_argument("-k", dest="keep", action="store_true")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("-h", "--help", action="store_true")
+    ap.add_argument("tags", nargs="*")
+    opts = ap.parse_args()
+    if opts.help:
+        print(__doc__.strip())
+        return
+
+    steps = [s for s in opts.steps.split(",") if s]
+    for s in steps:
+        if s not in STEPS:
+            die(f"unknown step {s}; use {','.join(STEPS)}")
+
+    try:
+        kgit_dir = subprocess.run(
+            ["git", "-C", opts.kdir, "rev-parse", "--path-format=absolute", "--git-common-dir"],
+            check=True, stdout=subprocess.PIPE, encoding="utf-8").stdout.strip()
+    except subprocess.CalledProcessError:
+        die(f"not a git tree: {opts.kdir}")
+
+    if git(["status", "--porcelain", "--", str(DB)]).strip():
+        die("patch-db/patches.json has uncommitted changes; commit or restore it first")
+
+    # Tags to walk.
+    walked = listed_in_commits("walk")
+    if opts.tags:
+        tags = opts.tags
+    else:
+        tags = [t for t in last_manifest_tags() if t not in walked]
+    missing = []
+    for t in tags:
+        if subprocess.run(["git", "--git-dir", kgit_dir, "rev-parse", "-q", "--verify",
+                           f"refs/tags/{t}^{{commit}}"],
+                          stdout=subprocess.DEVNULL).returncode:
+            missing.append(t)
+    if missing:
+        die("tags not in the kernel tree (fetch them first): " + " ".join(missing))
+
+    tags = sorted(set(tags), key=lambda t: parse(re.sub(r"-\d+$", "", t[5:])))
+    bases = {t: tag_base(kgit_dir, t) for t in tags}
+    info("tags to walk:" + ("" if tags else " none"))
+    for t in tags:
+        info(f"  {t}  (base {bases[t]})")
+
+    info("record ranges:")
+    ranges = record_ranges(bases.values(), listed_in_commits("record"))
+    for a, b in ranges:
+        info(f"  {a} -> {b}")
+    if not ranges:
+        info("  none")
+
+    if opts.dry_run:
+        return
+
+    work = Work(kgit_dir, opts.keep)
+    ok = False
+    try:
+        if "walk" in steps and tags:
+            for t in tags:
+                work.patl("walk", t)
+            take_result(work)
+            commit_step("walk", "Update to track:\n\n"
+                        + "".join(f"- {t}\n" for t in tags), opts)
+
+        if "record" in steps and ranges:
+            for a, b in ranges:
+                work.patl("record", a, b)
+            take_result(work)
+            commit_step("record", "Update merge data up to:\n\n"
+                        + "".join(f"- {b}\n" for _, b in ranges), opts)
+
+        if "mail" in steps:
+            work.patl("mail-check")
+            if not (work.dir / "mail-check.json").exists():
+                info("mail-check: no updates")
+            elif not sys.stdin.isatty():
+                info("mail-match needs a terminal; run it later with:")
+                info(f"  cd {work.dir} && GIT_DIR={kgit_dir} {PATL} mail-match")
+                work.keep = True
+            else:
+                work.patl("mail-match")
+                take_result(work)
+                today = datetime.date.today().isoformat()
+                commit_step("mail-check",
+                            f"Update mail check data as of {today}.\n", opts)
+        ok = True
+    finally:
+        work.done(ok)
+
+
+if __name__ == "__main__":
+    main()
