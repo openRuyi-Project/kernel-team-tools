@@ -72,6 +72,7 @@ BuildRequires:  flex
 BuildRequires:  bc
 BuildRequires:  cpio
 BuildRequires:  dwarves
+BuildRequires:  debugedit
 BuildRequires:  gettext
 BuildRequires:  python3
 BuildRequires:  rsync
@@ -258,6 +259,17 @@ install -d %{ksrcpath}
 
 %if %{with devel}
 %make_build run-command %{kernel_make_flags} KBUILD_RUN_COMMAND="$(pwd)/scripts/package/install-extmod-build %{ksrcpath}"
+
+# re-seeding build-id for devel tools, avoiding file conflicts
+find "%{ksrcpath}" -type f -perm /111 -exec sh -c '
+    seed=$1
+    shift
+    for host_tool do
+        if readelf -n "$host_tool" 2>/dev/null | grep -q "Build ID:"; then
+            debugedit -i -s "$seed" "$host_tool" >/dev/null || exit 1
+        fi
+    done
+' sh "%{name}-%{version}-%{release}" {} +
 %endif
 
 pushd %{buildroot}%{modpath}

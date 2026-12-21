@@ -425,7 +425,7 @@ preflight() {
         log "cross compiler: $(${CROSS_PREFIX}gcc --version | head -1)"
     fi
 
-    for tool in gcc bison flex make perl python3 tar xz zstd cpio; do
+    for tool in gcc bison flex make perl python3 tar xz zstd cpio readelf debugedit; do
         command -v "$tool" >/dev/null 2>&1 || { warn "host tool missing: $tool"; missing=1; }
     done
     for tool in pahole rsync bc; do
