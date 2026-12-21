@@ -122,6 +122,12 @@ jobs:
                    libncurses-dev libperl-dev) ;;
         esac
         sudo apt-get update -qq
+        # The uutils install(1) of Ubuntu 26.04 fails when parallel
+        # "install -D" create the same directory (EEXIST), which breaks
+        # "make -j dtbs_install"; use GNU coreutils instead.
+        sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --allow-remove-essential \
+          coreutils-from-gnu coreutils-from-uutils-
+        install --version | head -1
         sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends "${pkgs[@]}"
         gcc_prefix=; [ "$ARCH" = x86_64 ] || gcc_prefix=$ARCH-linux-gnu-
         ${gcc_prefix}gcc --version | head -1
