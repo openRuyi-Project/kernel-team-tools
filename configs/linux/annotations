@@ -646,6 +646,7 @@ CONFIG_ARCNET_CAP                               policy<{'x86_64': 'm'}>
 CONFIG_ARCNET_COM20020                          policy<{'x86_64': 'm'}>
 CONFIG_ARCNET_COM20020_PCI                      policy<{'x86_64': 'm'}>
 CONFIG_ARCNET_RAW                               policy<{'x86_64': 'm'}>
+CONFIG_ARM_ALLWINNER_SUN50I_CPUFREQ_NVMEM       policy<{'riscv64': 'n'}>
 CONFIG_ARM_AMBA                                 policy<{'riscv64': 'y'}>
 CONFIG_ARM_HISI_UNCORE_DEVFREQ                  policy<{'riscv64': 'n'}>
 CONFIG_ARM_MHU                                  policy<{'riscv64': 'n'}>
@@ -786,35 +787,35 @@ CONFIG_AXP288_ADC                               policy<{'x86_64': 'm'}>
 CONFIG_AXP288_CHARGER                           policy<{'x86_64': 'm'}>
 CONFIG_AXP288_FUEL_GAUGE                        policy<{'x86_64': 'm'}>
 CONFIG_AYANEO_EC                                policy<{'x86_64': 'n'}>
-CONFIG_B43                                      policy<{'x86_64': 'm'}>
-CONFIG_B43LEGACY                                policy<{'x86_64': 'm'}>
-CONFIG_B43LEGACY_DEBUG                          policy<{'x86_64': 'n'}>
-CONFIG_B43LEGACY_DMA                            policy<{'x86_64': 'y'}>
-CONFIG_B43LEGACY_DMA_AND_PIO_MODE               policy<{'x86_64': 'y'}>
-CONFIG_B43LEGACY_DMA_MODE                       policy<{'x86_64': 'n'}>
-CONFIG_B43LEGACY_HWRNG                          policy<{'x86_64': 'y'}>
-CONFIG_B43LEGACY_LEDS                           policy<{'x86_64': 'y'}>
-CONFIG_B43LEGACY_PCICORE_AUTOSELECT             policy<{'x86_64': 'y'}>
-CONFIG_B43LEGACY_PCI_AUTOSELECT                 policy<{'x86_64': 'y'}>
-CONFIG_B43LEGACY_PIO                            policy<{'x86_64': 'y'}>
-CONFIG_B43LEGACY_PIO_MODE                       policy<{'x86_64': 'n'}>
-CONFIG_B43_BCMA                                 policy<{'x86_64': 'y'}>
-CONFIG_B43_BCMA_PIO                             policy<{'x86_64': 'y'}>
-CONFIG_B43_BUSES_BCMA                           policy<{'x86_64': 'n'}>
-CONFIG_B43_BUSES_BCMA_AND_SSB                   policy<{'x86_64': 'y'}>
-CONFIG_B43_BUSES_SSB                            policy<{'x86_64': 'n'}>
-CONFIG_B43_DEBUG                                policy<{'x86_64': 'n'}>
-CONFIG_B43_HWRNG                                policy<{'x86_64': 'y'}>
-CONFIG_B43_LEDS                                 policy<{'x86_64': 'y'}>
-CONFIG_B43_PCICORE_AUTOSELECT                   policy<{'x86_64': 'y'}>
-CONFIG_B43_PCI_AUTOSELECT                       policy<{'x86_64': 'y'}>
-CONFIG_B43_PHY_G                                policy<{'x86_64': 'y'}>
-CONFIG_B43_PHY_HT                               policy<{'x86_64': 'y'}>
-CONFIG_B43_PHY_LP                               policy<{'x86_64': 'y'}>
-CONFIG_B43_PHY_N                                policy<{'x86_64': 'y'}>
-CONFIG_B43_PIO                                  policy<{'x86_64': 'y'}>
-CONFIG_B43_SDIO                                 policy<{'x86_64': 'n'}>
-CONFIG_B43_SSB                                  policy<{'x86_64': 'y'}>
+CONFIG_B43                                      policy<{'riscv64': 'm', 'x86_64': 'm'}>
+CONFIG_B43LEGACY                                policy<{'riscv64': 'm', 'x86_64': 'm'}>
+CONFIG_B43LEGACY_DEBUG                          policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_B43LEGACY_DMA                            policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43LEGACY_DMA_AND_PIO_MODE               policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43LEGACY_DMA_MODE                       policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_B43LEGACY_HWRNG                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43LEGACY_LEDS                           policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43LEGACY_PCICORE_AUTOSELECT             policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43LEGACY_PCI_AUTOSELECT                 policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43LEGACY_PIO                            policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43LEGACY_PIO_MODE                       policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_B43_BCMA                                 policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43_BCMA_PIO                             policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43_BUSES_BCMA                           policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_B43_BUSES_BCMA_AND_SSB                   policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43_BUSES_SSB                            policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_B43_DEBUG                                policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_B43_HWRNG                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43_LEDS                                 policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43_PCICORE_AUTOSELECT                   policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43_PCI_AUTOSELECT                       policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43_PHY_G                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43_PHY_HT                               policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43_PHY_LP                               policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43_PHY_N                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43_PIO                                  policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_B43_SDIO                                 policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_B43_SSB                                  policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_B44                                      policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_B44_PCI                                  policy<{'x86_64': 'y'}>
 CONFIG_B44_PCICORE_AUTOSELECT                   policy<{'x86_64': 'y'}>
@@ -858,7 +859,7 @@ CONFIG_BACKLIGHT_MT6370                         policy<{'x86_64': 'm'}>
 CONFIG_BACKLIGHT_PANDORA                        policy<{'x86_64': 'm'}>
 CONFIG_BACKLIGHT_PWM                            policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_BACKLIGHT_QCOM_WLED                      policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_BACKLIGHT_RAVE_SP                        policy<{'x86_64': 'm'}>
+CONFIG_BACKLIGHT_RAVE_SP                        policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_BACKLIGHT_RT4831                         policy<{'x86_64': 'm'}>
 CONFIG_BACKLIGHT_SAHARA                         policy<{'x86_64': 'm'}>
 CONFIG_BACKLIGHT_SKY81452                       policy<{'x86_64': 'm'}>
@@ -920,7 +921,7 @@ CONFIG_BCM7XXX_PHY                              policy<{'riscv64': 'n', 'x86_64'
 CONFIG_BCM84881_PHY                             policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_BCM87XX_PHY                              policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_BCMA                                     policy<{'riscv64': 'm', 'x86_64': 'm'}>
-CONFIG_BCMA_BLOCKIO                             policy<{'x86_64': 'y'}>
+CONFIG_BCMA_BLOCKIO                             policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_BCMA_DEBUG                               policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_BCMA_DRIVER_GMAC_CMN                     policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_BCMA_DRIVER_GPIO                         policy<{'riscv64': 'y', 'x86_64': 'y'}>
@@ -1090,17 +1091,17 @@ CONFIG_BPF_SYSCALL                              policy<{'riscv64': 'y', 'x86_64'
 CONFIG_BPF_UNPRIV_DEFAULT_OFF                   policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_BQL                                      policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_BRANCH_PROFILE_NONE                      policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_BRCMDBG                                  policy<{'x86_64': 'n'}>
-CONFIG_BRCMFMAC                                 policy<{'x86_64': 'm'}>
-CONFIG_BRCMFMAC_PCIE                            policy<{'x86_64': 'y'}>
-CONFIG_BRCMFMAC_PROTO_BCDC                      policy<{'x86_64': 'y'}>
-CONFIG_BRCMFMAC_PROTO_MSGBUF                    policy<{'x86_64': 'y'}>
-CONFIG_BRCMFMAC_SDIO                            policy<{'x86_64': 'y'}>
-CONFIG_BRCMFMAC_USB                             policy<{'x86_64': 'y'}>
-CONFIG_BRCMSMAC                                 policy<{'x86_64': 'm'}>
-CONFIG_BRCMSMAC_LEDS                            policy<{'x86_64': 'y'}>
-CONFIG_BRCMUTIL                                 policy<{'x86_64': 'm'}>
-CONFIG_BRCM_TRACING                             policy<{'x86_64': 'y'}>
+CONFIG_BRCMDBG                                  policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_BRCMFMAC                                 policy<{'riscv64': 'm', 'x86_64': 'm'}>
+CONFIG_BRCMFMAC_PCIE                            policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BRCMFMAC_PROTO_BCDC                      policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BRCMFMAC_PROTO_MSGBUF                    policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BRCMFMAC_SDIO                            policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BRCMFMAC_USB                             policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BRCMSMAC                                 policy<{'riscv64': 'm', 'x86_64': 'm'}>
+CONFIG_BRCMSMAC_LEDS                            policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BRCMUTIL                                 policy<{'riscv64': 'm', 'x86_64': 'm'}>
+CONFIG_BRCM_TRACING                             policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_BRIDGE                                   policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_BRIDGE_CFM                               policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_BRIDGE_EBT_802_3                         policy<{'riscv64': 'm', 'x86_64': 'm'}>
@@ -1155,7 +1156,7 @@ CONFIG_BT_DEBUGFS                               policy<{'riscv64': 'y', 'x86_64'
 CONFIG_BT_HCIBCM203X                            policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_BT_HCIBCM4377                            policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_BT_HCIBFUSB                              policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_BT_HCIBPA10X                             policy<{'x86_64': 'm'}>
+CONFIG_BT_HCIBPA10X                             policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_BT_HCIBTSDIO                             policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_BT_HCIBTUSB                              policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_BT_HCIBTUSB_AUTOSUSPEND                  policy<{'riscv64': 'n', 'x86_64': 'n'}>
@@ -1164,21 +1165,21 @@ CONFIG_BT_HCIBTUSB_MTK                          policy<{'riscv64': 'n', 'x86_64'
 CONFIG_BT_HCIBTUSB_POLL_SYNC                    policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_BT_HCIBTUSB_RTL                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_BT_HCIRSI                                policy<{'x86_64': 'm'}>
-CONFIG_BT_HCIUART                               policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_BT_HCIUART_3WIRE                         policy<{'x86_64': 'y'}>
-CONFIG_BT_HCIUART_AG6XX                         policy<{'x86_64': 'y'}>
-CONFIG_BT_HCIUART_AML                           policy<{'x86_64': 'y'}>
-CONFIG_BT_HCIUART_ATH3K                         policy<{'x86_64': 'y'}>
-CONFIG_BT_HCIUART_BCM                           policy<{'x86_64': 'y'}>
-CONFIG_BT_HCIUART_BCSP                          policy<{'x86_64': 'y'}>
-CONFIG_BT_HCIUART_H4                            policy<{'x86_64': 'y'}>
-CONFIG_BT_HCIUART_INTEL                         policy<{'x86_64': 'y'}>
-CONFIG_BT_HCIUART_LL                            policy<{'x86_64': 'y'}>
-CONFIG_BT_HCIUART_MRVL                          policy<{'x86_64': 'y'}>
-CONFIG_BT_HCIUART_NOKIA                         policy<{'x86_64': 'm'}>
-CONFIG_BT_HCIUART_QCA                           policy<{'x86_64': 'y'}>
-CONFIG_BT_HCIUART_RTL                           policy<{'x86_64': 'y'}>
-CONFIG_BT_HCIUART_SERDEV                        policy<{'x86_64': 'y'}>
+CONFIG_BT_HCIUART                               policy<{'riscv64': 'm', 'x86_64': 'm'}>
+CONFIG_BT_HCIUART_3WIRE                         policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BT_HCIUART_AG6XX                         policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BT_HCIUART_AML                           policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BT_HCIUART_ATH3K                         policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BT_HCIUART_BCM                           policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BT_HCIUART_BCSP                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BT_HCIUART_H4                            policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BT_HCIUART_INTEL                         policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BT_HCIUART_LL                            policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BT_HCIUART_MRVL                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BT_HCIUART_NOKIA                         policy<{'riscv64': 'm', 'x86_64': 'm'}>
+CONFIG_BT_HCIUART_QCA                           policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BT_HCIUART_RTL                           policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_BT_HCIUART_SERDEV                        policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_BT_HCIVHCI                               policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_BT_HIDP                                  policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_BT_INTEL                                 policy<{'riscv64': 'm', 'x86_64': 'm'}>
@@ -1189,11 +1190,11 @@ CONFIG_BT_LE_L2CAP_ECRED                        policy<{'riscv64': 'y', 'x86_64'
 CONFIG_BT_MRVL                                  policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_BT_MRVL_SDIO                             policy<{'x86_64': 'm'}>
 CONFIG_BT_MSFTEXT                               policy<{'riscv64': 'n', 'x86_64': 'y'}>
-CONFIG_BT_MTK                                   policy<{'x86_64': 'm'}>
+CONFIG_BT_MTK                                   policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_BT_MTKSDIO                               policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_BT_MTKUART                               policy<{'x86_64': 'm'}>
-CONFIG_BT_NXPUART                               policy<{'x86_64': 'm'}>
-CONFIG_BT_QCA                                   policy<{'x86_64': 'm'}>
+CONFIG_BT_MTKUART                               policy<{'riscv64': 'm', 'x86_64': 'm'}>
+CONFIG_BT_NXPUART                               policy<{'riscv64': 'm', 'x86_64': 'm'}>
+CONFIG_BT_QCA                                   policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_BT_RFCOMM                                policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_BT_RFCOMM_TTY                            policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_BT_RTL                                   policy<{'riscv64': 'm', 'x86_64': 'm'}>
@@ -1278,7 +1279,7 @@ CONFIG_CAN_SJA1000_PLATFORM                     policy<{'riscv64': 'm', 'x86_64'
 CONFIG_CAN_SLCAN                                policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_CAN_SOFTING                              policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_CAN_SOFTING_CS                           policy<{'x86_64': 'm'}>
-CONFIG_CAN_SUN4I                                policy<{'riscv64': 'n'}>
+CONFIG_CAN_SUN4I                                policy<{'riscv64': 'm'}>
 CONFIG_CAN_UCAN                                 policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_CAN_VCAN                                 policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_CAN_VIRTIO_CAN                           policy<{'riscv64': 'n', 'x86_64': 'n'}>
@@ -1853,7 +1854,10 @@ CONFIG_CRYPTO_DEV_SAFEXCEL                      policy<{'riscv64': 'n', 'x86_64'
 CONFIG_CRYPTO_DEV_SP_CCP                        policy<{'x86_64': 'y'}>
 CONFIG_CRYPTO_DEV_SP_PSP                        policy<{'x86_64': 'y'}>
 CONFIG_CRYPTO_DEV_SUN4I_SS                      policy<{'riscv64': 'n'}>
-CONFIG_CRYPTO_DEV_SUN8I_CE                      policy<{'riscv64': 'n'}>
+CONFIG_CRYPTO_DEV_SUN8I_CE                      policy<{'riscv64': 'm'}>
+CONFIG_CRYPTO_DEV_SUN8I_CE_DEBUG                policy<{'riscv64': 'n'}>
+CONFIG_CRYPTO_DEV_SUN8I_CE_HASH                 policy<{'riscv64': 'n'}>
+CONFIG_CRYPTO_DEV_SUN8I_CE_TRNG                 policy<{'riscv64': 'n'}>
 CONFIG_CRYPTO_DEV_SUN8I_SS                      policy<{'riscv64': 'n'}>
 CONFIG_CRYPTO_DEV_VIRTIO                        policy<{'riscv64': 'y', 'x86_64': 'm'}>
 CONFIG_CRYPTO_DH                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
@@ -2204,8 +2208,8 @@ CONFIG_DMA_OF                                   policy<{'riscv64': 'y'}>
 CONFIG_DMA_OPS_HELPERS                          policy<{'x86_64': 'y'}>
 CONFIG_DMA_RESTRICTED_POOL                      policy<{'riscv64': 'n'}>
 CONFIG_DMA_SHARED_BUFFER                        policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_DMA_SUN6I                                policy<{'riscv64': 'n'}>
-CONFIG_DMA_VIRTUAL_CHANNELS                     policy<{'x86_64': 'y'}>
+CONFIG_DMA_SUN6I                                policy<{'riscv64': 'm'}>
+CONFIG_DMA_VIRTUAL_CHANNELS                     policy<{'riscv64': 'm', 'x86_64': 'y'}>
 CONFIG_DMI                                      policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_DMIID                                    policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_DMI_SCAN_MACHINE_NON_EFI_FALLBACK        policy<{'x86_64': 'y'}>
@@ -2584,7 +2588,11 @@ CONFIG_DRM_ST7586                               policy<{'riscv64': 'n', 'x86_64'
 CONFIG_DRM_ST7735R                              policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_DRM_ST7920                               policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_DRM_SUBALLOC_HELPER                      policy<{'riscv64': 'm', 'x86_64': 'm'}>
-CONFIG_DRM_SUN4I                                policy<{'riscv64': 'n'}>
+CONFIG_DRM_SUN4I                                policy<{'riscv64': 'm'}>
+CONFIG_DRM_SUN6I_DSI                            policy<{'riscv64': 'm'}>
+CONFIG_DRM_SUN8I_DW_HDMI                        policy<{'riscv64': 'm'}>
+CONFIG_DRM_SUN8I_MIXER                          policy<{'riscv64': 'm'}>
+CONFIG_DRM_SUN8I_TCON_TOP                       policy<{'riscv64': 'm'}>
 CONFIG_DRM_SYSFB_HELPER                         policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_DRM_THEAD_TH1520_DW_HDMI                 policy<{'riscv64': 'm'}>
 CONFIG_DRM_THEAD_TH1520_DW_MIPI_DSI             policy<{'riscv64': 'm'}>
@@ -3554,7 +3562,7 @@ CONFIG_GPIO_PALMAS                              policy<{'x86_64': 'y'}>
 CONFIG_GPIO_PCA953X                             policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_GPIO_PCA953X_IRQ                         policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_GPIO_PCA9570                             policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_GPIO_PCF857X                             policy<{'riscv64': 'n', 'x86_64': 'm'}>
+CONFIG_GPIO_PCF857X                             policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_GPIO_PCIE_IDIO_24                        policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_GPIO_PCI_IDIO_16                         policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_GPIO_PISOSR                              policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -4122,7 +4130,7 @@ CONFIG_I2C_MUX_PCA9541                          policy<{'riscv64': 'm', 'x86_64'
 CONFIG_I2C_MUX_PCA954x                          policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_I2C_MUX_PINCTRL                          policy<{'riscv64': 'm'}>
 CONFIG_I2C_MUX_REG                              policy<{'riscv64': 'm', 'x86_64': 'm'}>
-CONFIG_I2C_MV64XXX                              policy<{'riscv64': 'n'}>
+CONFIG_I2C_MV64XXX                              policy<{'riscv64': 'm'}>
 CONFIG_I2C_NFORCE2                              policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_I2C_NOMADIK                              policy<{'riscv64': 'n'}>
 CONFIG_I2C_NVIDIA_GPU                           policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -4444,8 +4452,8 @@ CONFIG_INPUT_PCSPKR                             policy<{'x86_64': 'm'}>
 CONFIG_INPUT_POWERMATE                          policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_INPUT_PWM_BEEPER                         policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_INPUT_PWM_VIBRA                          policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_INPUT_QNAP_MCU                           policy<{'x86_64': 'm'}>
-CONFIG_INPUT_RAVE_SP_PWRBUTTON                  policy<{'x86_64': 'm'}>
+CONFIG_INPUT_QNAP_MCU                           policy<{'riscv64': 'm', 'x86_64': 'm'}>
+CONFIG_INPUT_RAVE_SP_PWRBUTTON                  policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_INPUT_REGULATOR_HAPTIC                   policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_INPUT_RETU_PWRBUTTON                     policy<{'x86_64': 'm'}>
 CONFIG_INPUT_RT5120_PWRKEY                      policy<{'x86_64': 'm'}>
@@ -5021,7 +5029,7 @@ CONFIG_KEYBOARD_QT1070                          policy<{'riscv64': 'n', 'x86_64'
 CONFIG_KEYBOARD_QT2160                          policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_KEYBOARD_SAMSUNG                         policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_KEYBOARD_STOWAWAY                        policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_KEYBOARD_SUN4I_LRADC                     policy<{'riscv64': 'n'}>
+CONFIG_KEYBOARD_SUN4I_LRADC                     policy<{'riscv64': 'm'}>
 CONFIG_KEYBOARD_SUNKBD                          policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_KEYBOARD_TCA8418                         policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_KEYBOARD_TM2_TOUCHKEY                    policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -5155,7 +5163,7 @@ CONFIG_LEDS_DA903X                              policy<{'x86_64': 'm'}>
 CONFIG_LEDS_DA9052                              policy<{'x86_64': 'm'}>
 CONFIG_LEDS_DAC124S085                          policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_LEDS_EL15203000                          policy<{'riscv64': 'n'}>
-CONFIG_LEDS_GPIO                                policy<{'riscv64': 'n', 'x86_64': 'm'}>
+CONFIG_LEDS_GPIO                                policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_LEDS_GROUP_MULTICOLOR                    policy<{'riscv64': 'n'}>
 CONFIG_LEDS_INTEL_SS4200                        policy<{'x86_64': 'm'}>
 CONFIG_LEDS_IS31FL319X                          policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -5203,7 +5211,7 @@ CONFIG_LEDS_PCA963X                             policy<{'riscv64': 'n', 'x86_64'
 CONFIG_LEDS_PCA995X                             policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_LEDS_PWM                                 policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_LEDS_PWM_MULTICOLOR                      policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_LEDS_QNAP_MCU                            policy<{'x86_64': 'm'}>
+CONFIG_LEDS_QNAP_MCU                            policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_LEDS_REGULATOR                           policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_LEDS_RT4505                              policy<{'riscv64': 'n'}>
 CONFIG_LEDS_RT8515                              policy<{'riscv64': 'n', 'x86_64': 'n'}>
@@ -5214,7 +5222,7 @@ CONFIG_LEDS_SIEMENS_SIMATIC_IPC_ELKHARTLAKE     policy<{'x86_64': 'm'}>
 CONFIG_LEDS_SIEMENS_SIMATIC_IPC_F7188X          policy<{'x86_64': 'm'}>
 CONFIG_LEDS_SPI_BYTE                            policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_LEDS_ST1202                              policy<{'riscv64': 'n'}>
-CONFIG_LEDS_SUN50I_A100                         policy<{'riscv64': 'n'}>
+CONFIG_LEDS_SUN50I_A100                         policy<{'riscv64': 'm'}>
 CONFIG_LEDS_SY7802                              policy<{'riscv64': 'n'}>
 CONFIG_LEDS_SYSCON                              policy<{'riscv64': 'n'}>
 CONFIG_LEDS_TCA6507                             policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -5699,7 +5707,7 @@ CONFIG_MFD_OCELOT                               policy<{'riscv64': 'n', 'x86_64'
 CONFIG_MFD_PALMAS                               policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_MFD_PF1550                               policy<{'riscv64': 'n'}>
 CONFIG_MFD_QCOM_PM8008                          policy<{'riscv64': 'n'}>
-CONFIG_MFD_QNAP_MCU                             policy<{'x86_64': 'm'}>
+CONFIG_MFD_QNAP_MCU                             policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_MFD_RC5T583                              policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_MFD_RDC321X                              policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_MFD_RETU                                 policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -6943,13 +6951,13 @@ CONFIG_NVMEM_LAYOUTS                            policy<{'riscv64': 'y', 'x86_64'
 CONFIG_NVMEM_LAYOUT_ONIE_TLV                    policy<{'riscv64': 'y'}>
 CONFIG_NVMEM_LAYOUT_SL28_VPD                    policy<{'riscv64': 'n'}>
 CONFIG_NVMEM_LAYOUT_U_BOOT_ENV                  policy<{'riscv64': 'n'}>
-CONFIG_NVMEM_QNAP_MCU_EEPROM                    policy<{'x86_64': 'n'}>
-CONFIG_NVMEM_RAVE_SP_EEPROM                     policy<{'x86_64': 'm'}>
+CONFIG_NVMEM_QNAP_MCU_EEPROM                    policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_NVMEM_RAVE_SP_EEPROM                     policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_NVMEM_REBOOT_MODE                        policy<{'riscv64': 'n'}>
 CONFIG_NVMEM_RMEM                               policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_NVMEM_SOPHGO_EFUSE                       policy<{'riscv64': 'm'}>
 CONFIG_NVMEM_SPMI_SDAM                          policy<{'x86_64': 'm'}>
-CONFIG_NVMEM_SUNXI_SID                          policy<{'riscv64': 'n'}>
+CONFIG_NVMEM_SUNXI_SID                          policy<{'riscv64': 'm'}>
 CONFIG_NVMEM_SYSFS                              policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_NVMEM_U_BOOT_ENV                         policy<{'riscv64': 'n'}>
 CONFIG_NVME_AUTH                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
@@ -7331,7 +7339,7 @@ CONFIG_PHY_STARFIVE_JH7110_PCIE                 policy<{'riscv64': 'm'}>
 CONFIG_PHY_STARFIVE_JH7110_USB                  policy<{'riscv64': 'm'}>
 CONFIG_PHY_SUN4I_USB                            policy<{'riscv64': 'm'}>
 CONFIG_PHY_SUN50I_USB3                          policy<{'riscv64': 'n'}>
-CONFIG_PHY_SUN6I_MIPI_DPHY                      policy<{'riscv64': 'n'}>
+CONFIG_PHY_SUN6I_MIPI_DPHY                      policy<{'riscv64': 'm'}>
 CONFIG_PHY_SUN9I_USB                            policy<{'riscv64': 'n'}>
 CONFIG_PHY_TH1520_USB                           policy<{'riscv64': 'm'}>
 CONFIG_PHY_TI_DS125DF111                        policy<{'riscv64': 'n'}>
@@ -7504,6 +7512,7 @@ CONFIG_POWER_RESET_SYSCON_POWEROFF              policy<{'riscv64': 'y'}>
 CONFIG_POWER_RESET_TH1520_AON                   policy<{'riscv64': 'm'}>
 CONFIG_POWER_RESET_TPS65086                     policy<{'x86_64': 'y'}>
 CONFIG_POWER_SEQUENCING                         policy<{'riscv64': 'y', 'x86_64': 'n'}>
+CONFIG_POWER_SEQUENCING_PCIE_M2                 policy<{'riscv64': 'n'}>
 CONFIG_POWER_SEQUENCING_QCOM_WCN                policy<{'riscv64': 'n'}>
 CONFIG_POWER_SEQUENCING_TH1520_GPU              policy<{'riscv64': 'm'}>
 CONFIG_POWER_SUPPLY                             policy<{'riscv64': 'y', 'x86_64': 'y'}>
@@ -7652,6 +7661,7 @@ CONFIG_PWRSEQ_EMMC                              policy<{'riscv64': 'm'}>
 CONFIG_PWRSEQ_SIMPLE                            policy<{'riscv64': 'm'}>
 CONFIG_QAT_VFIO_PCI                             policy<{'x86_64': 'm'}>
 CONFIG_QCA7000_SPI                              policy<{'riscv64': 'n'}>
+CONFIG_QCA7000_UART                             policy<{'riscv64': 'n'}>
 CONFIG_QCA807X_PHY                              policy<{'riscv64': 'n'}>
 CONFIG_QCA808X_PHY                              policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_QCA83XX_PHY                              policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -7746,8 +7756,8 @@ CONFIG_RAS                                      policy<{'riscv64': 'y', 'x86_64'
 CONFIG_RAS_CEC                                  policy<{'x86_64': 'n'}>
 CONFIG_RAS_FMPM                                 policy<{'x86_64': 'm'}>
 CONFIG_RATIONAL                                 policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_RAVE_SP_CORE                             policy<{'x86_64': 'm'}>
-CONFIG_RAVE_SP_WATCHDOG                         policy<{'x86_64': 'm'}>
+CONFIG_RAVE_SP_CORE                             policy<{'riscv64': 'm', 'x86_64': 'm'}>
+CONFIG_RAVE_SP_WATCHDOG                         policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_RBTREE_TEST                              policy<{'x86_64': 'n'}>
 CONFIG_RCAR_DMAC                                policy<{'riscv64': 'n'}>
 CONFIG_RCAR_GEN3_THERMAL                        policy<{'riscv64': 'n'}>
@@ -8249,7 +8259,7 @@ CONFIG_RTC_DRV_SD3078                           policy<{'riscv64': 'm', 'x86_64'
 CONFIG_RTC_DRV_SH                               policy<{'riscv64': 'n'}>
 CONFIG_RTC_DRV_SPACEMIT_P1                      policy<{'riscv64': 'm'}>
 CONFIG_RTC_DRV_STK17TA8                         policy<{'riscv64': 'm', 'x86_64': 'm'}>
-CONFIG_RTC_DRV_SUN6I                            policy<{'riscv64': 'n'}>
+CONFIG_RTC_DRV_SUN6I                            policy<{'riscv64': 'y'}>
 CONFIG_RTC_DRV_TEST                             policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_RTC_DRV_TPS6586X                         policy<{'x86_64': 'm'}>
 CONFIG_RTC_DRV_TPS65910                         policy<{'x86_64': 'm'}>
@@ -8730,7 +8740,7 @@ CONFIG_SENSORS_GIGABYTE_WATERFORCE              policy<{'riscv64': 'n', 'x86_64'
 CONFIG_SENSORS_GL518SM                          policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_SENSORS_GL520SM                          policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_SENSORS_GPD                              policy<{'x86_64': 'n'}>
-CONFIG_SENSORS_GPIO_FAN                         policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_SENSORS_GPIO_FAN                         policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_SENSORS_HAC300S                          policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_SENSORS_HDAPS                            policy<{'x86_64': 'm'}>
 CONFIG_SENSORS_HIH6130                          policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -8900,7 +8910,7 @@ CONFIG_SENSORS_PT5161L                          policy<{'riscv64': 'n', 'x86_64'
 CONFIG_SENSORS_PWM_FAN                          policy<{'riscv64': 'y', 'x86_64': 'm'}>
 CONFIG_SENSORS_PXE1610                          policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_SENSORS_Q54SJ108A2                       policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_SENSORS_QNAP_MCU_HWMON                   policy<{'x86_64': 'm'}>
+CONFIG_SENSORS_QNAP_MCU_HWMON                   policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_SENSORS_RM3100                           policy<{'x86_64': 'm'}>
 CONFIG_SENSORS_RM3100_I2C                       policy<{'x86_64': 'm'}>
 CONFIG_SENSORS_RM3100_SPI                       policy<{'x86_64': 'm'}>
@@ -9020,8 +9030,8 @@ CONFIG_SERIAL_ATMEL                             policy<{'riscv64': 'n'}>
 CONFIG_SERIAL_CONEXANT_DIGICOLOR                policy<{'riscv64': 'n'}>
 CONFIG_SERIAL_CORE                              policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SERIAL_CORE_CONSOLE                      policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_SERIAL_DEV_BUS                           policy<{'riscv64': 'n', 'x86_64': 'y'}>
-CONFIG_SERIAL_DEV_CTRL_TTYPORT                  policy<{'x86_64': 'y'}>
+CONFIG_SERIAL_DEV_BUS                           policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_SERIAL_DEV_CTRL_TTYPORT                  policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SERIAL_EARLYCON                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SERIAL_EARLYCON_RISCV_SBI                policy<{'riscv64': 'y'}>
 CONFIG_SERIAL_EARLYCON_SEMIHOST                 policy<{'riscv64': 'n'}>
@@ -9368,9 +9378,10 @@ CONFIG_SND_SEQ_MIDI_EVENT                       policy<{'x86_64': 'm'}>
 CONFIG_SND_SEQ_UMP                              policy<{'x86_64': 'y'}>
 CONFIG_SND_SEQ_UMP_CLIENT                       policy<{'x86_64': 'm'}>
 CONFIG_SND_SEQ_VIRMIDI                          policy<{'x86_64': 'm'}>
+CONFIG_SND_SERIAL_GENERIC                       policy<{'riscv64': 'n'}>
 CONFIG_SND_SERIAL_U16550                        policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_SND_SIMPLE_CARD                          policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_SND_SIMPLE_CARD_UTILS                    policy<{'x86_64': 'm'}>
+CONFIG_SND_SIMPLE_CARD                          policy<{'riscv64': 'm', 'x86_64': 'm'}>
+CONFIG_SND_SIMPLE_CARD_UTILS                    policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_SND_SOC                                  policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_SND_SOC_AC97_BUS                         policy<{'x86_64': 'y'}>
 CONFIG_SND_SOC_AC97_CODEC                       policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -9513,7 +9524,7 @@ CONFIG_SND_SOC_CV1800B_TDM                      policy<{'riscv64': 'n'}>
 CONFIG_SND_SOC_CX2072X                          policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_SND_SOC_DA7213                           policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_SND_SOC_DA7219                           policy<{'x86_64': 'm'}>
-CONFIG_SND_SOC_DMIC                             policy<{'riscv64': 'n', 'x86_64': 'm'}>
+CONFIG_SND_SOC_DMIC                             policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_SND_SOC_ES7134                           policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_SND_SOC_ES7241                           policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_SND_SOC_ES8311                           policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -9922,9 +9933,9 @@ CONFIG_SND_SST_ATOM_HIFI2_PLATFORM              policy<{'x86_64': 'm'}>
 CONFIG_SND_SST_ATOM_HIFI2_PLATFORM_ACPI         policy<{'x86_64': 'm'}>
 CONFIG_SND_SST_ATOM_HIFI2_PLATFORM_PCI          policy<{'x86_64': 'm'}>
 CONFIG_SND_SUN4I_CODEC                          policy<{'riscv64': 'n'}>
-CONFIG_SND_SUN4I_I2S                            policy<{'riscv64': 'n'}>
+CONFIG_SND_SUN4I_I2S                            policy<{'riscv64': 'm'}>
 CONFIG_SND_SUN4I_SPDIF                          policy<{'riscv64': 'n'}>
-CONFIG_SND_SUN50I_DMIC                          policy<{'riscv64': 'n'}>
+CONFIG_SND_SUN50I_DMIC                          policy<{'riscv64': 'm'}>
 CONFIG_SND_SUPPORT_OLD_API                      policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_SND_SYNTH_EMUX                           policy<{'x86_64': 'm'}>
 CONFIG_SND_TEST_COMPONENT                       policy<{'riscv64': 'n'}>
@@ -10083,7 +10094,7 @@ CONFIG_SPI_SN_F_OSPI                            policy<{'riscv64': 'n'}>
 CONFIG_SPI_SPACEMIT_K1                          policy<{'riscv64': 'm'}>
 CONFIG_SPI_SPIDEV                               policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_SPI_SUN4I                                policy<{'riscv64': 'n'}>
-CONFIG_SPI_SUN6I                                policy<{'riscv64': 'n'}>
+CONFIG_SPI_SUN6I                                policy<{'riscv64': 'm'}>
 CONFIG_SPI_TLE62X0                              policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_SPI_VIRTIO                               policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_SPI_XCOMM                                policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -10117,20 +10128,20 @@ CONFIG_SQUASHFS_ZSTD                            policy<{'riscv64': 'n', 'x86_64'
 CONFIG_SRAM                                     policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SRF04                                    policy<{'x86_64': 'm'}>
 CONFIG_SRF08                                    policy<{'x86_64': 'm'}>
-CONFIG_SSB                                      policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_SSB_B43_PCI_BRIDGE                       policy<{'x86_64': 'y'}>
-CONFIG_SSB_BLOCKIO                              policy<{'x86_64': 'y'}>
-CONFIG_SSB_DRIVER_GPIO                          policy<{'x86_64': 'y'}>
-CONFIG_SSB_DRIVER_PCICORE                       policy<{'x86_64': 'y'}>
-CONFIG_SSB_DRIVER_PCICORE_POSSIBLE              policy<{'x86_64': 'y'}>
-CONFIG_SSB_PCIHOST                              policy<{'x86_64': 'y'}>
-CONFIG_SSB_PCIHOST_POSSIBLE                     policy<{'x86_64': 'y'}>
+CONFIG_SSB                                      policy<{'riscv64': 'm', 'x86_64': 'm'}>
+CONFIG_SSB_B43_PCI_BRIDGE                       policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_SSB_BLOCKIO                              policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_SSB_DRIVER_GPIO                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_SSB_DRIVER_PCICORE                       policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_SSB_DRIVER_PCICORE_POSSIBLE              policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_SSB_PCIHOST                              policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_SSB_PCIHOST_POSSIBLE                     policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SSB_PCMCIAHOST                           policy<{'x86_64': 'n'}>
 CONFIG_SSB_PCMCIAHOST_POSSIBLE                  policy<{'x86_64': 'y'}>
 CONFIG_SSB_POSSIBLE                             policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_SSB_SDIOHOST                             policy<{'x86_64': 'y'}>
-CONFIG_SSB_SDIOHOST_POSSIBLE                    policy<{'x86_64': 'y'}>
-CONFIG_SSB_SPROM                                policy<{'x86_64': 'y'}>
+CONFIG_SSB_SDIOHOST                             policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_SSB_SDIOHOST_POSSIBLE                    policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_SSB_SPROM                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_SSFDC                                    policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_SSIF_IPMI_BMC                            policy<{'x86_64': 'm'}>
 CONFIG_STACKDEPOT                               policy<{'riscv64': 'y', 'x86_64': 'y'}>
@@ -10183,6 +10194,7 @@ CONFIG_ST_UVIS25_I2C                            policy<{'x86_64': 'm'}>
 CONFIG_ST_UVIS25_SPI                            policy<{'x86_64': 'm'}>
 CONFIG_SUN20I_D1_CCU                            policy<{'riscv64': 'y'}>
 CONFIG_SUN20I_D1_R_CCU                          policy<{'riscv64': 'y'}>
+CONFIG_SUN20I_GPADC                             policy<{'riscv64': 'm'}>
 CONFIG_SUN20I_PPU                               policy<{'riscv64': 'y'}>
 CONFIG_SUN4I_EMAC                               policy<{'riscv64': 'n'}>
 CONFIG_SUN4I_TIMER                              policy<{'riscv64': 'y'}>
@@ -10193,7 +10205,7 @@ CONFIG_SUN55I_PCK600                            policy<{'riscv64': 'y'}>
 CONFIG_SUN6I_MSGBOX                             policy<{'riscv64': 'y'}>
 CONFIG_SUN6I_RTC_CCU                            policy<{'riscv64': 'y'}>
 CONFIG_SUN8I_DE2_CCU                            policy<{'riscv64': 'y'}>
-CONFIG_SUN8I_THERMAL                            policy<{'riscv64': 'n'}>
+CONFIG_SUN8I_THERMAL                            policy<{'riscv64': 'm'}>
 CONFIG_SUNDANCE                                 policy<{'x86_64': 'n'}>
 CONFIG_SUNGEM                                   policy<{'x86_64': 'm'}>
 CONFIG_SUNGEM_PHY                               policy<{'x86_64': 'm'}>
@@ -10207,7 +10219,7 @@ CONFIG_SUNRPC_XPRT_RDMA                         policy<{'riscv64': 'm', 'x86_64'
 CONFIG_SUNXI_CCU                                policy<{'riscv64': 'y'}>
 CONFIG_SUNXI_RSB                                policy<{'riscv64': 'n'}>
 CONFIG_SUNXI_SRAM                               policy<{'riscv64': 'y'}>
-CONFIG_SUNXI_WATCHDOG                           policy<{'riscv64': 'n'}>
+CONFIG_SUNXI_WATCHDOG                           policy<{'riscv64': 'm'}>
 CONFIG_SUN_PARTITION                            policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_SURFACE3_WMI                             policy<{'x86_64': 'm'}>
 CONFIG_SURFACE_3_POWER_OPREGION                 policy<{'x86_64': 'm'}>
@@ -10451,7 +10463,7 @@ CONFIG_TIPC_CRYPTO                              policy<{'riscv64': 'y', 'x86_64'
 CONFIG_TIPC_DIAG                                policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_TIPC_MEDIA_IB                            policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_TIPC_MEDIA_UDP                           policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_TI_ADC081C                               policy<{'x86_64': 'm'}>
+CONFIG_TI_ADC081C                               policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_TI_ADC0832                               policy<{'x86_64': 'm'}>
 CONFIG_TI_ADC084S021                            policy<{'x86_64': 'm'}>
 CONFIG_TI_ADC108S102                            policy<{'x86_64': 'm'}>
@@ -10533,7 +10545,7 @@ CONFIG_TOUCHSCREEN_DA9034                       policy<{'x86_64': 'm'}>
 CONFIG_TOUCHSCREEN_DA9052                       policy<{'x86_64': 'm'}>
 CONFIG_TOUCHSCREEN_DMI                          policy<{'x86_64': 'n'}>
 CONFIG_TOUCHSCREEN_DYNAPRO                      policy<{'x86_64': 'm'}>
-CONFIG_TOUCHSCREEN_EDT_FT5X06                   policy<{'x86_64': 'm'}>
+CONFIG_TOUCHSCREEN_EDT_FT5X06                   policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_TOUCHSCREEN_EETI                         policy<{'x86_64': 'm'}>
 CONFIG_TOUCHSCREEN_EGALAX_SERIAL                policy<{'x86_64': 'm'}>
 CONFIG_TOUCHSCREEN_EKTF2127                     policy<{'x86_64': 'm'}>
@@ -10988,7 +11000,7 @@ CONFIG_USB_G_SERIAL                             policy<{'riscv64': 'm', 'x86_64'
 CONFIG_USB_G_WEBCAM                             policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_USB_HACKRF                               policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_USB_HCD_BCMA                             policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_USB_HCD_SSB                              policy<{'x86_64': 'm'}>
+CONFIG_USB_HCD_SSB                              policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_USB_HCD_TEST_MODE                        policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_USB_HID                                  policy<{'riscv64': 'y', 'x86_64': 'm'}>
 CONFIG_USB_HIDDEV                               policy<{'riscv64': 'y', 'x86_64': 'y'}>
@@ -11726,7 +11738,7 @@ CONFIG_WLAN                                     policy<{'riscv64': 'y', 'x86_64'
 CONFIG_WLAN_VENDOR_ADMTEK                       policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_WLAN_VENDOR_ATH                          policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_WLAN_VENDOR_ATMEL                        policy<{'riscv64': 'n', 'x86_64': 'y'}>
-CONFIG_WLAN_VENDOR_BROADCOM                     policy<{'riscv64': 'n', 'x86_64': 'y'}>
+CONFIG_WLAN_VENDOR_BROADCOM                     policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_WLAN_VENDOR_INTEL                        policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_WLAN_VENDOR_INTERSIL                     policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_WLAN_VENDOR_MARVELL                      policy<{'riscv64': 'n', 'x86_64': 'y'}>
