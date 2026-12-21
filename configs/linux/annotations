@@ -588,7 +588,6 @@ CONFIG_ARCH_SUPPORTS_KEXEC_JUMP                 policy<{'x86_64': 'y'}>
 CONFIG_ARCH_SUPPORTS_KEXEC_PURGATORY            policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_ARCH_SUPPORTS_KEXEC_SIG                  policy<{'x86_64': 'y'}>
 CONFIG_ARCH_SUPPORTS_KEXEC_SIG_FORCE            policy<{'x86_64': 'y'}>
-CONFIG_ARCH_SUPPORTS_KMAP_LOCAL_FORCE_MAP       policy<{'x86_64': 'y'}>
 CONFIG_ARCH_SUPPORTS_LTO_CLANG                  policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_ARCH_SUPPORTS_LTO_CLANG_THIN             policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_ARCH_SUPPORTS_MEMORY_FAILURE             policy<{'x86_64': 'y'}>
@@ -1691,6 +1690,7 @@ CONFIG_CPUFREQ_DT                               policy<{'riscv64': 'y'}>
 CONFIG_CPUFREQ_DT_PLATDEV                       policy<{'riscv64': 'y'}>
 CONFIG_CPUFREQ_DT_RUST                          policy<{'riscv64': 'n'}>
 CONFIG_CPUFREQ_VIRT                             policy<{'riscv64': 'n'}>
+CONFIG_CPUMASK_OFFSTACK                         policy<{'x86_64': 'y'}>
 CONFIG_CPUSETS                                  policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_CPUSETS_V1                               policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_CPU_FREQ                                 policy<{'riscv64': 'y', 'x86_64': 'y'}>
@@ -5439,7 +5439,7 @@ CONFIG_MAX9611                                  policy<{'x86_64': 'm'}>
 CONFIG_MAXIM_THERMOCOUPLE                       policy<{'x86_64': 'm'}>
 CONFIG_MAXLINEAR_86110_PHY                      policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_MAXLINEAR_GPHY                           policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_MAXSMP                                   policy<{'x86_64': 'n'}>
+CONFIG_MAXSMP                                   policy<{'x86_64': 'y'}>
 CONFIG_MAX_SKB_FRAGS                            policy<{'riscv64': '17', 'x86_64': '17'}>
 CONFIG_MB1232                                   policy<{'x86_64': 'm'}>
 CONFIG_MC3230                                   policy<{'x86_64': 'm'}>
@@ -6880,7 +6880,7 @@ CONFIG_NLS_UCS2_UTILS                           policy<{'riscv64': 'm', 'x86_64'
 CONFIG_NLS_UTF8                                 policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_NMI_CHECK_CPU                            policy<{'x86_64': 'n'}>
 CONFIG_NOA1305                                  policy<{'x86_64': 'm'}>
-CONFIG_NODES_SHIFT                              policy<{'riscv64': '7', 'x86_64': '6'}>
+CONFIG_NODES_SHIFT                              policy<{'riscv64': '7', 'x86_64': '10'}>
 CONFIG_NONPORTABLE                              policy<{'riscv64': 'n'}>
 CONFIG_NOP_TRACER                               policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_NOP_USB_XCEIV                            policy<{'riscv64': 'm', 'x86_64': 'm'}>
@@ -6896,10 +6896,10 @@ CONFIG_NO_HZ_COMMON                             policy<{'riscv64': 'y', 'x86_64'
 CONFIG_NO_HZ_FULL                               policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_NO_HZ_IDLE                               policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_NO_PAGE_MAPCOUNT                         policy<{'riscv64': 'n', 'x86_64': 'n'}>
-CONFIG_NR_CPUS                                  policy<{'riscv64': '256', 'x86_64': '512'}>
-CONFIG_NR_CPUS_DEFAULT                          policy<{'x86_64': '64'}>
-CONFIG_NR_CPUS_RANGE_BEGIN                      policy<{'x86_64': '2'}>
-CONFIG_NR_CPUS_RANGE_END                        policy<{'x86_64': '512'}>
+CONFIG_NR_CPUS                                  policy<{'riscv64': '256', 'x86_64': '8192'}>
+CONFIG_NR_CPUS_DEFAULT                          policy<{'x86_64': '8192'}>
+CONFIG_NR_CPUS_RANGE_BEGIN                      policy<{'x86_64': '8192'}>
+CONFIG_NR_CPUS_RANGE_END                        policy<{'x86_64': '8192'}>
 CONFIG_NS83820                                  policy<{'x86_64': 'm'}>
 CONFIG_NSM                                      policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_NTB                                      policy<{'riscv64': 'n', 'x86_64': 'm'}>
