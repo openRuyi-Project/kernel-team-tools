@@ -1,6 +1,7 @@
 # openRuyi-layout linux spec template for kernel-team-tools/scripts/mkrpm.
 # Values are injected via rpmbuild --define kb_* parameters.
 %{!?_unitdir:%global _unitdir /usr/lib/systemd/system}
+%{!?_defaultlicensedir:%global _defaultlicensedir /usr/share/licenses}
 # SPDX-FileCopyrightText: (C) 2025, 2026 openRuyi Project Contributors
 #
 # SPDX-License-Identifier: MulanPSL-2.0
@@ -36,6 +37,8 @@
 
 %global kernel_make_flags %{?kb_karch:ARCH=%{kb_karch} }%{?kb_cross:CROSS_COMPILE=%{kb_cross} }%{?kb_llvm:LLVM=%{kb_llvm} }%{!?kb_llvm:LD=%{?kb_cross:%{kb_cross}}ld.bfd}
 %global modpath /lib/modules/%{kernel_full_version}
+%global kernel_docdir %{_defaultdocdir}/%{name}-%{kernel_full_version}
+%global kernel_licensedir %{_defaultlicensedir}/%{name}-%{kernel_full_version}
 
 %if "%{?kb_suffix}" != ""
     %global arch_suffix %{kb_suffix}
@@ -268,6 +271,10 @@ popd
 install -Dm644 $(make %{kernel_make_flags} -s image_name) %{buildroot}%{modpath}/vmlinuz
 zstd -f .config -o %{buildroot}%{modpath}/config.zst
 
+# install versioned docs
+install -Dm644 README "%{buildroot}%{kernel_docdir}/README"
+install -Dm644 COPYING "%{buildroot}%{kernel_licensedir}/COPYING"
+
 echo "Module signing would happen here for version %{kernel_full_version}."
 
 %pretrans
@@ -290,8 +297,10 @@ fi
 rm -f "%{_localstatedir}/lib/rpm-state/%{name}-%{kernel_full_version}.just_installed"
 
 %files
-%license COPYING
-%doc README
+%dir %{kernel_docdir}
+%doc %{kernel_docdir}/README
+%dir %{kernel_licensedir}
+%license %{kernel_licensedir}/COPYING
 
 %files core
 %dir %{modpath}
