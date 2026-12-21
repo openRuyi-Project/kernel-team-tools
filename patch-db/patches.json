@@ -5154,245 +5154,395 @@
     "commit:01e2f07c44fc46180bdb10e70506f8acf44a53dd": {
         "subject": "riscv: dts: spacemit: k3: Drop guest properties from M-level IMSIC",
         "merged": [
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:69f95409f0053f787ad60175944080621a8b7d95": {
         "subject": "riscv: dts: spacemit: k3: fix IMSIC num-guest-ids",
         "merged": [
-            "v7.3.4"
+            "v7.3.4",
+            "v7.4-rc1"
         ]
     },
     "commit:d4871c29f21dda76990cd3138c72ceb71c856b93": {
-        "subject": "riscv: dts: spacemit: sort nodes on OrangePi RV2"
+        "subject": "riscv: dts: spacemit: sort nodes on OrangePi RV2",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:ac436e6879f5bf25e971d80f96f9392b61ff54c6": {
-        "subject": "riscv: dts: spacemit: enable onboard eeprom for OrangePi"
+        "subject": "riscv: dts: spacemit: enable onboard eeprom for OrangePi",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:f4ba4f8cc8e8df45e57c1754955b3a6b9b089a97": {
         "subject": "dt-bindings: vendor-prefixes: Add Sensylink",
         "merged": [
             "v6.18.65",
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:2ebe47827efd944b7057e8987671b938736451d4": {
-        "subject": "dt-bindings: hwmon: Move LM63 family to a dedicated binding"
+        "subject": "dt-bindings: hwmon: Move LM63 family to a dedicated binding",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:12ad23ef7bea0331b19f1b203fa80df17fbaadf0": {
-        "subject": "dt-bindings: hwmon: Add Sensylink CTF2301"
+        "subject": "dt-bindings: hwmon: Add Sensylink CTF2301",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:d7f7e577c83795cd8480ee468fbe5a34948d0293": {
-        "subject": "hwmon: (lm63) Add Sensylink CTF2301 support"
+        "subject": "hwmon: (lm63) Add Sensylink CTF2301 support",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:97bd8165a3f734fe97664e186406686bfa34f42f": {
-        "subject": "riscv: dts: spacemit: Add K3 I2C6 pinctrl state"
+        "subject": "riscv: dts: spacemit: Add K3 I2C6 pinctrl state",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:ad17d98848df3907d6732673a139e9ed832b547d": {
-        "subject": "riscv: dts: spacemit: Add CTF2301 on K3 CoM260"
+        "subject": "riscv: dts: spacemit: Add CTF2301 on K3 CoM260",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:c37ee906b45bc06782fa1b69f3a53bace67ace66": {
-        "subject": "riscv: dts: spacemit: k3: add i2s0-i2s5 nodes"
+        "subject": "riscv: dts: spacemit: k3: add i2s0-i2s5 nodes",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:2961d968d0cf1f8f696e822b900943d6c1072a66": {
-        "subject": "riscv: dts: spacemit: k1-musepi-pro: add cpu scaling"
+        "subject": "riscv: dts: spacemit: k1-musepi-pro: add cpu scaling",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:e56e2800e994d251486a3988209e07a711eb95b7": {
-        "subject": "riscv: dts: spacemit: orangepi-rv2: Add cpu scaling for K1 SoC"
+        "subject": "riscv: dts: spacemit: orangepi-rv2: Add cpu scaling for K1 SoC",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:4947ee60bf48caddf5caefc08dbbc84d09fbbc6b": {
-        "subject": "riscv: dts: spacemit: orangepi-r2s: Add cpu scaling for K1 SoC"
+        "subject": "riscv: dts: spacemit: orangepi-r2s: Add cpu scaling for K1 SoC",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:789eed2d8bfa83d79e24d185f736b038a121b3ce": {
         "subject": "riscv: dts: spacemit: set console baud rate on OrangePi RV2",
         "merged": [
             "v6.18.65",
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:a87ca1e5b5d28dee5af42f59f3c6f833c5ad1da0": {
         "subject": "riscv: dts: spacemit: k3: move USB3 phy to board level",
         "merged": [
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:2b9612eceb96fb23bb81b044ce13f3bf5bab954f": {
-        "subject": "riscv: dts: spacemit: k3: add USB3 B and C controllers for Pico-ITX board"
+        "subject": "riscv: dts: spacemit: k3: add USB3 B and C controllers for Pico-ITX board",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:ea5cef6d5f3b734c427ed44794550e1b13be926c": {
-        "subject": "riscv: dts: spacemit: k3: add rfkill node for Bluetooth on Pico-ITX board"
+        "subject": "riscv: dts: spacemit: k3: add rfkill node for Bluetooth on Pico-ITX board",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:2f3b7240a4c27745ec327f3f1a2f28d897e6aab6": {
-        "subject": "riscv: dts: spacemit: k3: add rfkill node for WLAN on the K3 Pico-ITX board"
+        "subject": "riscv: dts: spacemit: k3: add rfkill node for WLAN on the K3 Pico-ITX board",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:f314c98807c12272a1902aeda9c648d81b39bad2": {
         "subject": "riscv: dts: spacemit: k3-com260: keep dldo4 enabled",
         "merged": [
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:bd56cb9b84f74ef472c71285fee9e28ee414b10a": {
-        "subject": "riscv: dts: spacemit: k3-com260-ifx: Add USB nodes"
+        "subject": "riscv: dts: spacemit: k3-com260-ifx: Add USB nodes",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:dad085951db1098a0294da7d78aca1594b0f33f7": {
-        "subject": "riscv: dts: spacemit: k3-com260-ifx: Add rfkill nodes"
+        "subject": "riscv: dts: spacemit: k3-com260-ifx: Add rfkill nodes",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:73329198cdc273008bd273b0c5ad4c65251cb49e": {
         "subject": "dt-bindings: timer: thead,c900-aclint-mtimer: Add SpacemiT K3",
         "merged": [
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:c9bae665035f345ca050e98d6f4d6830c3d74f84": {
         "subject": "dt-bindings: interrupt-controller: thead,c900-aclint-mswi: Add SpacemiT K3",
         "merged": [
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:08257b5b3d38b3e19b61b807850f5a637fd1421b": {
         "subject": "dt-bindings: interrupt-controller: thead,c900-aclint-sswi: Add SpacemiT K3",
         "merged": [
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:5397ba147c28427d3728812dec999fdab0f53619": {
         "subject": "dt-bindings: timer: sifive,clint: Remove spacemit,k3-clint",
         "merged": [
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:b424b3b0ab920a25c23fbd7d226a0174b38d0de7": {
         "subject": "irqchip/aclint-sswi: Add support for SpacemiT K3",
         "merged": [
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:cc6371a7f5195387584e56054f3af671ff7354dc": {
         "subject": "riscv: dts: spacemit: k3: Replace incorrect CLINT node with ACLINT nodes",
         "merged": [
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:d05c6236496071916e19012cda7149465f15e66e": {
-        "subject": "riscv: dts: spacemit: set ETH MAC from eeprom for OrangePi"
+        "subject": "riscv: dts: spacemit: set ETH MAC from eeprom for OrangePi",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:fbab8abaac8f4d84aece087e19b4f2cd11175477": {
-        "subject": "riscv: Add B to hwcap and hwprobe"
+        "subject": "riscv: Add B to hwcap and hwprobe",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:40623184c6f041c6f8901f5e822ef5deb01556cc": {
-        "subject": "dt-bindings: riscv: Require block-size for Zicbom, Zicbop, and Zicboz"
+        "subject": "dt-bindings: riscv: Require block-size for Zicbom, Zicbop, and Zicboz",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:3776fb1a1b6c22b429bb2683aa2b28cec477cad6": {
-        "subject": "dt-bindings: riscv: Add Zic64b extension description"
+        "subject": "dt-bindings: riscv: Add Zic64b extension description",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:7493567982b0786069bf5a0754c96e940ae4978c": {
-        "subject": "riscv: Add Zic64b to cpufeature and hwprobe"
+        "subject": "riscv: Add Zic64b to cpufeature and hwprobe",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:7c4752c60f99be4a9a4c573ba86eacbe5d3cc823": {
-        "subject": "riscv: dts: spacemit: k3: Add Zic64b ISA extension"
+        "subject": "riscv: dts: spacemit: k3: Add Zic64b ISA extension",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:1fc72ff0d3fc38759bd050420eefc7aabc18936d": {
-        "subject": "riscv: dts: spacemit: k1: Add Zic64b ISA extension"
+        "subject": "riscv: dts: spacemit: k1: Add Zic64b ISA extension",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:ca0c312bdf6a1dd20ac2f5da1d0760b7925da4f3": {
-        "subject": "riscv: dts: sophgo: sg2044: Add Zic64b ISA extension"
+        "subject": "riscv: dts: sophgo: sg2044: Add Zic64b ISA extension",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:55458c7347a32a84985b129eb4778539abd904ac": {
-        "subject": "riscv: Add a getter for user PMLEN support"
+        "subject": "riscv: Add a getter for user PMLEN support",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:0fe449e8ff7b383a8375e85ebca40133a02f3348": {
-        "subject": "riscv: dts: sophgo: Enable SPI NOR on SRD3-10"
+        "subject": "riscv: dts: sophgo: Enable SPI NOR on SRD3-10",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:a3a8c25c59f8024eb70a460767ff0d7bcb213338": {
-        "subject": "riscv: dts: sophgo: Limit SG2042 SPI NOR to 12.5 MHz"
+        "subject": "riscv: dts: sophgo: Limit SG2042 SPI NOR to 12.5 MHz",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:2c8613ec65f47f745bcab346f7637817f47b157f": {
-        "subject": "dt-bindings: riscv: thead: add Milk-V Meles"
+        "subject": "dt-bindings: riscv: thead: add Milk-V Meles",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:8360e1bcc246d4c44b7308ba5c7a25255de3ba55": {
-        "subject": "riscv: dts: thead: add Milk-V Meles"
+        "subject": "riscv: dts: thead: add Milk-V Meles",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:a7f2539005c43f94ea5a931f8ab534488b335880": {
-        "subject": "riscv: dts: thead: enable AP6256 Wi-Fi on Milk-V Meles"
+        "subject": "riscv: dts: thead: enable AP6256 Wi-Fi on Milk-V Meles",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:d43b33e0253cf9dea8d5f2502db2175f2fde779a": {
-        "subject": "riscv: dts: thead: enable HDMI on Milk-V Meles"
+        "subject": "riscv: dts: thead: enable HDMI on Milk-V Meles",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:6575bb5d0d3c7db0d7d293428ecc07cb38e46ecc": {
         "subject": "drm: verisilicon: fix cursor offset field update",
         "merged": [
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:063019ac51afffda4ab3d658701b086caa0c8e9e": {
         "subject": "drm/verisilicon: Switch to drm_fb_dma_get_addr() for framebuffer addresses",
         "merged": [
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:3069e8f3e1e9bdf007316eadae4d1777065e7b78": {
-        "subject": "iommu/riscv: Report cache coherency capability"
+        "subject": "iommu/riscv: Report cache coherency capability",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:16f30811a93561a53307955b96573a0f24404d9f": {
-        "subject": "dt-bindings: gpu: img,powervr-rogue: add spacemit,k1-gpu and spacemit,k3-gpu"
+        "subject": "dt-bindings: gpu: img,powervr-rogue: add spacemit,k1-gpu and spacemit,k3-gpu",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:df333b72c0e14d6cffec72ce9a00503f12d1e28d": {
         "subject": "riscv: cfi: Bounds check restore token before swap",
         "merged": [
-            "v7.3.4"
+            "v7.3.4",
+            "v7.4-rc1"
         ]
     },
     "commit:ca47e289113552fcbd7ab9268cee1f0c27d35590": {
         "subject": "riscv: cfi: Only write envcfg CSR when task is current",
         "merged": [
-            "v7.3.4"
+            "v7.3.4",
+            "v7.4-rc1"
         ]
     },
     "commit:79e07ac60869cc95895c5f74424fe5cf32c5dac3": {
-        "subject": "perf bench futex: Define SYS_futex on 32-bit arches with 64-bit time_t"
+        "subject": "perf bench futex: Define SYS_futex on 32-bit arches with 64-bit time_t",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:53d17430e0ef1a5babfe4b889dccfd1a3c9adc8e": {
-        "subject": "dt-bindings: power: Add RPMI device power service"
+        "subject": "dt-bindings: power: Add RPMI device power service",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:f94fe707c5b713eb0c271480c1f4889d961ce693": {
-        "subject": "pmdomain: riscv: Add RPMI device power service"
+        "subject": "pmdomain: riscv: Add RPMI device power service",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:396a18344d124d0ebd206f46c5d56c8f1e323e72": {
-        "subject": "MAINTAINERS: Add RISC-V RPMI device power driver"
+        "subject": "MAINTAINERS: Add RISC-V RPMI device power driver",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:cc54f9667188904b3a20ebee1f1eac56b947b358": {
-        "subject": "net: stmmac: Add common internal RGMII delay handling"
+        "subject": "net: stmmac: Add common internal RGMII delay handling",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:7d1cbb9ba9336780639554581207e8ee147dd7b3": {
-        "subject": "net: stmmac: sophgo: Use common RGMII delay handling"
+        "subject": "net: stmmac: sophgo: Use common RGMII delay handling",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:345d78e3098044b792d7d130c7f5e72ca86f5491": {
-        "subject": "net: stmmac: eic7700: Use common RGMII delay handling"
+        "subject": "net: stmmac: eic7700: Use common RGMII delay handling",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:8dbfb46c233abe2a3482cca0ff58ade39a95f8c6": {
-        "subject": "dt-bindings: net: Add UltraRISC DP1000 GMAC"
+        "subject": "dt-bindings: net: Add UltraRISC DP1000 GMAC",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:c6ff098cb63a5d2ac491be0a307d6058876292f5": {
-        "subject": "net: stmmac: Add UltraRISC DP1000 GMAC support"
+        "subject": "net: stmmac: Add UltraRISC DP1000 GMAC support",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:3d067add128157a8d812a9882c15b7e81097a4f2": {
-        "subject": "dt-bindings: i2c: dw: Add compatible for UltraRISC DP1000 SoC"
+        "subject": "dt-bindings: i2c: dw: Add compatible for UltraRISC DP1000 SoC",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:58a66a560aa1937ac7bd415d86acba42bf1eb4a0": {
-        "subject": "dt-bindings: dma: snps,dw-axi-dmac: Add UltraRISC DP1000 compatible"
+        "subject": "dt-bindings: dma: snps,dw-axi-dmac: Add UltraRISC DP1000 compatible",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:36e96b469da24868f727b4cd168d7cf01cbd163d": {
         "subject": "ACPI: CPPC: Propagate errors from cross-CPU FFH calls",
         "merged": [
             "v7.3.4",
-            "v6.18.64"
+            "v6.18.64",
+            "v7.4-rc1"
         ]
     },
     "commit:a2f482407d33ebe7f12e30d6cf383ffb1c7d709d": {
         "subject": "irqchip/riscv-imsic: Report successful hardware retrigger",
         "merged": [
             "v6.18.63",
-            "v7.3.4"
+            "v7.3.4",
+            "v7.4-rc1"
         ]
     },
     "mail:20261009-b4-spacemit-k1-usb2-v4-2-2d98e5324d9a@linux.spacemit.com": {
@@ -5572,7 +5722,8 @@
             "v7.3-rc7",
             "v6.18.57",
             "v7.2.11"
-        ]
+        ],
+        "replacement": "commit:53cdc4266b935724bb2f89e9229c6f92476a1575"
     },
     "commit:61d44a2c07b2ad3f7db167f17ff2461ffe78441c": {
         "subject": "spi: sg2044-nor: Honor SPI clock limits",
@@ -5580,7 +5731,8 @@
             "v7.3-rc7",
             "v6.18.57",
             "v7.2.11"
-        ]
+        ],
+        "replacement": "commit:ed400c241b3cd80fcec6974b87eefdad1b1dd146"
     },
     "commit:405290be962b32eec842776fbe3bdf81f15b1676": {
         "subject": "riscv: futex: untag the user pointer before the atomic access",
@@ -5647,23 +5799,40 @@
         "replacement": "commit:168cae7e87463c34758db2b51537937a29b753f1"
     },
     "commit:a6b889f58add38f72fbaec36e5d7ba91535d964a": {
-        "subject": "phy: core: Define TBT phy_mode"
+        "subject": "phy: core: Define TBT phy_mode",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:89c5ae2b19619e41f9098011667fc1f59c9f322c": {
-        "subject": "phy: core: Add phy_get_by_of_node()"
+        "subject": "phy: core: Add phy_get_by_of_node()",
+        "merged": [
+            "v7.4-rc1"
+        ],
+        "replacement": "commit:1b7ef606894ac81b5d95b51fe05475a3aedba411"
     },
     "commit:2ee4e00dc1a38bf7bbe128825a63c6b523480c33": {
-        "subject": "phy: core: Add devm_phy_get_by_of_node()"
+        "subject": "phy: core: Add devm_phy_get_by_of_node()",
+        "merged": [
+            "v7.4-rc1"
+        ],
+        "replacement": "commit:7574a5187ba8aa72fc4b018574a721c63c55413a"
     },
     "commit:fcce260fa4ba624dced020789d0a9a0cc1670062": {
-        "subject": "phy: core: Add missing kerneldoc colon in two locations"
+        "subject": "phy: core: Add missing kerneldoc colon in two locations",
+        "merged": [
+            "v7.4-rc1"
+        ],
+        "replacement": "commit:d1e85ed92b550c17897081a561d404f4fb7717cb"
     },
     "commit:090055ee629523092688da42428558ba56d4272f": {
         "subject": "phy: core: Fix race-condition between _of_phy_get() and try_module_get()",
         "merged": [
             "v7.3.2",
-            "v6.18.61"
-        ]
+            "v6.18.61",
+            "v7.4-rc1"
+        ],
+        "replacement": "commit:df4cdf0a63cccb51f121aea7ea52796fac94d0c5"
     },
     "mail:20261107-sysfb-dt-pci-efifb-v1-1-86d6c598671a@iscas.ac.cn": {
         "subject": "firmware/sysfb: Avoid simple-framebuffer behind DT PCI host bridges"
@@ -5733,34 +5902,46 @@
         "subject": "PCI: ultrarisc: Use module_platform_driver()"
     },
     "commit:17b478b29cf15f3a96d441d5de773bfd9859b4c2": {
-        "subject": "PCI: dwc: Allow drivers to skip MEM outbound iATU setup"
+        "subject": "PCI: dwc: Allow drivers to skip MEM outbound iATU setup",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:8da2b970ed4c8188ef464cee060707f2370e015c": {
-        "subject": "PCI: ultrarisc: Skip MEM outbound iATU setup on DP1000"
+        "subject": "PCI: ultrarisc: Skip MEM outbound iATU setup on DP1000",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:0d59891c42e11c3840276d8a632dbc355d6ddc4f": {
         "subject": "dmaengine: dw-axi-dmac: Fix AXI burst length encoding",
         "merged": [
             "v6.18.65",
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:e6b49f8016ee8b642e8e495d1704342ee0b35d72": {
         "subject": "dmaengine: dw-axi-dmac: Fix LLI dump out-of-bounds access",
         "merged": [
             "v6.18.65",
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:2a9013c20c46216b92ff09e2283b5244a91c59da": {
         "subject": "dmaengine: dw-axi-dmac: Fix CH_CFG2 channel priority position",
         "merged": [
             "v6.18.65",
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:a72f75e1f5552df8765920b678a9037b7f31a91c": {
-        "subject": "dmaengine: dw-axi-dmac: Use bitfield helpers for registers"
+        "subject": "dmaengine: dw-axi-dmac: Use bitfield helpers for registers",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:c9d869fb29d3844ec6a48b1255d6ad582309011f": {
         "subject": "dt-bindings: ata: eswin: Document for EIC7700 SoC ahci"
@@ -5837,14 +6018,16 @@
     "commit:e564a064a2d61641d6c5068d41e677e6180aa5b8": {
         "subject": "PCI: eswin: Publish the platform driver OF alias",
         "merged": [
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "commit:06bb2e5c71e9983519929a8482bea89da6d80ad8": {
         "subject": "drm/dp: keep MOT set between messages when no_zero_sized is set",
         "merged": [
             "v7.3.5",
-            "v6.18.64"
+            "v6.18.64",
+            "v7.4-rc2"
         ]
     },
     "mail:20261106-spacemit-k1-pcie-fix-v2-1-6d74563b01d5@linux.spacemit.com": {
@@ -6039,13 +6222,17 @@
         "subject": "SPACEMIT: ufs: spacemit: enable WriteBooster capability"
     },
     "commit:f29719b5064c07cec23c928055df302181374df5": {
-        "subject": "PCI: dwc: Align register macros with Synopsys documentation"
+        "subject": "PCI: dwc: Align register macros with Synopsys documentation",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "commit:3a4067658363e34bf4e1d7039e5b52951fcb4012": {
         "subject": "perf/dwc_pcie: Fix PCI device reference leak in probe",
         "merged": [
             "v6.18.65",
-            "v7.3.6"
+            "v7.3.6",
+            "v7.4-rc1"
         ]
     },
     "mail:20261102075710.1286456-2-zhengxingda@iscas.ac.cn": {
@@ -6068,7 +6255,8 @@
         "subject": "perf machine: Fix NULL deref in thread__resolve_callchain_sample()",
         "merged": [
             "v6.18.63",
-            "v7.3.4"
+            "v7.3.4",
+            "v7.4-rc1"
         ]
     },
     "commit:148ab873d8194cb44f29474da3b4428fa2e100d1": {
@@ -6179,7 +6367,10 @@
         "subject": "RISC-V: Add common csr_read_num() and csr_write_num() functions"
     },
     "commit:80f6e72b21aa773e71c748e1e5a6d3aa8d458bd7": {
-        "subject": "RISC-V: KVM: Use a raw lock for IMSIC wakeup state"
+        "subject": "RISC-V: KVM: Use a raw lock for IMSIC wakeup state",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "mail:20261115081149.901590-1-anup.patel@oss.qualcomm.com": {
         "subject": "RISC-V: KVM: Convert IMSIC vsfile_lock to a raw spinlock"
@@ -6325,7 +6516,10 @@
         "replacement": "commit:c8c2ffd722a6e497b9c6bb9961a7afb6ee5e2c28"
     },
     "commit:2d697fd246338ef7fe748c8bcf5798b9ee76e3f0": {
-        "subject": "drm/print: add drm_warn_ratelimited logging macro"
+        "subject": "drm/print: add drm_warn_ratelimited logging macro",
+        "merged": [
+            "v7.4-rc1"
+        ]
     },
     "mail:20261120012712.1957564-1-guoren@kernel.org": {
         "subject": "riscv: errata: Add ERRATA WRITE_ONCE fixup",
@@ -6504,20 +6698,32 @@
         "subject": "riscv: Fix SR_SUM leakage across context switches",
         "merged": [
             "v7.3.8",
-            "v6.18.67"
+            "v6.18.67",
+            "v7.4-rc4"
         ]
     },
     "commit:0dcf21648f258d2be36def2aacc8c7ee5e15e2ee": {
-        "subject": "net: spacemit: Fix TX timeout work deadlocking on itself"
+        "subject": "net: spacemit: Fix TX timeout work deadlocking on itself",
+        "merged": [
+            "v6.18.69",
+            "v7.3.10",
+            "v7.4-rc4"
+        ]
     },
     "commit:f60eae61466cca9b50690bd3f2b5b4b2397d9376": {
-        "subject": "net: spacemit: Hold RTNL lock in emac_resume() and emac_suspend()"
+        "subject": "net: spacemit: Hold RTNL lock in emac_resume() and emac_suspend()",
+        "merged": [
+            "v6.18.69",
+            "v7.3.10",
+            "v7.4-rc4"
+        ]
     },
     "commit:fc91dacd0c2b4f9ca7e0ce30016f5aee6256cba5": {
         "subject": "riscv: mm: reserve the DTB before scanning reserved memory",
         "merged": [
             "v7.3.8",
-            "v6.18.67"
+            "v6.18.67",
+            "v7.4-rc4"
         ]
     },
     "mail:20261124-write_once-v7-1-4158a930aa80@kernel.org": {
@@ -6573,25 +6779,44 @@
         "subject": "clk: eswin: Use REFDIV and the post-dividers in the EIC7700 PLL rate"
     },
     "commit:e9bf49bbc4227048685c78f97e1446845760df4f": {
-        "subject": "RISC-V: KVM: Fix G-stage page table memory leak on VM destroy"
+        "subject": "RISC-V: KVM: Fix G-stage page table memory leak on VM destroy",
+        "merged": [
+            "v7.4-rc5"
+        ]
     },
     "commit:403daa3414a6ad1378082f97b3a8bec08a50c641": {
-        "subject": "RISC-V: KVM: Do not touch the envcfg CSRs on the SiFive P550"
+        "subject": "RISC-V: KVM: Do not touch the envcfg CSRs on the SiFive P550",
+        "merged": [
+            "v7.4-rc5"
+        ]
     },
     "commit:7e3c6322940e13f6630d7cfdc5834f4e69cff4f7": {
-        "subject": "drm/amd/display: Add RGBA8888 surface pixel format support"
+        "subject": "drm/amd/display: Add RGBA8888 surface pixel format support",
+        "merged": [
+            "v7.3.10",
+            "v7.4-rc5"
+        ]
     },
     "commit:3024a6cb596a5ee5303d8516af8a13260b4a412a": {
-        "subject": "drm/amd/display: Fix DCE crossbar for RGBA8888 surface format"
+        "subject": "drm/amd/display: Fix DCE crossbar for RGBA8888 surface format",
+        "merged": [
+            "v7.3.10",
+            "v7.4-rc5"
+        ]
     },
     "commit:20bca73f7af4c9eae0e3a0c52a45549c9c910523": {
         "subject": "RISC-V: KVM: Flush TLBs *before* dropping mmu_lock, e.g. when yielding",
         "merged": [
-            "v7.3.9"
+            "v7.3.9",
+            "v7.4-rc6"
         ]
     },
     "commit:e774ecc89d78033aec4934d8fc2c059155e78958": {
-        "subject": "i2c: spacemit: Avoid sleeping during bus reset in atomic context"
+        "subject": "i2c: spacemit: Avoid sleeping during bus reset in atomic context",
+        "merged": [
+            "v7.3.10",
+            "v7.4-rc6"
+        ]
     },
     "mail:20261125043639.249525-2-inochiama@gmail.com": {
         "subject": "phy: core: Add common helper to add phy phandle device link",
@@ -6923,14 +7148,16 @@
         "subject": "reset: spacemit: Fix the RCPU2 PWM reset registers",
         "merged": [
             "v7.3.8",
-            "v6.18.67"
+            "v6.18.67",
+            "v7.4-rc5"
         ]
     },
     "commit:7d49d6e0898680925ea410cbb9d1a6a0e6441462": {
         "subject": "riscv: efi: Map runtime MMIO with device attributes",
         "merged": [
             "v7.3.8",
-            "v6.18.67"
+            "v6.18.67",
+            "v7.4-rc5"
         ]
     },
     "commit:b69bcb13ed7024a84d6cd8ad330f1e32782fcf28": {
@@ -6951,19 +7178,39 @@
         "subject": "RISC-V: KVM: Fix CSR restore after vCPU migration"
     },
     "commit:c0fb88e2e8ad086cffb4d1f85a8d31cb77ad66a3": {
-        "subject": "drm/verisilicon: disable the output before enabling it"
+        "subject": "drm/verisilicon: disable the output before enabling it",
+        "merged": [
+            "v7.3.10",
+            "v7.4-rc7"
+        ]
     },
     "commit:ffcdbd36612d090ac1f1cddd971129c85f81538f": {
-        "subject": "drm/verisilicon: fix DC8200 primary plane disable clearing FB_EN"
+        "subject": "drm/verisilicon: fix DC8200 primary plane disable clearing FB_EN",
+        "merged": [
+            "v7.3.10",
+            "v7.4-rc7"
+        ]
     },
     "commit:a32ae042830e7922ec77d0cbc7b8098eab5d58b4": {
-        "subject": "drm/verisilicon: nuke planes' atomic_enable hooks"
+        "subject": "drm/verisilicon: nuke planes' atomic_enable hooks",
+        "merged": [
+            "v7.3.10",
+            "v7.4-rc7"
+        ]
     },
     "commit:e75c12ea2f5cdcd079aaedf800a419105aaf8cd3": {
-        "subject": "drm/verisilicon: check old state CRTC in plane atomic_disable"
+        "subject": "drm/verisilicon: check old state CRTC in plane atomic_disable",
+        "merged": [
+            "v7.3.10",
+            "v7.4-rc7"
+        ]
     },
     "commit:7f0cea520a82d1dcf2a16e6ae09c16a1d37cbdf2": {
-        "subject": "drm/verisilicon: nuke planes' atomic_disable hooks"
+        "subject": "drm/verisilicon: nuke planes' atomic_disable hooks",
+        "merged": [
+            "v7.3.10",
+            "v7.4-rc7"
+        ]
     },
     "mail:20261212-b4-sg2042-port-services-v2-1-1743d0a56c9a@iscas.ac.cn": {
         "subject": "PCI/portdrv: Add per-device flag to disable native PCIe port services"
@@ -7161,10 +7408,16 @@
         "subject": "mailbox: prefix new constants with MBOX_"
     },
     "commit:fcd035659daeeaafedb99942d59ba26104448b55": {
-        "subject": "ACPI: RISC-V: Fix false warning in cppc_read_ffh() for same-CPU reads"
+        "subject": "ACPI: RISC-V: Fix false warning in cppc_read_ffh() for same-CPU reads",
+        "merged": [
+            "v7.4"
+        ]
     },
     "commit:f6288ceeb7ead6bd9f528a9e4c7523ece423cd50": {
-        "subject": "riscv: stacktrace: Fix NULL task pointer in ftrace_graph_ret_addr()"
+        "subject": "riscv: stacktrace: Fix NULL task pointer in ftrace_graph_ret_addr()",
+        "merged": [
+            "v7.4"
+        ]
     },
     "mail:20261219-fix-k1-gpio-reg-9addt5p1-v1-1-26595e1fa49a@gmail.com": {
         "subject": "riscv: dts: spacemit: k1: fix the GPIO register range"
@@ -7174,5 +7427,41 @@
     },
     "mail:20261123113433.8286-2-blum@kernel.org": {
         "subject": "riscv: process: Use str_supported_unsupported() in compat_mode_detect()"
+    },
+    "commit:df4cdf0a63cccb51f121aea7ea52796fac94d0c5": {
+        "subject": "phy: core: Fix race-condition between _of_phy_get() and try_module_get()",
+        "merged": [
+            "v7.4-rc1"
+        ]
+    },
+    "commit:1b7ef606894ac81b5d95b51fe05475a3aedba411": {
+        "subject": "phy: core: Add phy_get_by_of_node()",
+        "merged": [
+            "v7.4-rc1"
+        ]
+    },
+    "commit:7574a5187ba8aa72fc4b018574a721c63c55413a": {
+        "subject": "phy: core: Add devm_phy_get_by_of_node()",
+        "merged": [
+            "v7.4-rc1"
+        ]
+    },
+    "commit:d1e85ed92b550c17897081a561d404f4fb7717cb": {
+        "subject": "phy: core: Add missing kerneldoc colon in two locations",
+        "merged": [
+            "v7.4-rc1"
+        ]
+    },
+    "commit:53cdc4266b935724bb2f89e9229c6f92476a1575": {
+        "subject": "spi: sg2044-nor: Return transfer errors",
+        "merged": [
+            "v7.4-rc1"
+        ]
+    },
+    "commit:ed400c241b3cd80fcec6974b87eefdad1b1dd146": {
+        "subject": "spi: sg2044-nor: Honor SPI clock limits",
+        "merged": [
+            "v7.4-rc1"
+        ]
     }
 }
