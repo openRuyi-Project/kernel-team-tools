@@ -25,6 +25,7 @@ new patchset tags. It contains one branch per line. A `#` starts a comment.
 this file.
 
 ```
+ruyi/7.4.y
 ruyi/7.3.y
 ruyi/7.0.y
 ruyi/6.18.y
