@@ -1402,7 +1402,7 @@ CONFIG_CHARGER_CROS_USBPD                       policy<{'x86_64': 'm'}>
 CONFIG_CHARGER_DA9150                           policy<{'x86_64': 'm'}>
 CONFIG_CHARGER_DETECTOR_MAX14656                policy<{'riscv64': 'n'}>
 CONFIG_CHARGER_GPIO                             policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_CHARGER_ISP1704                          policy<{'x86_64': 'm'}>
+CONFIG_CHARGER_ISP1704                          policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_CHARGER_LP8727                           policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_CHARGER_LP8788                           policy<{'x86_64': 'm'}>
 CONFIG_CHARGER_LT3651                           policy<{'riscv64': 'n', 'x86_64': 'm'}>
@@ -5917,7 +5917,7 @@ CONFIG_MMC_SDHI                                 policy<{'riscv64': 'n'}>
 CONFIG_MMC_SDRICOH_CS                           policy<{'x86_64': 'm'}>
 CONFIG_MMC_SH_MMCIF                             policy<{'riscv64': 'n'}>
 CONFIG_MMC_SPI                                  policy<{'riscv64': 'y', 'x86_64': 'm'}>
-CONFIG_MMC_SUNXI                                policy<{'riscv64': 'n'}>
+CONFIG_MMC_SUNXI                                policy<{'riscv64': 'm'}>
 CONFIG_MMC_TEST                                 policy<{'riscv64': 'n', 'x86_64': 'n'}>
 CONFIG_MMC_TIFM_SD                              policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_MMC_TOSHIBA_PCI                          policy<{'riscv64': 'm', 'x86_64': 'm'}>
@@ -6199,7 +6199,7 @@ CONFIG_MTRR_SANITIZER_ENABLE_DEFAULT            policy<{'x86_64': '1'}>
 CONFIG_MTRR_SANITIZER_SPARE_REG_NR_DEFAULT      policy<{'x86_64': '1'}>
 CONFIG_MULTIPLEXER                              policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_MULTIUSER                                policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_MUSB_PIO_ONLY                            policy<{'x86_64': 'y'}>
+CONFIG_MUSB_PIO_ONLY                            policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_MUTEX_SPIN_ON_OWNER                      policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_MUX_ADG792A                              policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_MUX_ADGS1408                             policy<{'riscv64': 'm', 'x86_64': 'm'}>
@@ -6883,7 +6883,7 @@ CONFIG_NOA1305                                  policy<{'x86_64': 'm'}>
 CONFIG_NODES_SHIFT                              policy<{'riscv64': '7', 'x86_64': '6'}>
 CONFIG_NONPORTABLE                              policy<{'riscv64': 'n'}>
 CONFIG_NOP_TRACER                               policy<{'riscv64': 'y', 'x86_64': 'y'}>
-CONFIG_NOP_USB_XCEIV                            policy<{'riscv64': 'n', 'x86_64': 'm'}>
+CONFIG_NOP_USB_XCEIV                            policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_NOTIFIER_ERROR_INJECTION                 policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_NOUVEAU_DEBUG                            policy<{'riscv64': '5', 'x86_64': '5'}>
 CONFIG_NOUVEAU_DEBUG_DEFAULT                    policy<{'riscv64': '3', 'x86_64': '3'}>
@@ -7329,7 +7329,7 @@ CONFIG_PHY_STARFIVE_JH7110_DPHY_RX              policy<{'riscv64': 'm'}>
 CONFIG_PHY_STARFIVE_JH7110_DPHY_TX              policy<{'riscv64': 'm'}>
 CONFIG_PHY_STARFIVE_JH7110_PCIE                 policy<{'riscv64': 'm'}>
 CONFIG_PHY_STARFIVE_JH7110_USB                  policy<{'riscv64': 'm'}>
-CONFIG_PHY_SUN4I_USB                            policy<{'riscv64': 'n'}>
+CONFIG_PHY_SUN4I_USB                            policy<{'riscv64': 'm'}>
 CONFIG_PHY_SUN50I_USB3                          policy<{'riscv64': 'n'}>
 CONFIG_PHY_SUN6I_MIPI_DPHY                      policy<{'riscv64': 'n'}>
 CONFIG_PHY_SUN9I_USB                            policy<{'riscv64': 'n'}>
@@ -10824,7 +10824,7 @@ CONFIG_USB_CHIPIDEA_HOST                        policy<{'riscv64': 'y', 'x86_64'
 CONFIG_USB_CHIPIDEA_IMX                         policy<{'riscv64': 'm'}>
 CONFIG_USB_CHIPIDEA_MSM                         policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_USB_CHIPIDEA_NPCM                        policy<{'riscv64': 'm', 'x86_64': 'm'}>
-CONFIG_USB_CHIPIDEA_PCI                         policy<{'x86_64': 'm'}>
+CONFIG_USB_CHIPIDEA_PCI                         policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_USB_CHIPIDEA_TEGRA                       policy<{'riscv64': 'm'}>
 CONFIG_USB_CHIPIDEA_UDC                         policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_USB_COMMON                               policy<{'riscv64': 'y', 'x86_64': 'y'}>
@@ -11035,10 +11035,12 @@ CONFIG_USB_MON                                  policy<{'riscv64': 'y', 'x86_64'
 CONFIG_USB_MOUSE                                policy<{'x86_64': 'm'}>
 CONFIG_USB_MR800                                policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_USB_MSI2500                              policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_USB_MUSB_DUAL_ROLE                       policy<{'x86_64': 'y'}>
-CONFIG_USB_MUSB_GADGET                          policy<{'x86_64': 'n'}>
-CONFIG_USB_MUSB_HDRC                            policy<{'riscv64': 'n', 'x86_64': 'm'}>
-CONFIG_USB_MUSB_HOST                            policy<{'x86_64': 'n'}>
+CONFIG_USB_MUSB_DUAL_ROLE                       policy<{'riscv64': 'y', 'x86_64': 'y'}>
+CONFIG_USB_MUSB_GADGET                          policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_USB_MUSB_HDRC                            policy<{'riscv64': 'm', 'x86_64': 'm'}>
+CONFIG_USB_MUSB_HOST                            policy<{'riscv64': 'n', 'x86_64': 'n'}>
+CONFIG_USB_MUSB_POLARFIRE_SOC                   policy<{'riscv64': 'n'}>
+CONFIG_USB_MUSB_SUNXI                           policy<{'riscv64': 'm'}>
 CONFIG_USB_NET2280                              policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_USB_NET_AQC111                           policy<{'riscv64': 'n', 'x86_64': 'm'}>
 CONFIG_USB_NET_AX88179_178A                     policy<{'riscv64': 'm', 'x86_64': 'm'}>
@@ -11080,7 +11082,7 @@ CONFIG_USB_OXU210HP_HCD                         policy<{'riscv64': 'n', 'x86_64'
 CONFIG_USB_PCI                                  policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_USB_PCI_AMD                              policy<{'riscv64': 'n', 'x86_64': 'y'}>
 CONFIG_USB_PEGASUS                              policy<{'riscv64': 'm', 'x86_64': 'm'}>
-CONFIG_USB_PHY                                  policy<{'x86_64': 'y'}>
+CONFIG_USB_PHY                                  policy<{'riscv64': 'y', 'x86_64': 'y'}>
 CONFIG_USB_PRINTER                              policy<{'riscv64': 'm', 'x86_64': 'm'}>
 CONFIG_USB_PULSE8_CEC                           policy<{'x86_64': 'm'}>
 CONFIG_USB_PWC                                  policy<{'riscv64': 'n', 'x86_64': 'm'}>
