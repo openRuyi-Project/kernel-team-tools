@@ -210,7 +210,7 @@ rm -rf "${patchset_dir}"
 # build tools
 %make_build -C tools EXTRA_CFLAGS="%{optflags}" bootconfig gpio iio spi tmon
 %make_build -C tools LD=ld.bfd EXTRA_CFLAGS="%{optflags} -Wno-array-bounds -Wno-maybe-uninitialized" perf
-%make_build -C tools/power/cpupower EXTRA_CFLAGS="%{optflags}" CPUFRQ_BENCH=false VERSION=%{version}
+%make_build -C tools/power/cpupower CPUFRQ_BENCH=false VERSION=%{version}
 
 pushd tools/usb/usbip
 ./autogen.sh
@@ -230,7 +230,7 @@ popd
 %install
 %if %{with tools}
 # install tools
-make -C tools/power/cpupower DESTDIR=%{buildroot} libdir=%{_libdir} mandir=%{_mandir} CPUFREQ_BENCH=false VERSION=%{version} install
+%make_build -C tools/power/cpupower DESTDIR=%{buildroot} libdir=%{_libdir} mandir=%{_mandir} CPUFREQ_BENCH=false VERSION=%{version} install
 make -C tools DESTDIR=%{buildroot} bootconfig_install gpio_install iio_install spi_install
 make -C tools INSTALL_ROOT=%{buildroot} tmon_install
 make -C tools/perf LD=ld.bfd EXTRA_CFLAGS="%{optflags} -Wno-array-bounds -Wno-maybe-uninitialized" DESTDIR=%{buildroot} prefix=%{_prefix} install-bin
@@ -321,7 +321,6 @@ rm -f "%{_localstatedir}/lib/rpm-state/%{name}-%{kernel_full_version}.just_insta
 %files tools -f cpupower.lang
 %license COPYING
 %config %{_sysconfdir}/cpupower-service.conf
-%{_unitdir}/cpupower.service
 %{_bindir}/bootconfig
 %{_bindir}/cpupower
 %{_bindir}/gpio-*
@@ -344,6 +343,7 @@ rm -f "%{_localstatedir}/lib/rpm-state/%{name}-%{kernel_full_version}.just_insta
 %{_sbindir}/usbip
 %{_sbindir}/usbipd
 %{_sysconfdir}/bash_completion.d/perf
+%{_unitdir}/cpupower.service
 
 %files tools-devel
 %dir %{_includedir}/perf
