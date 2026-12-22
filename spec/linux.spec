@@ -213,7 +213,7 @@ rm -rf "${patchset_dir}"
 %if %{with tools}
 # build tools
 %make_build -C tools EXTRA_CFLAGS="%{optflags}" bootconfig gpio iio spi tmon
-%make_build -C tools LD=ld.bfd EXTRA_CFLAGS="%{optflags} -Wno-array-bounds -Wno-maybe-uninitialized" perf
+%make_build -C tools LD=ld.bfd EXTRA_CFLAGS="%{optflags} -Wno-array-bounds -Wno-maybe-uninitialized" NO_JVMTI=1 perf
 %make_build -C tools/power/cpupower CPUFRQ_BENCH=false VERSION=%{version}
 
 pushd tools/usb/usbip
@@ -237,7 +237,7 @@ popd
 %make_build -C tools/power/cpupower DESTDIR=%{buildroot} libdir=%{_libdir} mandir=%{_mandir} CPUFREQ_BENCH=false VERSION=%{version} install
 make -C tools DESTDIR=%{buildroot} bootconfig_install gpio_install iio_install spi_install
 make -C tools INSTALL_ROOT=%{buildroot} tmon_install
-make -C tools/perf LD=ld.bfd EXTRA_CFLAGS="%{optflags} -Wno-array-bounds -Wno-maybe-uninitialized" DESTDIR=%{buildroot} prefix=%{_prefix} install-bin
+make -C tools/perf LD=ld.bfd EXTRA_CFLAGS="%{optflags} -Wno-array-bounds -Wno-maybe-uninitialized" NO_JVMTI=1 DESTDIR=%{buildroot} prefix=%{_prefix} install-bin
 make -C tools/usb/usbip DESTDIR=%{buildroot} install
 find %{buildroot}%{_libdir} -type f -name "*.a" -delete -print
 %find_lang cpupower --generate-subpackages
